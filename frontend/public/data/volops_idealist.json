@@ -25948,6 +25948,13 @@
       "lng": -96.72972,
       "precision": "city",
       "resolved_from": "address.city"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-11-28)",
+      "model": "expiry-rule",
+      "checked_at": "2026-11-29T15:27:53.484130+00:00"
     }
   },
   {
