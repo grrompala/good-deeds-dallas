@@ -19,18 +19,18 @@
     "cause_tags": [
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:35:09.358328+00:00",
+    "last_scraped": "2026-11-30T22:45:34.526274+00:00",
     "status": "active",
+    "unified_tags": [
+      "community",
+      "arts"
+    ],
     "expiry": {
       "kind": "one_time",
       "ends_on": "2026-12-10",
       "model": "gpt-4o-mini",
       "checked_at": "2026-11-23T22:11:43.516428+00:00"
     },
-    "unified_tags": [
-      "community",
-      "arts"
-    ],
     "geo": {
       "city": "McKinney",
       "state": "TX",
@@ -60,7 +60,7 @@
     "cause_tags": [
       "Advocacy"
     ],
-    "last_scraped": "2026-11-23T21:35:10.443308+00:00",
+    "last_scraped": "2026-11-30T22:45:36.480422+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -495,7 +495,7 @@
     "cause_tags": [
       "Food Prep"
     ],
-    "last_scraped": "2026-11-23T21:35:11.509615+00:00",
+    "last_scraped": "2026-11-30T22:45:37.378883+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -536,7 +536,7 @@
     "cause_tags": [
       "Food Prep"
     ],
-    "last_scraped": "2026-11-23T21:35:12.577888+00:00",
+    "last_scraped": "2026-11-30T22:45:38.282785+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -577,7 +577,7 @@
     "cause_tags": [
       "Food Prep"
     ],
-    "last_scraped": "2026-11-23T21:35:13.777700+00:00",
+    "last_scraped": "2026-11-30T22:45:39.198179+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -618,7 +618,7 @@
     "cause_tags": [
       "Food Prep"
     ],
-    "last_scraped": "2026-11-23T21:35:14.829330+00:00",
+    "last_scraped": "2026-11-30T22:45:40.086075+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -660,7 +660,7 @@
     "cause_tags": [
       "Food Prep"
     ],
-    "last_scraped": "2026-11-23T21:35:15.970032+00:00",
+    "last_scraped": "2026-11-30T22:45:40.979579+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -688,8 +688,8 @@
     "source_url": "https://volunteermckinney.galaxydigital.com/need/detail/?need_id=1337467",
     "org_name": "Heard-Craig Center for the Arts",
     "opportunity_title": "ACORN SWEEPING ON THE GROUNDS OF HEARD CRAIG CENTER FOR THE ARTS",
-    "description_long": "Hi Volunteers Its Fall and the acorns a dropping. We are in need of daily sweepers to sweep the walkways and stairs around the Museum. Its a safety issue as well as aethetics Ssgn up and when i text you to confirm provide a date and time between 8am and 3[m on weekdays anytime on weekends. You must respond to me to set a date and time. Help keep the property safe for the community Thank you Lynn Mayle VolunteerCoordinator",
-    "description_short": "Hi Volunteers Its Fall and the acorns a dropping. We are in need of daily sweepers to sweep the walkways and stairs around the Museum. Its a safety issue as well as aethetics Ssgn up and when i text you to confirm provide a date and time between 8am…",
+    "description_long": "Hi Volunteers Its Fall and the acorns a dropping. We are in need of daily sweepers to sweep the walkways and stairs around the Museum. Its a safety issue as well as aethetics Sign up and when i text you to confirmyour dates and times You must respond to me to set a date and time. Currently only Tuesdays Wednesday and Thursdays are available. Provide the date and times you are available those days in the comment section. You can be waitlisted for a weekend also. Let me know in comments Help keep the property safe for the community Thank you Lynn Mayle VolunteerCoordinator",
+    "description_short": "Hi Volunteers Its Fall and the acorns a dropping. We are in need of daily sweepers to sweep the walkways and stairs around the Museum. Its a safety issue as well as aethetics Sign up and when i text you to confirmyour dates and times You must…",
     "address": {
       "state": "TX",
       "full": "205 west Hunt Street Mckinney, TX 75069",
@@ -703,7 +703,7 @@
       "Outdoor",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:35:17.163243+00:00",
+    "last_scraped": "2026-11-30T22:45:41.935790+00:00",
     "status": "active",
     "unified_tags": [
       "arts",
@@ -746,7 +746,7 @@
       "Advocacy",
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:35:21.222906+00:00",
+    "last_scraped": "2026-11-30T22:45:45.799213+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -938,7 +938,7 @@
       "Skilled Labor",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:35:18.165030+00:00",
+    "last_scraped": "2026-11-30T22:45:42.874818+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -1061,7 +1061,7 @@
       "Clerical",
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:35:19.098479+00:00",
+    "last_scraped": "2026-11-30T22:45:43.786789+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -1103,7 +1103,7 @@
       "Education",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:35:20.106644+00:00",
+    "last_scraped": "2026-11-30T22:45:44.804984+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -1235,7 +1235,7 @@
       "Event Support",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:22.251544+00:00",
+    "last_scraped": "2026-11-30T22:45:46.770621+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -1323,7 +1323,7 @@
       "Outdoor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:23.339293+00:00",
+    "last_scraped": "2026-11-30T22:45:47.638439+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -1362,7 +1362,7 @@
     "cause_tags": [
       "Outdoor"
     ],
-    "last_scraped": "2026-11-23T21:35:24.431061+00:00",
+    "last_scraped": "2026-11-30T22:45:48.702262+00:00",
     "status": "active",
     "unified_tags": [
       "animals"
@@ -1403,7 +1403,7 @@
       "Advocacy",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:25.457045+00:00",
+    "last_scraped": "2026-11-30T22:45:49.673238+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -1543,7 +1543,7 @@
       "Education",
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:35:26.413119+00:00",
+    "last_scraped": "2026-11-30T22:45:50.547187+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -1635,7 +1635,7 @@
       "In-Kind",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:27.384621+00:00",
+    "last_scraped": "2026-11-30T22:45:51.478136+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -1678,7 +1678,7 @@
     "cause_tags": [
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:31.520383+00:00",
+    "last_scraped": "2026-11-30T22:45:54.921380+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -1717,7 +1717,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:35:28.402810+00:00",
+    "last_scraped": "2026-11-30T22:45:52.302700+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -1756,7 +1756,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:35:29.590969+00:00",
+    "last_scraped": "2026-11-30T22:45:53.208568+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -1794,7 +1794,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:35:30.572812+00:00",
+    "last_scraped": "2026-11-30T22:45:54.030989+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -1836,7 +1836,7 @@
       "Education",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:32.538974+00:00",
+    "last_scraped": "2026-11-30T22:45:55.795269+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -1919,7 +1919,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:33.484593+00:00",
+    "last_scraped": "2026-11-30T22:45:56.671564+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -1958,7 +1958,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:35:34.444365+00:00",
+    "last_scraped": "2026-11-30T22:45:57.647414+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -1999,7 +1999,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:35:35.418783+00:00",
+    "last_scraped": "2026-11-30T22:45:58.682518+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -2079,7 +2079,7 @@
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:38.665326+00:00",
+    "last_scraped": "2026-11-30T22:46:01.341258+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -2121,7 +2121,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:35:36.406100+00:00",
+    "last_scraped": "2026-11-30T22:45:59.644790+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -2159,7 +2159,7 @@
       "Board Service",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:35:37.597744+00:00",
+    "last_scraped": "2026-11-30T22:46:00.513002+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -2244,7 +2244,7 @@
       "Clerical",
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:35:39.625817+00:00",
+    "last_scraped": "2026-11-30T22:46:02.364878+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -2285,7 +2285,7 @@
       "Event Support",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:40.664245+00:00",
+    "last_scraped": "2026-11-30T22:46:03.304315+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -2369,7 +2369,7 @@
       "In-Kind",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:41.609360+00:00",
+    "last_scraped": "2026-11-30T22:46:04.341039+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -2412,7 +2412,7 @@
       "Advocacy",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:42.981586+00:00",
+    "last_scraped": "2026-11-30T22:46:05.276422+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -2451,7 +2451,7 @@
     "cause_tags": [
       "Board Service"
     ],
-    "last_scraped": "2026-11-23T21:35:44.694672+00:00",
+    "last_scraped": "2026-11-30T22:46:06.165671+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -2526,7 +2526,7 @@
       "Board Service",
       "Finance"
     ],
-    "last_scraped": "2026-11-23T21:35:46.388198+00:00",
+    "last_scraped": "2026-11-30T22:46:06.992659+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -2618,7 +2618,7 @@
       "Nonprofit Professional",
       "Outdoor"
     ],
-    "last_scraped": "2026-11-23T21:35:47.495143+00:00",
+    "last_scraped": "2026-11-30T22:46:07.899854+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -2660,7 +2660,7 @@
     "cause_tags": [
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:48.619891+00:00",
+    "last_scraped": "2026-11-30T22:46:08.806829+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -2700,7 +2700,7 @@
       "Education",
       "Outdoor"
     ],
-    "last_scraped": "2026-11-23T21:35:49.706619+00:00",
+    "last_scraped": "2026-11-30T22:46:09.774543+00:00",
     "status": "active",
     "unified_tags": [
       "environment"
@@ -2777,7 +2777,7 @@
     "cause_tags": [
       "Clerical"
     ],
-    "last_scraped": "2026-11-23T21:35:50.872492+00:00",
+    "last_scraped": "2026-11-30T22:46:10.678417+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -2821,7 +2821,7 @@
       "Physical Labor",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:35:52.319275+00:00",
+    "last_scraped": "2026-11-30T22:46:11.579875+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -2863,7 +2863,7 @@
     "cause_tags": [
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:35:59.642562+00:00",
+    "last_scraped": "2026-11-30T22:46:17.868172+00:00",
     "status": "active",
     "unified_tags": [
       "animals"
@@ -2903,7 +2903,7 @@
     "cause_tags": [
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:00.663796+00:00",
+    "last_scraped": "2026-11-30T22:46:18.777506+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -2986,7 +2986,7 @@
     "cause_tags": [
       "Food Prep"
     ],
-    "last_scraped": "2026-11-23T21:35:53.312552+00:00",
+    "last_scraped": "2026-11-30T22:46:12.515524+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -3074,7 +3074,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:54.508501+00:00",
+    "last_scraped": "2026-11-30T22:46:13.422442+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -3117,7 +3117,7 @@
       "One Time",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:35:55.512877+00:00",
+    "last_scraped": "2026-11-30T22:46:14.286956+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -3144,7 +3144,7 @@
     "source_url": "https://volunteermckinney.galaxydigital.com/need/detail/?need_id=939952",
     "org_name": "Hope Restored Missions – Restoring Lives, Renewing Hope",
     "opportunity_title": "Case Manager | Work with individuals and families who are experiencing homelessness",
-    "description_long": "Opportunity to change someone's life . Work with our neighbors who are experiencing homelessness or are at risk of becoming homeless. Help clients develop personal action plans so that they are equipped to become self-sustaining and securely housed, and by so doing, to restore hope. Our agency is committed to providing trauma-informed care, ensuring every client is treated with dignity, compassion, respect, and understanding. Key Responsibilities : Determine nature of client’s situation by interviewing client, assessing their needs including medical, psychological/mental, income/employment, and family information. Establish a course of action by exploring options and setting goals with client. Monitor and evaluate clients’ progress and modify action plans accordingly. Offer information and advice on the best course of action during sessions. Maintain accurate detailed records and report on clients’ status. Flexible Options: Can be done virtually by phone or in person at HRM office. For the sake of continuity and to serve clients in timely fashion, we ask that case managers serve at least 3.5 hours per shift and at least 2 days per week. Training Provided: No prior experience necessary! We offer comprehensive training to equip you with the skills and knowledge needed to excel in this role. HRM Mission Hope Restored Missions is committed to restoring hope to the poor, especially the homeless community, through ongoing supportive relationships that provide advocacy, guidance, and resource connections so that our less fortunate neighbors can overcome barriers and reach their full life-sustaining potential. We approach this work through a trauma-informed lens, recognizing the impact of trauma and striving to create a safe, supportive, and empowering environment for all.",
+    "description_long": "Opportunity to change someone's life . Work with our neighbors who are experiencing homelessness or are at risk of becoming homeless. Help clients develop personal action plans so that they are equipped to become self-sustaining and securely housed, and by so doing, to restore hope. Our agency is committed to providing trauma-informed care, ensuring every client is treated with dignity, compassion, respect, and understanding. Key Responsibilities : Determine nature of client’s situation by interviewing client, assessing their needs including medical, psychological/mental, income/employment, and family information. Establish a course of action by exploring options and setting goals with client. Monitor and evaluate clients’ progress and modify action plans accordingly. Offer information and advice on the best course of action during sessions. Maintain accurate detailed records and report on clients’ status. *Interview required. Flexible Options: Can be done virtually by phone or in person at HRM office. For the sake of continuity and to serve clients in timely fashion, we ask that case managers serve at least 3.5 hours per shift and at least 2 days per week. Training Provided: No prior experience necessary! We offer comprehensive training to equip you with the skills and knowledge needed to excel in this role. HRM Mission Hope Restored Missions is committed to restoring hope to the poor, especially the homeless community, through ongoing supportive relationships that provide advocacy, guidance, and resource connections so that our less fortunate neighbors can overcome barriers and reach their full life-sustaining potential. We approach this work through a trauma-informed lens, recognizing the impact of trauma and striving to create a safe, supportive, and empowering environment for all.",
     "description_short": "Opportunity to change someone's life . Work with our neighbors who are experiencing homelessness or are at risk of becoming homeless. Help clients develop personal action plans so that they are equipped to become self-sustaining and securely housed,…",
     "address": {
       "state": "TX",
@@ -3160,7 +3160,7 @@
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:35:56.711373+00:00",
+    "last_scraped": "2026-11-30T22:46:15.145126+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -3242,7 +3242,7 @@
     "cause_tags": [
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:35:57.660591+00:00",
+    "last_scraped": "2026-11-30T22:46:16.027868+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -3280,7 +3280,7 @@
     "cause_tags": [
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:35:58.669576+00:00",
+    "last_scraped": "2026-11-30T22:46:17.014158+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -3363,7 +3363,7 @@
       "Event Support",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:01.628017+00:00",
+    "last_scraped": "2026-11-30T22:46:19.576944+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -3403,7 +3403,7 @@
     "cause_tags": [
       "Food Prep"
     ],
-    "last_scraped": "2026-11-23T21:36:02.665105+00:00",
+    "last_scraped": "2026-11-30T22:46:20.444026+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -3443,7 +3443,7 @@
       "In-Kind",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:04.209752+00:00",
+    "last_scraped": "2026-11-30T22:46:21.319914+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -3492,7 +3492,7 @@
       "Physical Labor",
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:36:05.761183+00:00",
+    "last_scraped": "2026-11-30T22:46:22.316166+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -3571,7 +3571,7 @@
       "Education",
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:36:06.703634+00:00",
+    "last_scraped": "2026-11-30T22:46:23.196772+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -3613,7 +3613,7 @@
       "Medical",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:36:07.715086+00:00",
+    "last_scraped": "2026-11-30T22:46:24.090646+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities"
@@ -3656,7 +3656,7 @@
       "Physical Labor",
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:36:08.833165+00:00",
+    "last_scraped": "2026-11-30T22:46:25.052962+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -3695,7 +3695,7 @@
       "Education",
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:36:10.003198+00:00",
+    "last_scraped": "2026-11-30T22:46:25.989186+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -3734,7 +3734,7 @@
       "Medical",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:10.995803+00:00",
+    "last_scraped": "2026-11-30T22:46:26.965596+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -3816,7 +3816,7 @@
     "cause_tags": [
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:36:12.099870+00:00",
+    "last_scraped": "2026-11-30T22:46:27.900241+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -3857,7 +3857,7 @@
     "cause_tags": [
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:36:13.072438+00:00",
+    "last_scraped": "2026-11-30T22:46:28.743609+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -3895,7 +3895,7 @@
       "Outdoor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:14.100616+00:00",
+    "last_scraped": "2026-11-30T22:46:29.638483+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -3936,7 +3936,7 @@
     "cause_tags": [
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:15.212434+00:00",
+    "last_scraped": "2026-11-30T22:46:30.511893+00:00",
     "status": "active",
     "unified_tags": [
       "mental_health",
@@ -4139,7 +4139,7 @@
       "In-Kind",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:16.172622+00:00",
+    "last_scraped": "2026-11-30T22:46:31.418501+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -4179,7 +4179,7 @@
       "Advocacy",
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:36:17.243297+00:00",
+    "last_scraped": "2026-11-30T22:46:32.329163+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -4255,7 +4255,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:36:18.700544+00:00",
+    "last_scraped": "2026-11-30T22:46:33.219409+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -4297,7 +4297,7 @@
     "cause_tags": [
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:19.679447+00:00",
+    "last_scraped": "2026-11-30T22:46:34.108441+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -4339,7 +4339,7 @@
     "cause_tags": [
       "Outdoor"
     ],
-    "last_scraped": "2026-11-23T21:36:20.682583+00:00",
+    "last_scraped": "2026-11-30T22:46:34.969965+00:00",
     "status": "active",
     "unified_tags": [
       "environment"
@@ -4474,7 +4474,7 @@
       "In-Kind",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:36:21.717766+00:00",
+    "last_scraped": "2026-11-30T22:46:35.808371+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -4559,7 +4559,7 @@
     "cause_tags": [
       "Food Prep"
     ],
-    "last_scraped": "2026-11-23T21:36:22.690598+00:00",
+    "last_scraped": "2026-11-30T22:46:36.694841+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -4599,7 +4599,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:23.752505+00:00",
+    "last_scraped": "2026-11-30T22:46:37.541165+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -4639,7 +4639,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:24.726221+00:00",
+    "last_scraped": "2026-11-30T22:46:38.377177+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -4677,7 +4677,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:25.781319+00:00",
+    "last_scraped": "2026-11-30T22:46:39.191268+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -4720,7 +4720,7 @@
       "Advocacy",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:36:32.956728+00:00",
+    "last_scraped": "2026-11-30T22:46:45.343178+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -4804,7 +4804,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:36:26.901473+00:00",
+    "last_scraped": "2026-11-30T22:46:40.075813+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities",
@@ -4857,7 +4857,7 @@
       "Event Support",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:27.913366+00:00",
+    "last_scraped": "2026-11-30T22:46:41.022126+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -4898,7 +4898,7 @@
       "Education",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:28.968902+00:00",
+    "last_scraped": "2026-11-30T22:46:41.905024+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -4940,7 +4940,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:29.931915+00:00",
+    "last_scraped": "2026-11-30T22:46:42.770947+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -4982,7 +4982,7 @@
       "One Time",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:30.925355+00:00",
+    "last_scraped": "2026-11-30T22:46:43.629320+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -5025,7 +5025,7 @@
       "Medical",
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:31.925924+00:00",
+    "last_scraped": "2026-11-30T22:46:44.480089+00:00",
     "status": "active",
     "unified_tags": [
       "health"
@@ -5151,7 +5151,7 @@
       "Physical Labor",
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:36:33.929247+00:00",
+    "last_scraped": "2026-11-30T22:46:46.308575+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -5243,7 +5243,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:36:34.904848+00:00",
+    "last_scraped": "2026-11-30T22:46:47.148280+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -5286,7 +5286,7 @@
       "Event Support",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:35.880954+00:00",
+    "last_scraped": "2026-11-30T22:46:47.971886+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -5331,7 +5331,7 @@
       "One Time",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:36.896381+00:00",
+    "last_scraped": "2026-11-30T22:46:48.853234+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -5369,7 +5369,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:37.971793+00:00",
+    "last_scraped": "2026-11-30T22:46:49.880089+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -5408,7 +5408,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:38.938914+00:00",
+    "last_scraped": "2026-11-30T22:46:50.785027+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -5447,7 +5447,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:39.901069+00:00",
+    "last_scraped": "2026-11-30T22:46:51.698549+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -5485,7 +5485,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:40.970917+00:00",
+    "last_scraped": "2026-11-30T22:46:52.553764+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -5524,7 +5524,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:42.108977+00:00",
+    "last_scraped": "2026-11-30T22:46:53.501963+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -5563,7 +5563,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:43.090248+00:00",
+    "last_scraped": "2026-11-30T22:46:54.370583+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -5601,7 +5601,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:44.157278+00:00",
+    "last_scraped": "2026-11-30T22:46:55.240645+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -5685,7 +5685,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:45.180197+00:00",
+    "last_scraped": "2026-11-30T22:46:56.046008+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -5726,7 +5726,7 @@
     "cause_tags": [
       "Advocacy"
     ],
-    "last_scraped": "2026-11-23T21:36:46.146215+00:00",
+    "last_scraped": "2026-11-30T22:46:56.924681+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -5764,7 +5764,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:47.130431+00:00",
+    "last_scraped": "2026-11-30T22:46:57.747630+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -5804,7 +5804,7 @@
       "In-Kind",
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:36:48.141973+00:00",
+    "last_scraped": "2026-11-30T22:46:58.639444+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -5843,7 +5843,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:49.228617+00:00",
+    "last_scraped": "2026-11-30T22:46:59.553194+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -5885,7 +5885,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:50.153677+00:00",
+    "last_scraped": "2026-11-30T22:47:00.668038+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -5927,7 +5927,7 @@
       "Physical Labor",
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:36:51.490315+00:00",
+    "last_scraped": "2026-11-30T22:47:01.596961+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -6012,7 +6012,7 @@
     "cause_tags": [
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:37:03.560375+00:00",
+    "last_scraped": "2026-11-30T22:47:11.687971+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -6141,7 +6141,7 @@
       "Education",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:52.634045+00:00",
+    "last_scraped": "2026-11-30T22:47:02.463908+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -6183,7 +6183,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:36:53.642413+00:00",
+    "last_scraped": "2026-11-30T22:47:03.569018+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -6225,7 +6225,7 @@
       "Education",
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:36:54.611099+00:00",
+    "last_scraped": "2026-11-30T22:47:04.464159+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -6266,7 +6266,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:55.693711+00:00",
+    "last_scraped": "2026-11-30T22:47:05.313225+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -6308,7 +6308,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:36:56.785778+00:00",
+    "last_scraped": "2026-11-30T22:47:06.411249+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -6352,7 +6352,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:36:57.991914+00:00",
+    "last_scraped": "2026-11-30T22:47:07.260662+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -6432,7 +6432,7 @@
       "Clerical",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:36:59.297331+00:00",
+    "last_scraped": "2026-11-30T22:47:08.145057+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -6472,7 +6472,7 @@
       "Advocacy",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:00.427331+00:00",
+    "last_scraped": "2026-11-30T22:47:09.026339+00:00",
     "status": "active",
     "unified_tags": [
       "environment",
@@ -6551,7 +6551,7 @@
     "cause_tags": [
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:37:01.511364+00:00",
+    "last_scraped": "2026-11-30T22:47:09.884064+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -6600,7 +6600,7 @@
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:02.491520+00:00",
+    "last_scraped": "2026-11-30T22:47:10.766526+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -6641,7 +6641,7 @@
       "In-Kind",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:04.527660+00:00",
+    "last_scraped": "2026-11-30T22:47:12.521367+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -6687,7 +6687,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:37:06.062598+00:00",
+    "last_scraped": "2026-11-30T22:47:13.424421+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -6729,7 +6729,7 @@
       "Education",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:37:07.023190+00:00",
+    "last_scraped": "2026-11-30T22:47:14.300040+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -6768,7 +6768,7 @@
       "Nonprofit Professional",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:37:07.969005+00:00",
+    "last_scraped": "2026-11-30T22:47:15.202860+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -6809,7 +6809,7 @@
       "Outdoor",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:37:14.001320+00:00",
+    "last_scraped": "2026-11-30T22:47:20.389867+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -6855,7 +6855,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:37:08.962585+00:00",
+    "last_scraped": "2026-11-30T22:47:16.028472+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -6897,7 +6897,7 @@
       "Clerical",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:37:09.953891+00:00",
+    "last_scraped": "2026-11-30T22:47:16.910185+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -6940,7 +6940,7 @@
       "Event Support",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:37:10.914624+00:00",
+    "last_scraped": "2026-11-30T22:47:17.766681+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -6982,7 +6982,7 @@
       "Clerical",
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:37:11.884836+00:00",
+    "last_scraped": "2026-11-30T22:47:18.670195+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -7024,7 +7024,7 @@
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:12.961582+00:00",
+    "last_scraped": "2026-11-30T22:47:19.509955+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -7065,7 +7065,7 @@
       "Advocacy",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:15.122335+00:00",
+    "last_scraped": "2026-11-30T22:47:21.258469+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -7105,7 +7105,7 @@
     "cause_tags": [
       "Advocacy"
     ],
-    "last_scraped": "2026-11-23T21:37:16.266395+00:00",
+    "last_scraped": "2026-11-30T22:47:22.197471+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -7145,7 +7145,7 @@
       "Advocacy",
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:37:17.317008+00:00",
+    "last_scraped": "2026-11-30T22:47:23.074541+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -7184,7 +7184,7 @@
       "Skilled Labor",
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:37:18.331452+00:00",
+    "last_scraped": "2026-11-30T22:47:24.029929+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -7277,7 +7277,7 @@
       "Finance",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:37:19.332805+00:00",
+    "last_scraped": "2026-11-30T22:47:24.896924+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -7317,7 +7317,7 @@
       "Education",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:20.267502+00:00",
+    "last_scraped": "2026-11-30T22:47:25.817657+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -7355,7 +7355,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:37:21.283236+00:00",
+    "last_scraped": "2026-11-30T22:47:26.658256+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -7442,7 +7442,7 @@
       "Nonprofit Professional",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:37:22.271655+00:00",
+    "last_scraped": "2026-11-30T22:47:27.506847+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -7487,7 +7487,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:23.344104+00:00",
+    "last_scraped": "2026-11-30T22:47:28.348256+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -7530,7 +7530,7 @@
       "Nonprofit Professional",
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:37:24.302625+00:00",
+    "last_scraped": "2026-11-30T22:47:29.219028+00:00",
     "status": "active",
     "unified_tags": [
       "animals"
@@ -7571,7 +7571,7 @@
       "Advocacy",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:25.571932+00:00",
+    "last_scraped": "2026-11-30T22:47:30.365875+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -7661,7 +7661,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:37:26.514263+00:00",
+    "last_scraped": "2026-11-30T22:47:31.224858+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -7828,7 +7828,7 @@
       "Event Support",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:37:27.503954+00:00",
+    "last_scraped": "2026-11-30T22:47:32.095701+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -7878,7 +7878,7 @@
       "Physical Labor",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:37:28.430549+00:00",
+    "last_scraped": "2026-11-30T22:47:32.950353+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -7919,7 +7919,7 @@
       "Outdoor",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:37:29.475037+00:00",
+    "last_scraped": "2026-11-30T22:47:33.799668+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -7959,7 +7959,7 @@
     "cause_tags": [
       "Clerical"
     ],
-    "last_scraped": "2026-11-23T21:37:31.018600+00:00",
+    "last_scraped": "2026-11-30T22:47:34.651200+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -8000,7 +8000,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:37:31.932859+00:00",
+    "last_scraped": "2026-11-30T22:47:35.494433+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -8039,7 +8039,7 @@
       "Education",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:33.087998+00:00",
+    "last_scraped": "2026-11-30T22:47:36.461556+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities"
@@ -8079,7 +8079,7 @@
       "Clerical",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:37:34.055789+00:00",
+    "last_scraped": "2026-11-30T22:47:37.352516+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -8118,7 +8118,7 @@
     "cause_tags": [
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:37:35.067291+00:00",
+    "last_scraped": "2026-11-30T22:47:38.217456+00:00",
     "status": "active",
     "unified_tags": [
       "crisis_support"
@@ -8155,7 +8155,7 @@
     "cause_tags": [
       "Finance"
     ],
-    "last_scraped": "2026-11-23T21:37:35.989828+00:00",
+    "last_scraped": "2026-11-30T22:47:39.120455+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -8198,7 +8198,7 @@
       "Education",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:37:36.976313+00:00",
+    "last_scraped": "2026-11-30T22:47:39.981030+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -8244,7 +8244,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:37:37.959466+00:00",
+    "last_scraped": "2026-11-30T22:47:40.873559+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -8371,7 +8371,7 @@
       "One Time",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:38.882017+00:00",
+    "last_scraped": "2026-11-30T22:47:41.738610+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -8460,7 +8460,7 @@
       "In-Kind",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:37:39.877349+00:00",
+    "last_scraped": "2026-11-30T22:47:42.626552+00:00",
     "status": "active",
     "unified_tags": [
       "mental_health",
@@ -8596,7 +8596,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:41.399249+00:00",
+    "last_scraped": "2026-11-30T22:47:43.566367+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -8637,7 +8637,7 @@
     "cause_tags": [
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:37:42.365605+00:00",
+    "last_scraped": "2026-11-30T22:47:44.394599+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -8719,7 +8719,7 @@
       "One Time",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:37:43.307805+00:00",
+    "last_scraped": "2026-11-30T22:47:45.269677+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -8760,7 +8760,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:44.309396+00:00",
+    "last_scraped": "2026-11-30T22:47:46.222394+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -8801,7 +8801,7 @@
     "cause_tags": [
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:37:45.292125+00:00",
+    "last_scraped": "2026-11-30T22:47:47.104899+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -8818,6 +8818,48 @@
       "state": "TX",
       "lat": 33.16322,
       "lng": -96.36035,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
+    "id": "mckinney_1345351",
+    "source": "volunteermckinney",
+    "source_url": "https://volunteermckinney.galaxydigital.com/need/detail/?need_id=1345351",
+    "org_name": "Heard-Craig Center for the Arts",
+    "opportunity_title": "Heard Craig Center for the ARTS Check in volunteer for the Flute Choir concert 12/11 4:50 pm",
+    "description_long": "Hello friendsVolunteers Position for Friday, Dec 11th Flute Choir at the check in desk and misc. help Location : Carriage House of the Heard Craig Center for the Arts ARRIVAL: 4: 50 pm until 6 pm ATTIRE : Smart casual or dress Please come and help out, if you want stay to listen. NCL MEMBERS: Mom sign up and put daughters name in the comment section Thanks Lynn",
+    "description_short": "Hello friendsVolunteers Position for Friday, Dec 11th Flute Choir at the check in desk and misc. help Location : Carriage House of the Heard Craig Center for the Arts ARRIVAL: 4: 50 pm until 6 pm ATTIRE : Smart casual or dress Please come and help…",
+    "address": {
+      "state": "TX",
+      "full": "205 west Hunt Street McKinney, TX 75069",
+      "zip": "75069",
+      "city": "McKinney"
+    },
+    "schedule": {},
+    "contact": [],
+    "requirements": null,
+    "cause_tags": [
+      "Event Support",
+      "One Time"
+    ],
+    "last_scraped": "2026-11-30T22:45:35.593722+00:00",
+    "status": "active",
+    "unified_tags": [
+      "arts",
+      "community"
+    ],
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-11",
+      "model": "gpt-4o-mini",
+      "checked_at": "2026-11-23T22:11:43.516428+00:00"
+    },
+    "geo": {
+      "city": "McKinney",
+      "state": "TX",
+      "lat": 33.19765,
+      "lng": -96.61545,
       "precision": "city",
       "resolved_from": "address.city"
     }
@@ -8844,7 +8886,7 @@
       "Physical Labor"
     ],
     "last_scraped": "2026-11-23T21:37:46.322060+00:00",
-    "status": "active",
+    "status": "inactive",
     "unified_tags": [
       "arts",
       "community"
@@ -8884,7 +8926,7 @@
     "cause_tags": [
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:37:47.257287+00:00",
+    "last_scraped": "2026-11-30T22:47:47.900507+00:00",
     "status": "active",
     "unified_tags": [
       "arts",
@@ -8928,11 +8970,11 @@
     },
     "schedule": {},
     "contact": [],
-    "requirements": null,
+    "requirements": "Get Connected Icon Register by Dec 29, 2026",
     "cause_tags": [
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:37:48.173749+00:00",
+    "last_scraped": "2026-11-30T22:47:48.861165+00:00",
     "status": "active",
     "unified_tags": [
       "arts",
@@ -9271,18 +9313,18 @@
     "cause_tags": [
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:37:50.048198+00:00",
+    "last_scraped": "2026-11-30T22:47:50.550024+00:00",
     "status": "active",
+    "unified_tags": [
+      "arts",
+      "community"
+    ],
     "expiry": {
       "kind": "one_time",
       "ends_on": "2026-12-30",
       "model": "gpt-4o-mini",
       "checked_at": "2026-11-23T22:11:43.516428+00:00"
     },
-    "unified_tags": [
-      "arts",
-      "community"
-    ],
     "geo": {
       "city": "McKinney",
       "state": "TX",
@@ -9434,7 +9476,7 @@
       "Event Support",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:37:49.115879+00:00",
+    "last_scraped": "2026-11-30T22:47:49.677054+00:00",
     "status": "active",
     "unified_tags": [
       "arts",
@@ -9604,7 +9646,7 @@
     "cause_tags": [
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:37:52.392974+00:00",
+    "last_scraped": "2026-11-30T22:47:52.326022+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -9649,7 +9691,7 @@
       "Nonprofit Professional",
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:37:53.498396+00:00",
+    "last_scraped": "2026-11-30T22:47:53.206385+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -9774,7 +9816,7 @@
     "cause_tags": [
       "Advocacy"
     ],
-    "last_scraped": "2026-11-23T21:37:58.477488+00:00",
+    "last_scraped": "2026-11-30T22:47:57.647501+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -9813,7 +9855,7 @@
     "cause_tags": [
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:37:51.393285+00:00",
+    "last_scraped": "2026-11-30T22:47:51.456928+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -9852,7 +9894,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:37:54.477243+00:00",
+    "last_scraped": "2026-11-30T22:47:54.103661+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -9894,7 +9936,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:37:55.443454+00:00",
+    "last_scraped": "2026-11-30T22:47:54.949068+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -9939,7 +9981,7 @@
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:56.472053+00:00",
+    "last_scraped": "2026-11-30T22:47:55.813266+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -9977,7 +10019,7 @@
     "cause_tags": [
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:37:57.491713+00:00",
+    "last_scraped": "2026-11-30T22:47:56.793747+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -10022,7 +10064,7 @@
       "Nonprofit Professional",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:37:59.440505+00:00",
+    "last_scraped": "2026-11-30T22:47:58.552676+00:00",
     "status": "active",
     "unified_tags": [
       "crisis_support",
@@ -10063,7 +10105,7 @@
       "Medical",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:38:00.418860+00:00",
+    "last_scraped": "2026-11-30T22:47:59.397229+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -10194,7 +10236,7 @@
       "Nonprofit Professional",
       "Outdoor"
     ],
-    "last_scraped": "2026-11-23T21:38:01.379345+00:00",
+    "last_scraped": "2026-11-30T22:48:00.695931+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -10238,7 +10280,7 @@
       "Medical",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:02.376833+00:00",
+    "last_scraped": "2026-11-30T22:48:03.494243+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -10322,7 +10364,7 @@
       "In-Kind",
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:38:05.906233+00:00",
+    "last_scraped": "2026-11-30T22:48:06.289140+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -10362,7 +10404,7 @@
       "In-Kind",
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:38:03.418487+00:00",
+    "last_scraped": "2026-11-30T22:48:04.424075+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -10402,7 +10444,7 @@
       "In-Kind",
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:38:04.524160+00:00",
+    "last_scraped": "2026-11-30T22:48:05.371132+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -10445,7 +10487,7 @@
       "Social",
       "Food Prep"
     ],
-    "last_scraped": "2026-11-23T21:38:06.817953+00:00",
+    "last_scraped": "2026-11-30T22:48:07.127830+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities",
@@ -10525,7 +10567,7 @@
     "cause_tags": [
       "Advocacy"
     ],
-    "last_scraped": "2026-11-23T21:38:07.886530+00:00",
+    "last_scraped": "2026-11-30T22:48:08.064168+00:00",
     "status": "active",
     "unified_tags": [
       "animals"
@@ -10565,7 +10607,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:38:08.820183+00:00",
+    "last_scraped": "2026-11-30T22:48:09.019614+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -10607,7 +10649,7 @@
       "In-Kind",
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:38:09.775708+00:00",
+    "last_scraped": "2026-11-30T22:48:11.021854+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -10650,7 +10692,7 @@
       "In-Kind",
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:38:10.728587+00:00",
+    "last_scraped": "2026-11-30T22:48:12.778769+00:00",
     "status": "active",
     "unified_tags": [
       "environment",
@@ -10690,7 +10732,7 @@
       "Event Support",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:12.756993+00:00",
+    "last_scraped": "2026-11-30T22:48:15.140447+00:00",
     "status": "active",
     "unified_tags": [
       "crisis_support",
@@ -10736,7 +10778,7 @@
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:11.700350+00:00",
+    "last_scraped": "2026-11-30T22:48:14.221965+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -10763,7 +10805,7 @@
     "source_url": "https://volunteermckinney.galaxydigital.com/need/detail/?need_id=1310852",
     "org_name": "Hope Restored Missions – Restoring Lives, Renewing Hope",
     "opportunity_title": "Inventory Clerk",
-    "description_long": "Hope Restored Missions is seeking a dependable, organized Inventory Clerk to help manage the generous in-kind donations we receive from individuals, businesses, churches, and community partners. This volunteer plays an important role in making sure donated items are properly documented, sorted, organized, and available when our clients need them. The Inventory Lead will receive and process incoming donations, document donated items according to Hope Restored Missions procedures, and help maintain accurate inventory records. This individual will sort clothing, shoes, hygiene products, household goods, and other donated items by category and ensure items are placed in the appropriate storage areas. The Inventory Lead will also help identify items that are running low, overstocked, damaged, or unsuitable for distribution and communicate inventory needs to HRM staff. Primary Responsibilities: Receive, count, and document incoming donations Sort and categorize clothing, shoes, hygiene products, household goods, and other donated items Maintain accurate and organized inventory records Label and organize donated goods for efficient storage and distribution Monitor inventory levels and communicate high-need or low-stock items Assist with preparing items for client distribution and community outreach events Help maintain an orderly, safe, and efficient donation processing area Follow HRM procedures for handling, documenting, and storing donated goods Ideal Volunteer: You are dependable, detail-oriented, comfortable working independently, and able to create order in a busy environment. Basic computer or data-entry skills are helpful. This position may require standing, bending, sorting, and lifting boxes or bags of donated items. Your service helps Hope Restored Missions turn every community donation into meaningful support for individuals and families working toward stability and self-sufficiency.",
+    "description_long": "Hope Restored Missions is seeking a dependable, organized Inventory Clerk to help manage the generous in-kind donations we receive from individuals, businesses, churches, and community partners. This volunteer plays an important role in making sure donated items are properly documented, sorted, organized, and available when our clients need them. The Inventory Lead will receive and process incoming donations, document donated items according to Hope Restored Missions procedures, and help maintain accurate inventory records. This individual will sort clothing, shoes, hygiene products, household goods, and other donated items by category and ensure items are placed in the appropriate storage areas. The Inventory Lead will also help identify items that are running low, overstocked, damaged, or unsuitable for distribution and communicate inventory needs to HRM staff. Primary Responsibilities: Receive, count, and document incoming donations Sort and categorize clothing, shoes, hygiene products, household goods, and other donated items Maintain accurate and organized inventory records Label and organize donated goods for efficient storage and distribution Monitor inventory levels and communicate high-need or low-stock items Assist with preparing items for client distribution and community outreach events Help maintain an orderly, safe, and efficient donation processing area Follow HRM procedures for handling, documenting, and storing donated goods *9:30 am - 1 pm or 1 - 4 pm (other shifts may be considered upon request) Closed Dec. 21, 2026 to Jan.3, 2027 *Interview required Ideal Volunteer: You are dependable, detail-oriented, comfortable working independently, and able to create order in a busy environment. Basic computer or data-entry skills are helpful. This position may require standing, bending, sorting, and lifting boxes or bags of donated items. Your service helps Hope Restored Missions turn every community donation into meaningful support for individuals and families working toward stability and self-sufficiency.",
     "description_short": "Hope Restored Missions is seeking a dependable, organized Inventory Clerk to help manage the generous in-kind donations we receive from individuals, businesses, churches, and community partners. This volunteer plays an important role in making sure…",
     "address": {
       "state": "TX",
@@ -10781,7 +10823,7 @@
       "Skilled Labor",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:38:14.493184+00:00",
+    "last_scraped": "2026-11-30T22:48:16.216419+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -10821,7 +10863,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:38:15.514102+00:00",
+    "last_scraped": "2026-11-30T22:48:17.280451+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -10859,7 +10901,7 @@
     "cause_tags": [
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:38:25.597396+00:00",
+    "last_scraped": "2026-11-30T22:48:26.249538+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -10896,7 +10938,7 @@
     "cause_tags": [
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:26.678208+00:00",
+    "last_scraped": "2026-11-30T22:48:27.171483+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -10935,7 +10977,7 @@
     "cause_tags": [
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:27.676221+00:00",
+    "last_scraped": "2026-11-30T22:48:28.014763+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -10973,7 +11015,7 @@
     "cause_tags": [
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:38:28.604659+00:00",
+    "last_scraped": "2026-11-30T22:48:28.923502+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -11010,7 +11052,7 @@
     "cause_tags": [
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:38:29.996890+00:00",
+    "last_scraped": "2026-11-30T22:48:29.815114+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -11053,7 +11095,7 @@
       "Education",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:38:16.471433+00:00",
+    "last_scraped": "2026-11-30T22:48:18.134020+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -11091,7 +11133,7 @@
     "cause_tags": [
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:38:18.689949+00:00",
+    "last_scraped": "2026-11-30T22:48:19.957145+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -11121,20 +11163,17 @@
     "description_long": "Join us in making a real difference in the lives of our homeless neighbors by helping them overcome barriers and rebuild their lives. As a Case Aide, you'll play a crucial role in removing barriers and facilitating access to housing support programs for those in need. Our agency is committed to providing trauma-informed care, ensuring every person we serve is treated with dignity, compassion, respect, and understanding. Working closely with our dedicated case managers, your main tasks will involve engaging with clients, gathering essential information, and assisting in their enrollment process into a housing support program. Don't worry if you're new to this - comprehensive training will be provided to ensure you're equipped with the knowledge and skills needed to make a real difference. To ensure we provide consistent support and maintain efficient service, we ask that case aides come at least 2 days a week and spend at least 3.5 hours per day. We are open to clients 10 am - 4 pm, Monday through Friday , except for national holidays and other specially designated dates which will be posted on our website. Make a meaningful impact and join our team today! HRM Mission Hope Restored Missions is committed to restoring hope to the poor, especially the homeless community, through ongoing supportive relationships that provide advocacy, guidance, and resource connections so that our less fortunate neighbors can overcome barriers and reach their full life-sustaining potential. We approach this work through a trauma-informed lens, recognizing the impact of trauma and striving to create a safe, supportive, and empowering environment for all.",
     "description_short": "Join us in making a real difference in the lives of our homeless neighbors by helping them overcome barriers and rebuild their lives. As a Case Aide, you'll play a crucial role in removing barriers and facilitating access to housing support programs…",
     "address": {
-      "state": "TX",
-      "full": "1947 Ave K Suite 300 Plano, TX 75074",
-      "zip": "75074",
-      "city": "Plano"
+      "state": "TX"
     },
     "schedule": {},
     "contact": [],
-    "requirements": "Get Connected Icon 21 and older",
+    "requirements": "Get Connected Icon 21 and older Get Connected Icon Virtual Opportunity",
     "cause_tags": [
       "Advocacy",
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:19.794582+00:00",
+    "last_scraped": "2026-11-30T22:48:20.981300+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -11147,12 +11186,12 @@
       "checked_at": "2026-07-25T20:49:38.869106+00:00"
     },
     "geo": {
-      "city": "Plano",
+      "city": "McKinney",
       "state": "TX",
-      "lat": 33.01368,
-      "lng": -96.69251,
+      "lat": 33.19765,
+      "lng": -96.61545,
       "precision": "city",
-      "resolved_from": "address.city"
+      "resolved_from": "source.default"
     }
   },
   {
@@ -11172,7 +11211,7 @@
     "cause_tags": [
       "Board Service"
     ],
-    "last_scraped": "2026-11-23T21:38:21.735402+00:00",
+    "last_scraped": "2026-11-30T22:48:22.842720+00:00",
     "status": "active",
     "unified_tags": [
       "children"
@@ -11213,7 +11252,7 @@
       "Advocacy",
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:38:22.700277+00:00",
+    "last_scraped": "2026-11-30T22:48:23.667429+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -11253,7 +11292,7 @@
       "Nonprofit Professional",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:38:23.708336+00:00",
+    "last_scraped": "2026-11-30T22:48:24.492461+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -11296,7 +11335,7 @@
       "Food Prep",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:24.657896+00:00",
+    "last_scraped": "2026-11-30T22:48:25.344309+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -11380,7 +11419,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:38:17.752314+00:00",
+    "last_scraped": "2026-11-30T22:48:19.048449+00:00",
     "status": "active",
     "unified_tags": [
       "environment"
@@ -11423,7 +11462,7 @@
       "Event Support",
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:38:20.711528+00:00",
+    "last_scraped": "2026-11-30T22:48:21.951686+00:00",
     "status": "active",
     "unified_tags": [
       "environment",
@@ -11464,7 +11503,7 @@
     "cause_tags": [
       "Food Prep"
     ],
-    "last_scraped": "2026-11-23T21:38:30.990931+00:00",
+    "last_scraped": "2026-11-30T22:48:30.680334+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -11546,7 +11585,7 @@
       "Advocacy",
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:38:40.817117+00:00",
+    "last_scraped": "2026-11-30T22:48:42.007885+00:00",
     "status": "active",
     "unified_tags": [
       "mental_health",
@@ -11590,7 +11629,7 @@
       "Physical Labor",
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:38:32.082830+00:00",
+    "last_scraped": "2026-11-30T22:48:31.584542+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -11672,7 +11711,7 @@
       "Physical Labor",
       "Outdoor"
     ],
-    "last_scraped": "2026-11-23T21:38:33.071023+00:00",
+    "last_scraped": "2026-11-30T22:48:32.454532+00:00",
     "status": "active",
     "unified_tags": [
       "environment",
@@ -11717,7 +11756,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:34.078719+00:00",
+    "last_scraped": "2026-11-30T22:48:33.287965+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -11758,7 +11797,7 @@
       "Event Support",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:38:36.016610+00:00",
+    "last_scraped": "2026-11-30T22:48:35.243064+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -11802,7 +11841,7 @@
       "Event Support",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:35.061151+00:00",
+    "last_scraped": "2026-11-30T22:48:34.277907+00:00",
     "status": "active",
     "unified_tags": [
       "mental_health",
@@ -11840,7 +11879,7 @@
     "cause_tags": [
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:38:37.227953+00:00",
+    "last_scraped": "2026-11-30T22:48:37.358691+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -11883,7 +11922,7 @@
       "Medical",
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:38:38.857391+00:00",
+    "last_scraped": "2026-11-30T22:48:39.529273+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -11921,7 +11960,7 @@
     "cause_tags": [
       "Board Service"
     ],
-    "last_scraped": "2026-11-23T21:38:39.829456+00:00",
+    "last_scraped": "2026-11-30T22:48:40.370278+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -12060,7 +12099,7 @@
       "Physical Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:41.750100+00:00",
+    "last_scraped": "2026-11-30T22:48:44.518007+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -12102,7 +12141,7 @@
       "In-Kind",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:43.082729+00:00",
+    "last_scraped": "2026-11-30T22:48:45.897221+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities",
@@ -12455,7 +12494,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:38:44.082449+00:00",
+    "last_scraped": "2026-11-30T22:48:46.901332+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -12493,7 +12532,7 @@
     "cause_tags": [
       "Advocacy"
     ],
-    "last_scraped": "2026-11-23T21:38:45.054259+00:00",
+    "last_scraped": "2026-11-30T22:48:48.436749+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -12534,7 +12573,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:38:46.001637+00:00",
+    "last_scraped": "2026-11-30T22:48:49.976469+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -12581,7 +12620,7 @@
       "Skilled Labor",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:38:46.971604+00:00",
+    "last_scraped": "2026-11-30T22:48:50.908168+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -12625,7 +12664,7 @@
       "Education",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:38:47.934123+00:00",
+    "last_scraped": "2026-11-30T22:48:52.406396+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -12706,7 +12745,7 @@
       "Advocacy",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:49.011232+00:00",
+    "last_scraped": "2026-11-30T22:48:53.244717+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -12748,7 +12787,7 @@
     "cause_tags": [
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:38:50.059298+00:00",
+    "last_scraped": "2026-11-30T22:48:54.169350+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -12878,7 +12917,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:38:51.127541+00:00",
+    "last_scraped": "2026-11-30T22:48:55.043793+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -12921,18 +12960,18 @@
       "Advocacy",
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:38:52.130705+00:00",
+    "last_scraped": "2026-11-30T22:48:55.889592+00:00",
     "status": "active",
+    "unified_tags": [
+      "community",
+      "education"
+    ],
     "expiry": {
       "kind": "unknown",
       "ends_on": null,
       "model": "gpt-4o-mini",
       "checked_at": "2026-11-23T22:11:43.516428+00:00"
     },
-    "unified_tags": [
-      "community",
-      "education"
-    ],
     "geo": {
       "city": "McKinney",
       "state": "TX",
@@ -12963,7 +13002,7 @@
       "Education",
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:38:53.108018+00:00",
+    "last_scraped": "2026-11-30T22:48:56.847587+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -13004,7 +13043,7 @@
       "Social",
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:38:54.046225+00:00",
+    "last_scraped": "2026-11-30T22:48:57.773131+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -13048,7 +13087,7 @@
       "In-Kind",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:38:55.026514+00:00",
+    "last_scraped": "2026-11-30T22:48:58.605230+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -13089,7 +13128,7 @@
       "Education",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:38:56.056482+00:00",
+    "last_scraped": "2026-11-30T22:48:59.462277+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -13132,7 +13171,7 @@
       "Advocacy",
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:38:57.348483+00:00",
+    "last_scraped": "2026-11-30T22:49:00.356526+00:00",
     "status": "active",
     "unified_tags": [
       "veterans",
@@ -13175,7 +13214,7 @@
       "Social",
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:38:58.363845+00:00",
+    "last_scraped": "2026-11-30T22:49:01.236278+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -13216,7 +13255,7 @@
     "cause_tags": [
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:38:59.445746+00:00",
+    "last_scraped": "2026-11-30T22:49:02.571559+00:00",
     "status": "active",
     "unified_tags": [
       "arts",
@@ -13259,7 +13298,7 @@
       "Food Prep",
       "Outdoor"
     ],
-    "last_scraped": "2026-11-23T21:39:00.463843+00:00",
+    "last_scraped": "2026-11-30T22:49:03.635458+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -13298,7 +13337,7 @@
       "Clerical",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:39:01.509995+00:00",
+    "last_scraped": "2026-11-30T22:49:04.574748+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -13336,7 +13375,7 @@
     "cause_tags": [
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:39:02.643617+00:00",
+    "last_scraped": "2026-11-30T22:49:05.461363+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -13402,36 +13441,35 @@
     }
   },
   {
-    "id": "mckinney_1345351",
+    "id": "mckinney_1348071",
     "source": "volunteermckinney",
-    "source_url": "https://volunteermckinney.galaxydigital.com/need/detail/?need_id=1345351",
-    "org_name": "Heard-Craig Center for the Arts",
-    "opportunity_title": "NCL Sunflower Chapter Check in Duo for the Flute Choir concert 12/11 4:50 pm",
-    "description_long": "Hello friends Position for Friday, Dec 11th Flute Choir at the check in desk and misc. help Location : Carriage House of the Heard Craig Center for the Arts ARRIVAL: 4: 50 pm until 6 pm ATTIRE : Smart casual or dress Please come and help out, if you want stay to listen. Mom sign up and put daughters name in the comment section Thanks Lynn",
-    "description_short": "Hello friends Position for Friday, Dec 11th Flute Choir at the check in desk and misc. help Location : Carriage House of the Heard Craig Center for the Arts ARRIVAL: 4: 50 pm until 6 pm ATTIRE : Smart casual or dress Please come and help out, if you…",
+    "source_url": "https://volunteermckinney.galaxydigital.com/need/detail/?need_id=1348071",
+    "org_name": "Especially Needed",
+    "opportunity_title": "NEED VOLUNTEERS - Special Needs time with Santa",
+    "description_long": "We have a fun and heart warming volunteer opportunity available for our Especially Needed volunteers. On December 5th we will host our annual \"Special Time with Santa\" for our families with disabilities. Santa and his special guests will be attending plus hot cocoa and cookies will be served. Mom and Dad can relax while the kids have their photo taken with Santa. SIGN UP TO VOLUNTEER at https://SantaENVolunteer2026.eventbrite.com . The event will be held on December 5th from 10:00 am to 2:00 pm at Christ Fellowship in McKinney (2801 Orchid Dr, McKinney, TX 75072) and we need your help! VOLUNTEERS SHIFTS are: - 8am-9:30am or - 9:30am-2:15pm. Please check out the volunteer slots we have open and see how you can help make a wonderful difference in the lives of some really special families! SIGN UP TO VOLUNTEER at https://SantaENVolunteer2026.eventbrite.com .",
+    "description_short": "We have a fun and heart warming volunteer opportunity available for our Especially Needed volunteers. On December 5th we will host our annual \"Special Time with Santa\" for our families with disabilities. Santa and his special guests will be…",
     "address": {
       "state": "TX",
-      "full": "205 west Hunt Street McKinney, TX 75069",
-      "zip": "75069",
+      "full": "2801 Orchid Drive McKinney, TX 75070",
+      "zip": "75070",
       "city": "McKinney"
     },
     "schedule": {},
     "contact": [],
-    "requirements": null,
+    "requirements": "Get Connected Icon 16 and older Get Connected Icon Register by Dec 4, 2026",
     "cause_tags": [
-      "Event Support",
-      "One Time"
+      "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:39:05.254829+00:00",
+    "last_scraped": "2026-11-30T22:49:08.079135+00:00",
     "status": "active",
     "expiry": {
       "kind": "one_time",
-      "ends_on": "2026-12-11",
+      "ends_on": "2026-12-05",
       "model": "gpt-4o-mini",
-      "checked_at": "2026-11-23T22:11:43.516428+00:00"
+      "checked_at": "2026-11-30T23:20:25.595297+00:00"
     },
     "unified_tags": [
-      "arts",
+      "disabilities",
       "community"
     ],
     "geo": {
@@ -13506,7 +13544,7 @@
     "cause_tags": [
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:39:04.191050+00:00",
+    "last_scraped": "2026-11-30T22:49:06.264240+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -13546,7 +13584,7 @@
       "In-Kind",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:39:06.325859+00:00",
+    "last_scraped": "2026-11-30T22:49:07.162665+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -13593,7 +13631,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:39:07.411681+00:00",
+    "last_scraped": "2026-11-30T22:49:08.958181+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -13634,7 +13672,7 @@
       "Physical Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:39:08.572003+00:00",
+    "last_scraped": "2026-11-30T22:49:09.961410+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -13673,7 +13711,7 @@
     "cause_tags": [
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:39:09.624905+00:00",
+    "last_scraped": "2026-11-30T22:49:10.800132+00:00",
     "status": "active",
     "unified_tags": [
       "legal",
@@ -13715,7 +13753,7 @@
     "cause_tags": [
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:39:10.591925+00:00",
+    "last_scraped": "2026-11-30T22:49:11.696374+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -13757,7 +13795,7 @@
       "Medical",
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:39:11.574916+00:00",
+    "last_scraped": "2026-11-30T22:49:12.620696+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -13799,7 +13837,7 @@
       "In-Kind",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:39:12.518463+00:00",
+    "last_scraped": "2026-11-30T22:49:13.498832+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -13882,7 +13920,7 @@
       "One Time"
     ],
     "last_scraped": "2026-11-23T21:39:13.613524+00:00",
-    "status": "active",
+    "status": "inactive",
     "unified_tags": [
       "community",
       "veterans",
@@ -14019,7 +14057,7 @@
       "Medical",
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:39:15.583318+00:00",
+    "last_scraped": "2026-11-30T22:49:15.280490+00:00",
     "status": "active",
     "unified_tags": [
       "health"
@@ -14058,7 +14096,7 @@
     "cause_tags": [
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:39:14.583940+00:00",
+    "last_scraped": "2026-11-30T22:49:14.399839+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -14143,7 +14181,7 @@
       "Physical Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:39:16.661397+00:00",
+    "last_scraped": "2026-11-30T22:49:16.175459+00:00",
     "status": "active",
     "unified_tags": [
       "crisis_support",
@@ -14186,7 +14224,7 @@
       "Outdoor",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:39:17.693310+00:00",
+    "last_scraped": "2026-11-30T22:49:17.670467+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -14269,7 +14307,7 @@
     "cause_tags": [
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:39:18.733862+00:00",
+    "last_scraped": "2026-11-30T22:49:18.515547+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -14310,7 +14348,7 @@
     "cause_tags": [
       "Advocacy"
     ],
-    "last_scraped": "2026-11-23T21:39:20.196047+00:00",
+    "last_scraped": "2026-11-30T22:49:19.544159+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -14352,7 +14390,7 @@
     "cause_tags": [
       "Advocacy"
     ],
-    "last_scraped": "2026-11-23T21:39:21.202759+00:00",
+    "last_scraped": "2026-11-30T22:49:21.215587+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -14393,7 +14431,7 @@
     "cause_tags": [
       "Advocacy"
     ],
-    "last_scraped": "2026-11-23T21:39:22.202524+00:00",
+    "last_scraped": "2026-11-30T22:49:22.301930+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -14432,7 +14470,7 @@
     "cause_tags": [
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:39:23.544550+00:00",
+    "last_scraped": "2026-11-30T22:49:23.220906+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -14474,7 +14512,7 @@
       "Advocacy",
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:39:24.804524+00:00",
+    "last_scraped": "2026-11-30T22:49:24.421254+00:00",
     "status": "active",
     "unified_tags": [
       "mental_health",
@@ -14512,7 +14550,7 @@
     "cause_tags": [
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:39:26.016476+00:00",
+    "last_scraped": "2026-11-30T22:49:25.261010+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -14554,7 +14592,7 @@
     "cause_tags": [
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:39:27.000810+00:00",
+    "last_scraped": "2026-11-30T22:49:26.451391+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -14638,7 +14676,7 @@
       "Advocacy",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:39:27.948819+00:00",
+    "last_scraped": "2026-11-30T22:49:27.317581+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -14724,7 +14762,7 @@
       "Physical Labor",
       "Outdoor"
     ],
-    "last_scraped": "2026-11-23T21:39:29.436425+00:00",
+    "last_scraped": "2026-11-30T22:49:28.182176+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -14805,7 +14843,7 @@
       "Outdoor",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:39:30.424848+00:00",
+    "last_scraped": "2026-11-30T22:49:29.045559+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -14848,7 +14886,7 @@
       "Physical Labor",
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:39:31.404481+00:00",
+    "last_scraped": "2026-11-30T22:49:29.948310+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -14888,7 +14926,7 @@
     "cause_tags": [
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:39:32.389887+00:00",
+    "last_scraped": "2026-11-30T22:49:30.798136+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -14931,7 +14969,7 @@
       "Clerical",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:39:33.359856+00:00",
+    "last_scraped": "2026-11-30T22:49:31.641707+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -15010,7 +15048,7 @@
     "cause_tags": [
       "Clerical"
     ],
-    "last_scraped": "2026-11-23T21:39:34.320693+00:00",
+    "last_scraped": "2026-11-30T22:49:33.282034+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -15087,7 +15125,7 @@
       "Event Support",
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:39:35.328788+00:00",
+    "last_scraped": "2026-11-30T22:49:34.250732+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -15132,7 +15170,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:39:36.298110+00:00",
+    "last_scraped": "2026-11-30T22:49:35.085591+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -15175,7 +15213,7 @@
       "Court Mandated",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:39:37.350486+00:00",
+    "last_scraped": "2026-11-30T22:49:36.209538+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -15215,7 +15253,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:39:38.292273+00:00",
+    "last_scraped": "2026-11-30T22:49:37.087809+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -15298,7 +15336,7 @@
     "cause_tags": [
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:39:39.364494+00:00",
+    "last_scraped": "2026-11-30T22:49:38.222489+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -15340,7 +15378,7 @@
       "Board Service",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:39:40.339823+00:00",
+    "last_scraped": "2026-11-30T22:49:39.111239+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities",
@@ -15384,7 +15422,7 @@
       "Event Support",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:39:41.318947+00:00",
+    "last_scraped": "2026-11-30T22:49:40.090965+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities",
@@ -15947,7 +15985,7 @@
       "In-Kind",
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:39:50.452134+00:00",
+    "last_scraped": "2026-11-30T22:49:48.612700+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -15989,7 +16027,7 @@
       "Education",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:40:17.191868+00:00",
+    "last_scraped": "2026-11-30T22:50:09.364173+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -16034,7 +16072,7 @@
       "Event Support",
       "Outdoor"
     ],
-    "last_scraped": "2026-11-23T21:39:42.419063+00:00",
+    "last_scraped": "2026-11-30T22:49:41.049367+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -16073,7 +16111,7 @@
     "cause_tags": [
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:39:43.552102+00:00",
+    "last_scraped": "2026-11-30T22:49:41.944183+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -16113,7 +16151,7 @@
       "Event Support",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:39:44.513635+00:00",
+    "last_scraped": "2026-11-30T22:49:42.879725+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -16151,7 +16189,7 @@
       "Nonprofit Professional",
       "Clerical"
     ],
-    "last_scraped": "2026-11-23T21:39:45.475457+00:00",
+    "last_scraped": "2026-11-30T22:49:43.757461+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -16189,7 +16227,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:39:46.525158+00:00",
+    "last_scraped": "2026-11-30T22:49:44.717292+00:00",
     "status": "active",
     "unified_tags": [
       "mental_health",
@@ -16230,7 +16268,7 @@
     "cause_tags": [
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:39:47.431401+00:00",
+    "last_scraped": "2026-11-30T22:49:45.903880+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -16366,7 +16404,7 @@
       "Outdoor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:39:48.441562+00:00",
+    "last_scraped": "2026-11-30T22:49:46.804837+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -16404,7 +16442,7 @@
     "cause_tags": [
       "Advocacy"
     ],
-    "last_scraped": "2026-11-23T21:39:49.449931+00:00",
+    "last_scraped": "2026-11-30T22:49:47.711374+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -16447,7 +16485,7 @@
       "Nonprofit Professional",
       "Outdoor"
     ],
-    "last_scraped": "2026-11-23T21:39:51.411576+00:00",
+    "last_scraped": "2026-11-30T22:49:49.443487+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -16489,7 +16527,7 @@
       "In-Kind",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:39:52.391263+00:00",
+    "last_scraped": "2026-11-30T22:49:50.373438+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -16606,7 +16644,7 @@
       "Advocacy",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:39:53.746872+00:00",
+    "last_scraped": "2026-11-30T22:49:51.312791+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -16645,7 +16683,7 @@
       "Skilled Labor",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:39:54.748566+00:00",
+    "last_scraped": "2026-11-30T22:49:52.235027+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -16683,7 +16721,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:39:55.761730+00:00",
+    "last_scraped": "2026-11-30T22:49:53.124453+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -16722,7 +16760,7 @@
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:39:56.868369+00:00",
+    "last_scraped": "2026-11-30T22:49:54.000019+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -16763,7 +16801,7 @@
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:39:57.901327+00:00",
+    "last_scraped": "2026-11-30T22:49:54.944050+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -16802,7 +16840,7 @@
       "In-Kind",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:39:59.484652+00:00",
+    "last_scraped": "2026-11-30T22:49:55.829861+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -16881,7 +16919,7 @@
     "cause_tags": [
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:40:00.789578+00:00",
+    "last_scraped": "2026-11-30T22:49:56.751112+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -16923,7 +16961,7 @@
     "cause_tags": [
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:40:04.339979+00:00",
+    "last_scraped": "2026-11-30T22:49:57.607997+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -16966,7 +17004,7 @@
       "Medical",
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:40:06.566680+00:00",
+    "last_scraped": "2026-11-30T22:49:58.450258+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -17009,7 +17047,7 @@
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:09.857341+00:00",
+    "last_scraped": "2026-11-30T22:50:01.239931+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities",
@@ -17052,7 +17090,7 @@
       "Education",
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:40:10.898219+00:00",
+    "last_scraped": "2026-11-30T22:50:02.068483+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -17094,7 +17132,7 @@
       "Education",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:11.899087+00:00",
+    "last_scraped": "2026-11-30T22:50:03.714760+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities",
@@ -17141,7 +17179,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:07.584321+00:00",
+    "last_scraped": "2026-11-30T22:49:59.349639+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -17185,7 +17223,7 @@
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:08.587055+00:00",
+    "last_scraped": "2026-11-30T22:50:00.372304+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities",
@@ -17228,7 +17266,7 @@
       "Physical Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:12.920113+00:00",
+    "last_scraped": "2026-11-30T22:50:04.652078+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -17269,7 +17307,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:13.940704+00:00",
+    "last_scraped": "2026-11-30T22:50:05.539648+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -17309,7 +17347,7 @@
       "Physical Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:15.192150+00:00",
+    "last_scraped": "2026-11-30T22:50:07.098988+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -17350,7 +17388,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:16.162260+00:00",
+    "last_scraped": "2026-11-30T22:50:08.340708+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -17388,7 +17426,7 @@
       "Event Support",
       "Clerical"
     ],
-    "last_scraped": "2026-11-23T21:40:18.094371+00:00",
+    "last_scraped": "2026-11-30T22:50:10.350507+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -17428,7 +17466,7 @@
     "cause_tags": [
       "Nonprofit Professional"
     ],
-    "last_scraped": "2026-11-23T21:40:19.048228+00:00",
+    "last_scraped": "2026-11-30T22:50:11.259757+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities",
@@ -17560,7 +17598,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:40:20.093517+00:00",
+    "last_scraped": "2026-11-30T22:50:12.207122+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -17598,7 +17636,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:40:21.084568+00:00",
+    "last_scraped": "2026-11-30T22:50:13.067227+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -17637,7 +17675,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:40:22.117869+00:00",
+    "last_scraped": "2026-11-30T22:50:14.000758+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -17680,7 +17718,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:40:23.180852+00:00",
+    "last_scraped": "2026-11-30T22:50:14.829177+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -17719,7 +17757,7 @@
       "In-Kind",
       "One Time"
     ],
-    "last_scraped": "2026-11-23T21:40:24.173116+00:00",
+    "last_scraped": "2026-11-30T22:50:15.702952+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -17768,7 +17806,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:40:25.589995+00:00",
+    "last_scraped": "2026-11-30T22:50:16.514788+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -17810,7 +17848,7 @@
       "Social",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:40:26.610772+00:00",
+    "last_scraped": "2026-11-30T22:50:17.455292+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -17894,7 +17932,7 @@
       "Outdoor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:27.586616+00:00",
+    "last_scraped": "2026-11-30T22:50:18.379938+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -17939,7 +17977,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:40:28.520024+00:00",
+    "last_scraped": "2026-11-30T22:50:19.218415+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -17983,7 +18021,7 @@
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:29.485335+00:00",
+    "last_scraped": "2026-11-30T22:50:20.081871+00:00",
     "status": "active",
     "unified_tags": [
       "arts",
@@ -18024,7 +18062,7 @@
     "cause_tags": [
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:30.443636+00:00",
+    "last_scraped": "2026-11-30T22:50:20.916605+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -18067,7 +18105,7 @@
       "One Time",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:31.388953+00:00",
+    "last_scraped": "2026-11-30T22:50:22.829690+00:00",
     "status": "active",
     "unified_tags": [
       "arts",
@@ -18206,7 +18244,7 @@
       "Skilled Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:32.388202+00:00",
+    "last_scraped": "2026-11-30T22:50:23.800674+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -18245,7 +18283,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:40:36.664206+00:00",
+    "last_scraped": "2026-11-30T22:50:28.226381+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -18286,7 +18324,7 @@
       "Nonprofit Professional",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:33.505856+00:00",
+    "last_scraped": "2026-11-30T22:50:24.694301+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities",
@@ -18369,7 +18407,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:40:34.501860+00:00",
+    "last_scraped": "2026-11-30T22:50:25.537206+00:00",
     "status": "active",
     "unified_tags": [
       "education"
@@ -18379,6 +18417,55 @@
       "ends_on": null,
       "model": "gpt-4o-mini",
       "checked_at": "2026-07-25T20:49:38.869106+00:00"
+    },
+    "geo": {
+      "city": "McKinney",
+      "state": "TX",
+      "lat": 33.19765,
+      "lng": -96.61545,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
+    "id": "mckinney_1331050",
+    "source": "volunteermckinney",
+    "source_url": "https://volunteermckinney.galaxydigital.com/need/detail/?need_id=1331050",
+    "org_name": "Heard-Craig Center for the Arts",
+    "opportunity_title": "Urgent Need:Volunteer Servers: Heard Craig Center for the Arts Sunday Holiday Tea 12/6",
+    "description_long": "Hi Volunteers Older teen or adult Where: HEARD CRAIG CENTER FOR THE ARTS When: Sunday DECEMBER 6TH Time: 1:45 to 4 Pm Resposibilities: We request your volunteer service at the first Sunday Holdiay Tea. We are seeking servers for this community event ATTIRE:: All Black or White top Black skirt of slacks. closed toed shoes, sneakers are welcome. NO minis, shorts jeans tank or halter tops etc.Long hair must be tied back off face Come and be a part of making this event a success Lynn Mayle Volunteer Coordinator",
+    "description_short": "Hi Volunteers Older teen or adult Where: HEARD CRAIG CENTER FOR THE ARTS When: Sunday DECEMBER 6TH Time: 1:45 to 4 Pm Resposibilities: We request your volunteer service at the first Sunday Holdiay Tea. We are seeking servers for this community event…",
+    "address": {
+      "state": "TX",
+      "full": "205 west Hunt Street Mckinney, TX 75069",
+      "zip": "75069",
+      "city": "Mckinney"
+    },
+    "schedule": {},
+    "contact": [],
+    "requirements": null,
+    "cause_tags": [
+      "Event Support",
+      "Physical Labor"
+    ],
+    "last_scraped": "2026-11-30T22:50:26.432403+00:00",
+    "status": "active",
+    "unified_tags": [
+      "arts",
+      "community"
+    ],
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2020-12-06)",
+      "model": "expiry-rule",
+      "checked_at": "2026-10-19T17:12:38.021192+00:00"
+    },
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2020-12-06",
+      "model": "gpt-4o-mini",
+      "checked_at": "2026-10-19T17:12:38.021192+00:00"
     },
     "geo": {
       "city": "McKinney",
@@ -18406,7 +18493,7 @@
     "cause_tags": [
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:40:35.668882+00:00",
+    "last_scraped": "2026-11-30T22:50:27.311936+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -18449,7 +18536,7 @@
       "Bagging groceries",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:40:55.634388+00:00",
+    "last_scraped": "2026-11-30T22:50:44.661197+00:00",
     "status": "active",
     "unified_tags": [
       "food_security",
@@ -18491,7 +18578,7 @@
       "Nonprofit Professional",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:40:58.299810+00:00",
+    "last_scraped": "2026-11-30T22:50:47.081087+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -18531,7 +18618,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:40:37.641909+00:00",
+    "last_scraped": "2026-11-30T22:50:29.083600+00:00",
     "status": "active",
     "unified_tags": [
       "education"
@@ -18571,7 +18658,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:40:38.680888+00:00",
+    "last_scraped": "2026-11-30T22:50:30.140255+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -18613,7 +18700,7 @@
       "Social",
       "Technology"
     ],
-    "last_scraped": "2026-11-23T21:40:39.683953+00:00",
+    "last_scraped": "2026-11-30T22:50:31.355999+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -18652,7 +18739,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:40:40.698111+00:00",
+    "last_scraped": "2026-11-30T22:50:32.300959+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -18690,7 +18777,7 @@
     "cause_tags": [
       "Board Service"
     ],
-    "last_scraped": "2026-11-23T21:40:43.985400+00:00",
+    "last_scraped": "2026-11-30T22:50:35.089589+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -18895,7 +18982,7 @@
       "Advocacy",
       "Finance"
     ],
-    "last_scraped": "2026-11-23T21:40:46.036051+00:00",
+    "last_scraped": "2026-11-30T22:50:36.710687+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -18986,7 +19073,7 @@
     "cause_tags": [
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:40:46.966689+00:00",
+    "last_scraped": "2026-11-30T22:50:37.608692+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -19026,7 +19113,7 @@
       "Clerical",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:47.978143+00:00",
+    "last_scraped": "2026-11-30T22:50:38.442673+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -19052,7 +19139,7 @@
     "source_url": "https://volunteermckinney.galaxydigital.com/need/detail/?need_id=1279622",
     "org_name": "Hope Restored Missions – Restoring Lives, Renewing Hope",
     "opportunity_title": "Volunteer Security Guard",
-    "description_long": "Volunteer Security Guard Hope Restored Missions is seeking dependable and community minded Volunteer Security Guards to help create a safe and welcoming environment for our clients, staff, and volunteers during outreach events and daily operations while being fully committed to providing trauma informed care. Responsibilities include monitoring the premises, assisting with crowd flow, helping de escalate concerns when needed, and reporting safety issues to leadership. Volunteers should be observant, calm under pressure, and committed to serving vulnerable populations with dignity and respect. Prior security, military, or law enforcement experience is preferred but not required.",
+    "description_long": "Volunteer Security Guard Hope Restored Missions is seeking dependable and community minded Volunteer Security Guards to help create a safe and welcoming environment for our clients, staff, and volunteers during outreach events and daily operations while being fully committed to providing trauma informed care. Responsibilities include monitoring the premises, assisting with crowd flow, helping de escalate concerns when needed, and reporting safety issues to leadership. Volunteers should be observant, calm under pressure, and committed to serving vulnerable populations with dignity and respect. Prior security, military, or law enforcement experience is preferred but not required. ***9:30 am - 1 pm or 1 - 4 pm (other shifts may be considered upon request) Closed Dec. 21, 2026 to Jan.3, 2027 *Interview required",
     "description_short": "Volunteer Security Guard Hope Restored Missions is seeking dependable and community minded Volunteer Security Guards to help create a safe and welcoming environment for our clients, staff, and volunteers during outreach events and daily operations…",
     "address": {
       "state": "TX",
@@ -19069,7 +19156,7 @@
       "Physical Labor",
       "Skilled Labor"
     ],
-    "last_scraped": "2026-11-23T21:40:49.196574+00:00",
+    "last_scraped": "2026-11-30T22:50:39.325805+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -19085,55 +19172,6 @@
       "state": "TX",
       "lat": 33.01368,
       "lng": -96.69251,
-      "precision": "city",
-      "resolved_from": "address.city"
-    }
-  },
-  {
-    "id": "mckinney_1331050",
-    "source": "volunteermckinney",
-    "source_url": "https://volunteermckinney.galaxydigital.com/need/detail/?need_id=1331050",
-    "org_name": "Heard-Craig Center for the Arts",
-    "opportunity_title": "Volunteer Servers: Heard Craig Center for the Arts Sunday Holiday Tea 12/6",
-    "description_long": "Hi Volunteers Older teen or adult Where: HEARD CRAIG CENTER FOR THE ARTS When: Sunday DECEMBER 6TH Time: 1:45 to 4 Pm Resposibilities: We request your volunteer service at the first Sunday Holdiay Tea. We are seeking servers for this community event ATTIRE:: All Black or White top Black skirt of slacks. closed toed shoes, sneakers are welcome. NO minis, shorts jeans tank or halter tops etc.Long hair must be tied back off face Come and be a part of making this event a success Lynn Mayle Volunteer Coordinator",
-    "description_short": "Hi Volunteers Older teen or adult Where: HEARD CRAIG CENTER FOR THE ARTS When: Sunday DECEMBER 6TH Time: 1:45 to 4 Pm Resposibilities: We request your volunteer service at the first Sunday Holdiay Tea. We are seeking servers for this community event…",
-    "address": {
-      "state": "TX",
-      "full": "205 west Hunt Street Mckinney, TX 75069",
-      "zip": "75069",
-      "city": "Mckinney"
-    },
-    "schedule": {},
-    "contact": [],
-    "requirements": null,
-    "cause_tags": [
-      "Event Support",
-      "Physical Labor"
-    ],
-    "last_scraped": "2026-11-23T21:40:50.131255+00:00",
-    "status": "active",
-    "unified_tags": [
-      "arts",
-      "community"
-    ],
-    "qc": {
-      "status": "rejected",
-      "category": "expired",
-      "reason": "event date passed (2020-12-06)",
-      "model": "expiry-rule",
-      "checked_at": "2026-10-19T17:12:38.021192+00:00"
-    },
-    "expiry": {
-      "kind": "one_time",
-      "ends_on": "2020-12-06",
-      "model": "gpt-4o-mini",
-      "checked_at": "2026-10-19T17:12:38.021192+00:00"
-    },
-    "geo": {
-      "city": "McKinney",
-      "state": "TX",
-      "lat": 33.19765,
-      "lng": -96.61545,
       "precision": "city",
       "resolved_from": "address.city"
     }
@@ -19201,7 +19239,7 @@
       "Physical Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:41.791286+00:00",
+    "last_scraped": "2026-11-30T22:50:33.291130+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -19282,7 +19320,7 @@
     "cause_tags": [
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:40:43.029253+00:00",
+    "last_scraped": "2026-11-30T22:50:34.284898+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -19413,7 +19451,7 @@
       "Advocacy",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-23T21:40:45.076341+00:00",
+    "last_scraped": "2026-11-30T22:50:35.912278+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -19588,7 +19626,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:40:51.069687+00:00",
+    "last_scraped": "2026-11-30T22:50:40.191890+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -19718,7 +19756,7 @@
       "Advocacy",
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:40:52.218916+00:00",
+    "last_scraped": "2026-11-30T22:50:41.223603+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -19758,7 +19796,7 @@
     "cause_tags": [
       "Outdoor"
     ],
-    "last_scraped": "2026-11-23T21:40:53.217921+00:00",
+    "last_scraped": "2026-11-30T22:50:42.212638+00:00",
     "status": "active",
     "unified_tags": [
       "children",
@@ -19847,7 +19885,7 @@
       "Medical",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:40:54.180438+00:00",
+    "last_scraped": "2026-11-30T22:50:43.228297+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -19889,7 +19927,7 @@
     "cause_tags": [
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:40:56.879992+00:00",
+    "last_scraped": "2026-11-30T22:50:45.617634+00:00",
     "status": "active",
     "unified_tags": [
       "community",
@@ -19937,7 +19975,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:40:59.326212+00:00",
+    "last_scraped": "2026-11-30T22:50:47.971089+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -19965,7 +20003,7 @@
     "source_url": "https://volunteermckinney.galaxydigital.com/need/detail/?need_id=1310845",
     "org_name": "Hope Restored Missions – Restoring Lives, Renewing Hope",
     "opportunity_title": "Warehouse Clerk",
-    "description_long": "Hope Restored Missions is seeking a hands-on, dependable Warehouse Clerk to help keep our donation and distribution warehouse organized and accessible to serve our community. With donations arriving regularly from individuals and community partners, this volunteer helps ensure resources move efficiently from the donation door to the people who need them. The Warehouse Coordinator will oversee the organization and day-to-day flow of donated goods within the warehouse. Responsibilities include maintaining designated storage areas, organizing clothing and other donated items, moving inventory to appropriate locations, restocking client distribution areas, and preparing supplies for outreach events and programs. Primary Responsibilities: Organize and maintain warehouse storage areas. Move incoming donations to designated sorting and storage locations Organize clothing, shoes, hygiene items, household goods, and other resources Restock clothing and client resource areas as needed Pull and prepare inventory for HRM programs, outreach events, and client needs Help maintain clear aisles, accessible storage areas, and a safe warehouse environment Identify storage, organization, and inventory-flow needs and communicate them to HRM staff Assist with receiving, loading, unloading, and moving donations as needed Work collaboratively with the Inventory Lead, staff, and other volunteers to keep donations moving efficiently Ideal Volunteer: You enjoy hands-on work, organization, and creating efficient spaces. You are reliable, proactive, and comfortable working both independently and with a team. This role involves regular movement and may include standing, bending, reaching, and lifting or moving boxes and bags of donated items. The Warehouse Coordinator is a critical part of Hope Restored Missions' operations. By keeping our warehouse organized and ready, you help ensure donated resources reach the individuals and families we serve quickly and with dignity.",
+    "description_long": "Hope Restored Missions is seeking a hands-on, dependable Warehouse Clerk to help keep our donation and distribution warehouse organized and accessible to serve our community. With donations arriving regularly from individuals and community partners, this volunteer helps ensure resources move efficiently from the donation door to the people who need them. The Warehouse Coordinator will oversee the organization and day-to-day flow of donated goods within the warehouse. Responsibilities include maintaining designated storage areas, organizing clothing and other donated items, moving inventory to appropriate locations, restocking client distribution areas, and preparing supplies for outreach events and programs. Primary Responsibilities: Organize and maintain warehouse storage areas. Move incoming donations to designated sorting and storage locations Organize clothing, shoes, hygiene items, household goods, and other resources Restock clothing and client resource areas as needed Pull and prepare inventory for HRM programs, outreach events, and client needs Help maintain clear aisles, accessible storage areas, and a safe warehouse environment Identify storage, organization, and inventory-flow needs and communicate them to HRM staff Assist with receiving, loading, unloading, and moving donations as needed Work collaboratively with the Inventory Lead, staff, and other volunteers to keep donations moving efficiently *9:30 am - 1 pm or 1 - 4 pm (other shifts may be considered upon request) Closed Dec. 21, 2026 to Jan.3, 2027 Ideal Volunteer: You enjoy hands-on work, organization, and creating efficient spaces. You are reliable, proactive, and comfortable working both independently and with a team. This role involves regular movement and may include standing, bending, reaching, and lifting or moving boxes and bags of donated items. The Warehouse Coordinator is a critical part of Hope Restored Missions' operations. By keeping our warehouse organized and ready, you help ensure donated resources reach the individuals and families we serve quickly and with dignity.",
     "description_short": "Hope Restored Missions is seeking a hands-on, dependable Warehouse Clerk to help keep our donation and distribution warehouse organized and accessible to serve our community. With donations arriving regularly from individuals and community partners,…",
     "address": {
       "state": "TX",
@@ -19983,7 +20021,7 @@
       "Physical Labor",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:41:00.647625+00:00",
+    "last_scraped": "2026-11-30T22:50:49.385180+00:00",
     "status": "active",
     "unified_tags": [
       "community"
@@ -20020,7 +20058,7 @@
     "cause_tags": [
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:41:02.101528+00:00",
+    "last_scraped": "2026-11-30T22:50:50.702671+00:00",
     "status": "active",
     "unified_tags": [
       "housing",
@@ -20101,7 +20139,7 @@
     "cause_tags": [
       "Finance"
     ],
-    "last_scraped": "2026-11-23T21:41:03.795682+00:00",
+    "last_scraped": "2026-11-30T22:50:51.757224+00:00",
     "status": "active",
     "unified_tags": [
       "disabilities",
@@ -20142,7 +20180,7 @@
     "cause_tags": [
       "Education"
     ],
-    "last_scraped": "2026-11-23T21:41:04.744979+00:00",
+    "last_scraped": "2026-11-30T22:50:53.237185+00:00",
     "status": "active",
     "unified_tags": [
       "education",
@@ -20185,7 +20223,7 @@
       "Outdoor",
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:41:05.698669+00:00",
+    "last_scraped": "2026-11-30T22:50:54.198734+00:00",
     "status": "active",
     "unified_tags": [
       "animals",
@@ -20227,7 +20265,7 @@
       "Nonprofit Professional",
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:41:06.681206+00:00",
+    "last_scraped": "2026-11-30T22:50:55.085309+00:00",
     "status": "active",
     "unified_tags": [
       "health",
@@ -20269,7 +20307,7 @@
       "Medical",
       "In-Kind"
     ],
-    "last_scraped": "2026-11-23T21:41:07.773432+00:00",
+    "last_scraped": "2026-11-30T22:50:56.171940+00:00",
     "status": "active",
     "unified_tags": [
       "health"
@@ -20309,7 +20347,7 @@
     "cause_tags": [
       "Medical"
     ],
-    "last_scraped": "2026-11-23T21:41:08.777979+00:00",
+    "last_scraped": "2026-11-30T22:50:57.850668+00:00",
     "status": "active",
     "unified_tags": [
       "health"
@@ -20390,7 +20428,7 @@
       "Advocacy",
       "Social"
     ],
-    "last_scraped": "2026-11-23T21:41:10.264312+00:00",
+    "last_scraped": "2026-11-30T22:50:58.847609+00:00",
     "status": "active",
     "unified_tags": [
       "seniors",
@@ -20429,7 +20467,7 @@
     "cause_tags": [
       "Event Support"
     ],
-    "last_scraped": "2026-11-23T21:41:11.374278+00:00",
+    "last_scraped": "2026-11-30T22:50:59.775946+00:00",
     "status": "active",
     "unified_tags": [
       "education",
