@@ -3311,6 +3311,13 @@
       "lng": -96.63888,
       "precision": "city",
       "resolved_from": "org_name"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-05)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-06T15:33:54.451051+00:00"
     }
   },
   {
