@@ -2,7 +2,7 @@
   {
     "id": "dallasdoinggood_body-soul-homeless-program",
     "source": "dallasdoinggood",
-    "source_url": "https://dallasdoinggood.com/event/body-soul-homeless-program/2026-12-05/",
+    "source_url": "https://dallasdoinggood.com/event/body-soul-homeless-program/2026-12-12/",
     "org_name": "Body & Soul Dallas",
     "org_url": "https://www.bodyandsouldallas.org/",
     "opportunity_title": "Body & Soul Homeless Program",
@@ -13,11 +13,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 05, 2026",
+      "date": "Dec 12, 2026",
       "time": "7:00 AM - 9:00 AM",
       "duration": null,
       "recurring": true,
-      "raw": "Dec 05, 2026 | Weekly on Sat | 7:00 AM - 9:00 AM"
+      "raw": "Dec 12, 2026 | Weekly on Sat | 7:00 AM - 9:00 AM"
     },
     "address": {
       "full": "Body &amp; Soul Homeless Program",
@@ -26,7 +26,7 @@
       "zip": "75252"
     },
     "status": "active",
-    "last_scraped": "2026-11-30T22:53:33.461902+00:00",
+    "last_scraped": "2026-12-07T23:13:01.741217+00:00",
     "unified_tags": [
       "housing",
       "community",
@@ -75,7 +75,7 @@
       "zip": "76022"
     },
     "status": "active",
-    "last_scraped": "2026-11-30T22:53:33.462067+00:00",
+    "last_scraped": "2026-12-07T23:13:01.741389+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -96,9 +96,58 @@
     }
   },
   {
+    "id": "dallasdoinggood_breakfast-with-santa",
+    "source": "dallasdoinggood",
+    "source_url": "https://dallasdoinggood.com/event/breakfast-with-santa/",
+    "org_name": "Breakfast with Santa",
+    "org_url": null,
+    "opportunity_title": "Breakfast with Santa",
+    "description_short": "St. Luke and Upbring are partnering to host the Dallas Foster In Texas Christmas Party, an opportunity for staff and foster families to have breakfast with Santa, connect over hot cocoa, and create…",
+    "description_long": "St. Luke and Upbring are partnering to host the Dallas Foster In Texas Christmas Party, an opportunity for staff and foster families to have breakfast with Santa, connect over hot cocoa, and create holiday memories. We are looking for 10 volunteers to help facilitate this event. Volunteer Roles: Setup and Decor Hot Cocoa Bar Kitchen Staff Breakfast Servers Pictures with Santa Craft Tables Event Breakdown",
+    "cause_tags": [
+      "Community Health",
+      "Volunteer"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 12, 2026",
+      "time": "8:30 AM - 1:30 PM",
+      "duration": null,
+      "recurring": false,
+      "raw": "Dec 12, 2026 | 8:30 AM - 1:30 PM"
+    },
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "zip": null
+    },
+    "status": "active",
+    "last_scraped": "2026-12-07T23:13:01.741465+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-12",
+      "model": "rule",
+      "checked_at": "2026-12-07T23:40:48.664691+00:00"
+    },
+    "unified_tags": [
+      "children",
+      "foster_care",
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
+    }
+  },
+  {
     "id": "dallasdoinggood_brother-bills-helping-hand-food-pantry",
     "source": "dallasdoinggood",
-    "source_url": "https://dallasdoinggood.com/event/brother-bills-helping-hand-food-pantry/2026-12-03/",
+    "source_url": "https://dallasdoinggood.com/event/brother-bills-helping-hand-food-pantry/2026-12-10/",
     "org_name": "Brother Bill’s Helping Hand Food Pantry",
     "org_url": "https://fwddfw.vomo.org/opportunity/thursday-in-person-grocery-store",
     "opportunity_title": "Brother Bill’s Helping Hand Food Pantry",
@@ -110,11 +159,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 03, 2026",
+      "date": "Dec 10, 2026",
       "time": "8:30 AM - 12:00 PM",
       "duration": null,
       "recurring": true,
-      "raw": "Dec 03, 2026 | Weekly on Thu | 8:30 AM - 12:00 PM"
+      "raw": "Dec 10, 2026 | Weekly on Thu | 8:30 AM - 12:00 PM"
     },
     "address": {
       "full": "3906 North Westmoreland Road, Dallas, TX, 75212",
@@ -123,7 +172,7 @@
       "zip": "75212"
     },
     "status": "active",
-    "last_scraped": "2026-11-30T22:53:33.461278+00:00",
+    "last_scraped": "2026-12-07T23:13:01.740394+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -141,6 +190,53 @@
       "lng": -96.79686,
       "precision": "city",
       "resolved_from": "address.city"
+    }
+  },
+  {
+    "id": "dallasdoinggood_christmas-with-dads-2026-volunteers-sponsors-needed",
+    "source": "dallasdoinggood",
+    "source_url": "https://dallasdoinggood.com/event/christmas-with-dads-2026-volunteers-sponsors-needed/",
+    "org_name": "Trmsouthdallas",
+    "org_url": "https://www.trmsouthdallas.org/",
+    "opportunity_title": "CHRISTmas with Dads 2026 — Volunteers & Sponsors Needed!",
+    "description_short": "Trinity Restoration Ministries is excited to announce our upcoming CHRISTmas with Dads event at the Sanders Estes Unit! 📅 Friday, December 18, 2026 ⏰ 7:30 AM – 4:00 PM This special event brings…",
+    "description_long": "Trinity Restoration Ministries is excited to announce our upcoming CHRISTmas with Dads event at the Sanders Estes Unit! 📅 Friday, December 18, 2026 ⏰ 7:30 AM – 4:00 PM This special event brings fathers and their children together for a day filled with love, laughter, fellowship, and unforgettable CHRISTmas memories. We need your support to make this day special! ❤️ There are several ways you can get involved: • 🎄 Volunteer your time on the day of the event. • 🎁 Sponsor a child through our Angel Tree program. • 🧼 Donate hygiene items for those we serve. Interested in volunteering? Please contact us in advance, as additional information and approval will be required to enter the unit. 📧 admin@trmsouthdallas.org 📞 214-565-0885 We would love to have you partner with us to make this CHRISTmas unforgettable for these families! “Let all that you do be done in love.” — 1 Corinthians 16:14 Together, we can share the love of Christ and bring hope to families this CHRISTmas! ❤️ Trinity Restoration Ministries",
+    "cause_tags": [
+      "Faith/Religion",
+      "Volunteer"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 18, 2026",
+      "time": "7:30 AM - 4:00 PM",
+      "duration": null,
+      "recurring": false,
+      "raw": "Dec 18, 2026 | 7:30 AM - 4:00 PM"
+    },
+    "address": {
+      "full": "Sanders Estes Unit",
+      "city": "Venus",
+      "state": "TX",
+      "zip": "76084"
+    },
+    "status": "active",
+    "last_scraped": "2026-12-07T23:13:01.741669+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-18",
+      "model": "rule",
+      "checked_at": "2026-12-07T23:40:48.664691+00:00"
+    },
+    "unified_tags": [
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
     }
   },
   {
@@ -171,7 +267,7 @@
       "zip": null
     },
     "status": "active",
-    "last_scraped": "2026-11-30T22:53:33.462220+00:00",
+    "last_scraped": "2026-12-07T23:13:01.741936+00:00",
     "unified_tags": [
       "environment",
       "education",
@@ -190,6 +286,104 @@
       "lng": null,
       "precision": "unknown",
       "resolved_from": null
+    }
+  },
+  {
+    "id": "dallasdoinggood_childrens-christmas-party",
+    "source": "dallasdoinggood",
+    "source_url": "https://dallasdoinggood.com/event/childrens-christmas-party/",
+    "org_name": "Voly",
+    "org_url": "https://nexusrecovery.voly.org/opportunity/view.html?id=123693",
+    "opportunity_title": "Children’s Christmas Party",
+    "description_short": "Help set-up and decorate the Nexus Child Development Center, help with arts and crafts, cookie decorating, play games, and more! Create a Voly account to sign up: https://nexusrecovery.voly.org/",
+    "description_long": "Help set-up and decorate the Nexus Child Development Center, help with arts and crafts, cookie decorating, play games, and more! Create a Voly account to sign up: https://nexusrecovery.voly.org/",
+    "cause_tags": [
+      "Addition Recovery",
+      "Good Events",
+      "Volunteer"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 18, 2026",
+      "time": "2:30 PM - 4:00 PM",
+      "duration": null,
+      "recurring": false,
+      "raw": "Dec 18, 2026 | 2:30 PM - 4:00 PM"
+    },
+    "address": {
+      "full": "8733 La Prada Drive",
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75228"
+    },
+    "status": "active",
+    "last_scraped": "2026-12-07T23:13:01.741762+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-18",
+      "model": "rule",
+      "checked_at": "2026-12-07T23:40:48.664691+00:00"
+    },
+    "unified_tags": [
+      "children",
+      "arts",
+      "community"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
+    "id": "dallasdoinggood_dream-center-christmas",
+    "source": "dallasdoinggood",
+    "source_url": "https://dallasdoinggood.com/event/dream-center-christmas/",
+    "org_name": "Dreamcenterdallas",
+    "org_url": "www.dreamcenterdallas.com/events",
+    "opportunity_title": "Dream Center Christmas",
+    "description_short": "Dream Center Dallas is bringing Christmas joy to families across our community! On Saturday, December 19, we’re opening our doors for a free Christmas celebration and planning to give away 3,000 toys…",
+    "description_long": "Dream Center Dallas is bringing Christmas joy to families across our community! On Saturday, December 19, we’re opening our doors for a free Christmas celebration and planning to give away 3,000 toys to children across Dallas. More than gifts, this day is about making sure families feel seen, supported, and celebrated during the Christmas season. Through outrageous generosity and unconditional love, Dream Center Dallas is creating a place where families can experience joy, hope, and the love of their community. The event is completely free and open to the community.",
+    "cause_tags": [
+      "Community Health",
+      "Good Events",
+      "Volunteer"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 19, 2026",
+      "time": "5:00 PM - 7:00 PM",
+      "duration": null,
+      "recurring": false,
+      "raw": "Dec 19, 2026 | 5:00 PM - 7:00 PM"
+    },
+    "address": {
+      "full": "1900 S Ewing Ave",
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75216"
+    },
+    "status": "active",
+    "last_scraped": "2026-12-07T23:13:01.742147+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-19",
+      "model": "rule",
+      "checked_at": "2026-12-07T23:40:48.664691+00:00"
+    },
+    "unified_tags": [
+      "community"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "address.city"
     }
   },
   {
@@ -219,7 +413,7 @@
       "zip": null
     },
     "status": "active",
-    "last_scraped": "2026-11-30T22:53:33.462506+00:00",
+    "last_scraped": "2026-12-07T23:13:01.742431+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -242,7 +436,7 @@
   {
     "id": "dallasdoinggood_food-distribution",
     "source": "dallasdoinggood",
-    "source_url": "https://dallasdoinggood.com/event/food-distribution/2026-11-30/",
+    "source_url": "https://dallasdoinggood.com/event/food-distribution/2026-12-07/",
     "org_name": "Cedar Hill Shares",
     "org_url": "https://cedarhillshares.org/",
     "opportunity_title": "Food Distribution",
@@ -254,11 +448,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Nov 30, 2026",
+      "date": "Dec 07, 2026",
       "time": "10:00 AM - 3:30 PM",
       "duration": null,
       "recurring": true,
-      "raw": "Nov 30, 2026 | Weekly on Mon & Wed | 10:00 AM - 3:30 PM"
+      "raw": "Dec 07, 2026 | Weekly on Mon & Wed | 10:00 AM - 3:30 PM"
     },
     "address": {
       "full": "Cedar Hill Shares Food Pantry",
@@ -267,7 +461,7 @@
       "zip": "75104"
     },
     "status": "active",
-    "last_scraped": "2026-11-30T22:53:33.459409+00:00",
+    "last_scraped": "2026-12-07T23:13:01.738310+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -288,9 +482,57 @@
     }
   },
   {
+    "id": "dallasdoinggood_holiday-gift-shopping-volunteer",
+    "source": "dallasdoinggood",
+    "source_url": "https://dallasdoinggood.com/event/holiday-gift-shopping-volunteer/",
+    "org_name": "Voly",
+    "org_url": "https://nexusrecovery.voly.org/opportunity/view.html?id=124352",
+    "opportunity_title": "Holiday Gift Shopping Volunteer",
+    "description_short": "Help check-in Nexus Family Recovery Center clients, set up the gift shop, separate gifts by ages, refresh tables with toys, and help mom’s pick items. Create a Nexus Voly account to sign up:…",
+    "description_long": "Help check-in Nexus Family Recovery Center clients, set up the gift shop, separate gifts by ages, refresh tables with toys, and help mom’s pick items. Create a Nexus Voly account to sign up: https://nexusrecovery.voly.org/",
+    "cause_tags": [
+      "Addition Recovery",
+      "Volunteer"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 19, 2026",
+      "time": "9:00 AM - 1:00 PM",
+      "duration": null,
+      "recurring": false,
+      "raw": "Dec 19, 2026 | 9:00 AM - 1:00 PM"
+    },
+    "address": {
+      "full": "8733 La Prada Dr",
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75228"
+    },
+    "status": "active",
+    "last_scraped": "2026-12-07T23:13:01.742010+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-19",
+      "model": "rule",
+      "checked_at": "2026-12-07T23:40:48.664691+00:00"
+    },
+    "unified_tags": [
+      "community",
+      "children"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
     "id": "dallasdoinggood_job-training-for-adults-with-special-needs",
     "source": "dallasdoinggood",
-    "source_url": "https://dallasdoinggood.com/event/job-training-for-adults-with-special-needs/2026-12-01/",
+    "source_url": "https://dallasdoinggood.com/event/job-training-for-adults-with-special-needs/2026-12-08/",
     "org_name": "HUGS Cafe",
     "org_url": "https://hugscafe.org/training-academy/",
     "opportunity_title": "Job Training for Adults with Special Needs",
@@ -302,11 +544,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 01, 2026",
+      "date": "Dec 08, 2026",
       "time": "10:00 AM - 3:00 PM",
       "duration": null,
       "recurring": true,
-      "raw": "Dec 01, 2026 | Weekly on Tue & Thu | 10:00 AM - 3:00 PM"
+      "raw": "Dec 08, 2026 | Weekly on Tue & Thu | 10:00 AM - 3:00 PM"
     },
     "address": {
       "full": "11830 Webb Chapel Rd #1200 Dallas, TX 75234",
@@ -315,7 +557,7 @@
       "zip": "75234"
     },
     "status": "active",
-    "last_scraped": "2026-11-30T22:53:33.460636+00:00",
+    "last_scraped": "2026-12-07T23:13:01.739713+00:00",
     "unified_tags": [
       "disabilities",
       "education",

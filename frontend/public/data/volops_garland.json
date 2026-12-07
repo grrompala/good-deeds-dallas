@@ -21,10 +21,10 @@
     "requirements": "Respond",
     "cause_tags": [
       "Teaching/TrainingProgramCity of Garland",
-      "Instagram",
-      "Teaching/Training"
+      "Teaching/Training",
+      "Instagram"
     ],
-    "last_scraped": "2026-11-30T22:44:48.394656+00:00",
+    "last_scraped": "2026-12-07T23:04:03.166689+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -67,13 +67,13 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "General Physical LaborAdministrative/Clerical Support",
-      "Instagram",
-      "General Physical LaborAdministrative/Clerical SupportProgramCommunity Partners",
       "General Physical Labor",
-      "Administrative/Clerical Support"
+      "Instagram",
+      "Administrative/Clerical Support",
+      "General Physical LaborAdministrative/Clerical SupportProgramCommunity Partners",
+      "General Physical LaborAdministrative/Clerical Support"
     ],
-    "last_scraped": "2026-11-30T22:44:57.309241+00:00",
+    "last_scraped": "2026-12-07T23:04:12.081927+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -117,11 +117,11 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Instagram",
       "Physical Labor",
+      "Instagram",
       "Physical LaborProgramVolunteer Litter Program"
     ],
-    "last_scraped": "2026-11-30T22:44:26.594153+00:00",
+    "last_scraped": "2026-12-07T23:03:41.243492+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -164,13 +164,13 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
+      "SocialPhysical Labor",
       "Instagram",
       "SocialPhysical LaborProgramGarland Public Libraries",
       "Social",
-      "SocialPhysical Labor",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-30T22:44:31.902483+00:00",
+    "last_scraped": "2026-12-07T23:03:45.943072+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -214,11 +214,11 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
+      "Skilled Labor",
       "Skilled LaborProgramGarland Public Libraries",
-      "Instagram",
-      "Skilled Labor"
+      "Instagram"
     ],
-    "last_scraped": "2026-11-30T22:44:30.989508+00:00",
+    "last_scraped": "2026-12-07T23:03:45.047008+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -263,10 +263,10 @@
     "requirements": "Respond",
     "cause_tags": [
       "Skilled LaborProgramCity of Garland",
-      "Instagram",
-      "Skilled Labor"
+      "Skilled Labor",
+      "Instagram"
     ],
-    "last_scraped": "2026-11-30T22:44:34.713922+00:00",
+    "last_scraped": "2026-12-07T23:03:48.682735+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -417,11 +417,11 @@
     "contact": [],
     "requirements": "Respond",
     "cause_tags": [
-      "Instagram",
       "Social",
+      "Instagram",
       "SocialProgramCity of Garland"
     ],
-    "last_scraped": "2026-11-30T22:44:39.294207+00:00",
+    "last_scraped": "2026-12-07T23:03:52.997630+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -516,7 +516,7 @@
       "Basic Hand Tools"
     ],
     "last_scraped": "2026-11-30T22:44:17.735293+00:00",
-    "status": "active",
+    "status": "inactive",
     "city": "Garland",
     "state": "TX",
     "expiry": {
@@ -567,21 +567,21 @@
     "requirements": "Respond",
     "cause_tags": [
       "Customer Service/Front Desk",
-      "Data Entry",
-      "Nonprofit/Community Organizing",
       "Marketing",
-      "Technology Support",
-      "Instagram",
-      "Clerical",
-      "Technology",
-      "Public Speaking/Outreach",
-      "Translation/Interpretation",
       "Nonprofit Professional",
+      "Instagram",
+      "Translation/Interpretation",
+      "Nonprofit/Community Organizing",
       "Administrative/Clerical SupportClericalCustomer Service/Front DeskData EntryMarketingNonprofit ProfessionalNonprofit/Community OrganizingPublic Speaking/OutreachTechnologyTechnology SupportTranslation/Interpretation",
       "Administrative/Clerical Support",
-      "Administrative/Clerical SupportClericalCustomer Service/Front DeskData EntryMarketingNonprofit ProfessionalNonprofit/Community OrganizingPublic Speaking/OutreachTechnologyTechnology SupportTranslation/InterpretationProgramCity of Garland"
+      "Technology Support",
+      "Clerical",
+      "Administrative/Clerical SupportClericalCustomer Service/Front DeskData EntryMarketingNonprofit ProfessionalNonprofit/Community OrganizingPublic Speaking/OutreachTechnologyTechnology SupportTranslation/InterpretationProgramCity of Garland",
+      "Technology",
+      "Public Speaking/Outreach",
+      "Data Entry"
     ],
-    "last_scraped": "2026-11-30T22:44:46.560438+00:00",
+    "last_scraped": "2026-12-07T23:04:00.315306+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -625,14 +625,14 @@
     "requirements": "Respond",
     "cause_tags": [
       "Customer Service/Front Desk",
-      "ClericalCustomer Service/Front DeskData EntryTechnology Support",
-      "Data Entry",
-      "Technology Support",
       "Instagram",
+      "ClericalCustomer Service/Front DeskData EntryTechnology SupportProgramCity of Garland",
+      "ClericalCustomer Service/Front DeskData EntryTechnology Support",
       "Clerical",
-      "ClericalCustomer Service/Front DeskData EntryTechnology SupportProgramCity of Garland"
+      "Technology Support",
+      "Data Entry"
     ],
-    "last_scraped": "2026-11-30T22:44:49.337477+00:00",
+    "last_scraped": "2026-12-07T23:04:04.084087+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -782,21 +782,21 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Event Setup/Breakdown",
-      "Landscaping/Lawn Care",
-      "Fence Repair/Carpentry",
-      "Basic Hand Tools",
       "Gardening/Planting",
-      "SocialAdministrative/Clerical SupportBasic Hand ToolsBoard ServiceChainsaw ExperienceConstruction/Building TradesEvent Setup/BreakdownFence Repair/CarpentryGardening/PlantingLandscaping/Lawn CareProgramCity of Garland",
-      "Board Service",
+      "Landscaping/Lawn Care",
       "Instagram",
+      "Administrative/Clerical Support",
       "SocialAdministrative/Clerical SupportBasic Hand ToolsBoard ServiceChainsaw ExperienceConstruction/Building TradesEvent Setup/BreakdownFence Repair/CarpentryGardening/PlantingLandscaping/Lawn Care",
       "Chainsaw Experience",
-      "Administrative/Clerical Support",
+      "Board Service",
+      "Basic Hand Tools",
       "Social",
+      "Fence Repair/Carpentry",
+      "SocialAdministrative/Clerical SupportBasic Hand ToolsBoard ServiceChainsaw ExperienceConstruction/Building TradesEvent Setup/BreakdownFence Repair/CarpentryGardening/PlantingLandscaping/Lawn CareProgramCity of Garland",
+      "Event Setup/Breakdown",
       "Construction/Building Trades"
     ],
-    "last_scraped": "2026-11-30T22:44:27.542882+00:00",
+    "last_scraped": "2026-12-07T23:03:42.124649+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -839,14 +839,14 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Physical LaborSkilled LaborSocial",
-      "Skilled Labor",
       "Instagram",
       "Physical LaborSkilled LaborSocialProgramCity of Garland",
+      "Physical LaborSkilled LaborSocial",
+      "Skilled Labor",
       "Social",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-30T22:44:45.633085+00:00",
+    "last_scraped": "2026-12-07T23:03:59.367048+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -889,11 +889,11 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Instagram",
       "Marketing",
-      "MarketingProgramCity of Garland"
+      "MarketingProgramCity of Garland",
+      "Instagram"
     ],
-    "last_scraped": "2026-11-30T22:44:30.089015+00:00",
+    "last_scraped": "2026-12-07T23:03:44.151134+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -966,6 +966,54 @@
     }
   },
   {
+    "id": "garland_1351965",
+    "source": "volunteergarland",
+    "source_url": "https://www.volunteergarland.org/need/detail/?need_id=1351965",
+    "org_name": "City of Garland",
+    "opportunity_title": "Die Hard-Plaza Theatre - Volunteer Ushers",
+    "description_long": "Volunteer Ushers – Plaza Theatre Location: Plaza Theatre, Garland, Texas Hosted by: City of Garland – Cultural Arts Department Love the arts? Enjoy working with people? Join us as a Volunteer Usher at the Plaza Theatre and help create an unforgettable experience for our patrons! Garland Cultural Arts hosts concerts, theatrical performances, cultural events, and community productions throughout the year. Volunteer Ushers play a vital role in welcoming guests and ensuring events run smoothly. Event: Die Hard More info: Die Hard | Plaza Theatre — Garland, TX | Prekindle Time: 6:30pm - 10:30 PM Position: 5 Ushers needed Responsibilities Volunteers will assist with: Greeting patrons with a warm, professional demeanor Scanning tickets at entry points Assisting guests with seating and directions Serving as event concierges by answering questions about the venue Helping maintain a safe, organized, and enjoyable environment Providing excellent customer service before, during, and after performances Requirements Must be 17 years of age or older (please note the film is rated R) Friendly, reliable, and professional Passion for the arts and community events Strong customer service mindset Comfortable standing for extended periods Willing to follow venue policies and staff direction Meet new people and engage with Garland residents Earn volunteer service hours Wear nice clothes. Black pants/blouse and White shirt/top preferred. Commitment Flexible scheduling based on event calendar Evening and weekend availability preferred",
+    "description_short": "Volunteer Ushers – Plaza Theatre Location: Plaza Theatre, Garland, Texas Hosted by: City of Garland – Cultural Arts Department Love the arts? Enjoy working with people? Join us as a Volunteer Usher at the Plaza Theatre and help create an…",
+    "address": {},
+    "schedule": {
+      "raw": "Calendar Happens On Dec 10, 2026 Time 6:30 PM - 10:30 PM"
+    },
+    "contact": [
+      {
+        "email": "stjones@garlandtx.gov",
+        "phone": null,
+        "raw": "Site Supervisor Clipboard 1 Shift Steve Jones Envelope 1 Shift stjones@garlandtx.gov"
+      }
+    ],
+    "requirements": "Respond",
+    "cause_tags": [
+      "Instagram",
+      "Ushering/Guest Services",
+      "Ushering/Guest ServicesProgramCity of Garland"
+    ],
+    "last_scraped": "2026-12-07T23:03:32.514288+00:00",
+    "status": "active",
+    "city": "Garland",
+    "state": "TX",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-10",
+      "model": "gpt-4o-mini",
+      "checked_at": "2026-12-07T23:40:26.026519+00:00"
+    },
+    "unified_tags": [
+      "arts",
+      "community"
+    ],
+    "geo": {
+      "city": "Garland",
+      "state": "TX",
+      "lat": 32.91262,
+      "lng": -96.63888,
+      "precision": "city",
+      "resolved_from": "org_name"
+    }
+  },
+  {
     "id": "garland_1341422",
     "source": "volunteergarland",
     "source_url": "https://www.volunteergarland.org/need/detail/?need_id=1341422",
@@ -986,11 +1034,11 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Instagram",
       "General Physical LaborProgramEnvironmental, Beautification, Community Improvement",
-      "General Physical Labor"
+      "General Physical Labor",
+      "Instagram"
     ],
-    "last_scraped": "2026-11-30T22:44:56.434850+00:00",
+    "last_scraped": "2026-12-07T23:04:11.286660+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -1139,11 +1187,11 @@
     "contact": [],
     "requirements": "Respond",
     "cause_tags": [
-      "Instagram",
       "Physical LaborProgramCity of Garland",
-      "Physical Labor"
+      "Physical Labor",
+      "Instagram"
     ],
-    "last_scraped": "2026-11-30T22:44:35.638115+00:00",
+    "last_scraped": "2026-12-07T23:03:49.597658+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -1186,13 +1234,13 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
+      "Instagram",
       "SocialNonprofit/Community Organizing",
       "Nonprofit/Community Organizing",
-      "Instagram",
-      "SocialNonprofit/Community OrganizingProgramCommunity Partners",
-      "Social"
+      "Social",
+      "SocialNonprofit/Community OrganizingProgramCommunity Partners"
     ],
-    "last_scraped": "2026-11-30T22:44:52.702838+00:00",
+    "last_scraped": "2026-12-07T23:04:07.458196+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -1237,13 +1285,13 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
+      "Instagram",
       "SocialNonprofit/Community Organizing",
       "Nonprofit/Community Organizing",
-      "Instagram",
-      "SocialNonprofit/Community OrganizingProgramCommunity Partners",
-      "Social"
+      "Social",
+      "SocialNonprofit/Community OrganizingProgramCommunity Partners"
     ],
-    "last_scraped": "2026-11-30T22:44:13.088934+00:00",
+    "last_scraped": "2026-12-07T23:03:28.198243+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -1726,11 +1774,11 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Instagram",
       "Physical LaborProgramCity of Garland",
-      "Physical Labor"
+      "Physical Labor",
+      "Instagram"
     ],
-    "last_scraped": "2026-11-30T22:44:37.447860+00:00",
+    "last_scraped": "2026-12-07T23:03:51.289419+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -1768,14 +1816,14 @@
     "contact": [],
     "requirements": "Respond",
     "cause_tags": [
-      "SocialPhysical LaborTechnologyProgramCity of Garland",
       "Instagram",
+      "Social",
+      "Physical Labor",
       "Technology",
       "SocialPhysical LaborTechnology",
-      "Social",
-      "Physical Labor"
+      "SocialPhysical LaborTechnologyProgramCity of Garland"
     ],
-    "last_scraped": "2026-11-30T22:44:38.412338+00:00",
+    "last_scraped": "2026-12-07T23:03:52.138617+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -1815,11 +1863,11 @@
     "cause_tags": [
       "Instagram",
       "SocialTechnology",
+      "Social",
       "Technology",
-      "SocialTechnologyProgramCity of Garland",
-      "Social"
+      "SocialTechnologyProgramCity of Garland"
     ],
-    "last_scraped": "2026-11-30T22:44:36.577899+00:00",
+    "last_scraped": "2026-12-07T23:03:50.454661+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -1863,14 +1911,14 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
+      "Instagram",
       "Physical LaborSkilled LaborSocial",
       "Skilled Labor",
       "Physical LaborSkilled LaborSocialProgramGarland Cares Program",
-      "Instagram",
       "Social",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-30T22:44:25.664349+00:00",
+    "last_scraped": "2026-12-07T23:03:40.254661+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -1914,14 +1962,14 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
+      "Instagram",
       "Physical LaborSkilled LaborSocial",
       "Skilled Labor",
       "Physical LaborSkilled LaborSocialProgramGarland Cares Program",
-      "Instagram",
       "Social",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-30T22:44:44.700269+00:00",
+    "last_scraped": "2026-12-07T23:03:58.454878+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -2081,14 +2129,14 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
+      "Instagram",
       "Physical LaborSkilled LaborSocial",
       "Skilled Labor",
       "Physical LaborSkilled LaborSocialProgramGarland Cares Program",
-      "Instagram",
       "Social",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-30T22:44:41.874574+00:00",
+    "last_scraped": "2026-12-07T23:03:55.725338+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -2131,13 +2179,13 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Fence Repair/Carpentry",
-      "Instagram",
-      "Construction/Building TradesFence Repair/CarpentryProgramGarland Cares Program",
       "Construction/Building TradesFence Repair/Carpentry",
+      "Construction/Building TradesFence Repair/CarpentryProgramGarland Cares Program",
+      "Instagram",
+      "Fence Repair/Carpentry",
       "Construction/Building Trades"
     ],
-    "last_scraped": "2026-11-30T22:44:55.472845+00:00",
+    "last_scraped": "2026-12-07T23:04:10.228152+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -2325,7 +2373,7 @@
       "SocialProgramGarland Public Libraries"
     ],
     "last_scraped": "2026-11-30T22:44:16.073658+00:00",
-    "status": "active",
+    "status": "inactive",
     "city": "Garland",
     "state": "TX",
     "unified_tags": [
@@ -2467,26 +2515,26 @@
     "contact": [],
     "requirements": "Respond",
     "cause_tags": [
-      "Event Setup/Breakdown",
       "Event Setup/BreakdownSocialProgramGarland Public Libraries",
       "Instagram",
+      "Social",
       "Event Setup/BreakdownSocial",
-      "Social"
+      "Event Setup/Breakdown"
     ],
-    "last_scraped": "2026-11-30T22:44:20.246026+00:00",
+    "last_scraped": "2026-12-07T23:03:31.548505+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
+    "unified_tags": [
+      "education",
+      "community"
+    ],
     "expiry": {
       "kind": "one_time",
       "ends_on": "2026-12-10",
       "model": "gpt-4o-mini",
       "checked_at": "2026-11-30T23:20:19.877713+00:00"
     },
-    "unified_tags": [
-      "education",
-      "community"
-    ],
     "geo": {
       "city": "Garland",
       "state": "TX",
@@ -2605,13 +2653,13 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Physical LaborSocialProgramCity of Garland",
       "Instagram",
-      "Physical LaborSocial",
+      "Physical LaborSocialProgramCity of Garland",
       "Social",
+      "Physical LaborSocial",
       "Physical Labor"
     ],
-    "last_scraped": "2026-11-30T22:44:40.125693+00:00",
+    "last_scraped": "2026-12-07T23:03:53.816123+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -2747,14 +2795,14 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "SocialPhysical LaborTechnologyProgramCommunity Partners",
       "Instagram",
-      "SocialPhysical LaborTechnology",
-      "Technology",
+      "SocialPhysical LaborTechnologyProgramCommunity Partners",
       "Social",
-      "Physical Labor"
+      "Physical Labor",
+      "Technology",
+      "SocialPhysical LaborTechnology"
     ],
-    "last_scraped": "2026-11-30T22:44:43.659240+00:00",
+    "last_scraped": "2026-12-07T23:03:57.545906+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -2798,14 +2846,14 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "SocialPhysical LaborTechnologyProgramCommunity Partners",
       "Instagram",
-      "SocialPhysical LaborTechnology",
-      "Technology",
+      "SocialPhysical LaborTechnologyProgramCommunity Partners",
       "Social",
-      "Physical Labor"
+      "Physical Labor",
+      "Technology",
+      "SocialPhysical LaborTechnology"
     ],
-    "last_scraped": "2026-11-30T22:44:51.838328+00:00",
+    "last_scraped": "2026-12-07T23:04:06.600701+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -2883,6 +2931,54 @@
     }
   },
   {
+    "id": "garland_1351973",
+    "source": "volunteergarland",
+    "source_url": "https://www.volunteergarland.org/need/detail/?need_id=1351973",
+    "org_name": "City of Garland",
+    "opportunity_title": "Granville Arts Center - Volunteer Ushers",
+    "description_long": "Volunteer Ushers – Granville Arts Center Location: Granville Arts Center, Garland, Texas Hosted by: City of Garland – Cultural Arts Department Love the arts? Enjoy working with people? Join us as a Volunteer Usher at the Granville Arts Center and help create an unforgettable experience for our patrons! Garland Cultural Arts hosts concerts, theatrical performances, cultural events, and community productions throughout the year. Volunteer Ushers play a vital role in welcoming guests and ensuring events run smoothly. Event: Blind Boys of Alabama & Asleep at the Wheel: Go Tell It On The Mountain - A Lone Star Holiday More info: Blind Boys of Alabama & Asleep at the Wheel: Go Tell It On The Mountain - A Lone Star Holiday | Granville Arts Center — Garland, TX | Prekindle Time: 7 PM - 10:30 PM Position: 7 Ushers needed Responsibilities Volunteers will assist with: Greeting patrons with a warm, professional demeanor Scanning tickets at entry points Assisting guests with seating and directions Serving as event concierges by answering questions about the venue Helping maintain a safe, organized, and enjoyable environment Providing excellent customer service before, during, and after performances Requirements Must be 16 years of age or older Friendly, reliable, and professional Passion for the arts and community events Strong customer service mindset Comfortable standing for extended periods Willing to follow venue policies and staff direction Meet new people and engage with Garland residents Earn volunteer service hours Wear nice clothes. Black pants/blouse and White shirt/top preferred. Commitment Flexible scheduling based on event calendar Evening and weekend availability preferred",
+    "description_short": "Volunteer Ushers – Granville Arts Center Location: Granville Arts Center, Garland, Texas Hosted by: City of Garland – Cultural Arts Department Love the arts? Enjoy working with people? Join us as a Volunteer Usher at the Granville Arts Center and…",
+    "address": {},
+    "schedule": {
+      "raw": "Calendar Happens On Dec 17, 2026 Time 7 PM - 10:30 PM"
+    },
+    "contact": [
+      {
+        "email": "stjones@garlandtx.gov",
+        "phone": null,
+        "raw": "Site Supervisor Clipboard 1 Shift Steve Jones Envelope 1 Shift stjones@garlandtx.gov"
+      }
+    ],
+    "requirements": "Respond",
+    "cause_tags": [
+      "Instagram",
+      "Ushering/Guest Services",
+      "Ushering/Guest ServicesProgramCity of Garland"
+    ],
+    "last_scraped": "2026-12-07T23:03:38.335533+00:00",
+    "status": "active",
+    "city": "Garland",
+    "state": "TX",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-17",
+      "model": "gpt-4o-mini",
+      "checked_at": "2026-12-07T23:40:26.026519+00:00"
+    },
+    "unified_tags": [
+      "arts",
+      "community"
+    ],
+    "geo": {
+      "city": "Garland",
+      "state": "TX",
+      "lat": 32.91262,
+      "lng": -96.63888,
+      "precision": "city",
+      "resolved_from": "org_name"
+    }
+  },
+  {
     "id": "garland_1342606",
     "source": "volunteergarland",
     "source_url": "https://www.volunteergarland.org/need/detail/?need_id=1342606",
@@ -2898,10 +2994,10 @@
     "requirements": "Respond",
     "cause_tags": [
       "Instagram",
-      "Nonprofit/Community Organizing",
-      "Nonprofit/Community OrganizingProgramCommunity Partners"
+      "Nonprofit/Community OrganizingProgramCommunity Partners",
+      "Nonprofit/Community Organizing"
     ],
-    "last_scraped": "2026-11-30T22:44:24.743859+00:00",
+    "last_scraped": "2026-12-07T23:03:37.427805+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -3049,7 +3145,7 @@
       "General Physical Labor"
     ],
     "last_scraped": "2026-11-30T22:44:16.900712+00:00",
-    "status": "active",
+    "status": "inactive",
     "city": "Garland",
     "state": "TX",
     "unified_tags": [
@@ -3093,11 +3189,11 @@
     "contact": [],
     "requirements": "Respond",
     "cause_tags": [
-      "Instagram",
       "Physical LaborProgramCommunity Partners",
-      "Physical Labor"
+      "Physical Labor",
+      "Instagram"
     ],
-    "last_scraped": "2026-11-30T22:44:41.040973+00:00",
+    "last_scraped": "2026-12-07T23:03:54.738183+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -3237,11 +3333,11 @@
     "contact": [],
     "requirements": "Respond",
     "cause_tags": [
-      "General Physical Labor",
+      "General Physical LaborProgramCommunity Partners",
       "Instagram",
-      "General Physical LaborProgramCommunity Partners"
+      "General Physical Labor"
     ],
-    "last_scraped": "2026-11-30T22:44:23.908362+00:00",
+    "last_scraped": "2026-12-07T23:03:36.410945+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -3290,7 +3386,7 @@
       "Skilled Labor"
     ],
     "last_scraped": "2026-11-30T22:44:19.424050+00:00",
-    "status": "active",
+    "status": "inactive",
     "city": "Garland",
     "state": "TX",
     "expiry": {
@@ -3341,24 +3437,26 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Skilled LaborProgramGarland Public Libraries",
       "Instagram",
-      "Skilled Labor"
+      "Skilled Labor",
+      "Skilled LaborSocial",
+      "Social",
+      "Skilled LaborSocialProgramGarland Public Libraries"
     ],
-    "last_scraped": "2026-11-30T22:44:21.268631+00:00",
+    "last_scraped": "2026-12-07T23:03:33.635805+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
+    "unified_tags": [
+      "community",
+      "arts"
+    ],
     "expiry": {
       "kind": "one_time",
       "ends_on": "2026-12-12",
       "model": "gpt-4o-mini",
       "checked_at": "2026-11-30T23:20:19.877713+00:00"
     },
-    "unified_tags": [
-      "community",
-      "arts"
-    ],
     "geo": {
       "city": "Garland",
       "state": "TX",
@@ -4099,7 +4197,7 @@
       "Physical Labor"
     ],
     "last_scraped": "2026-11-30T22:44:18.573974+00:00",
-    "status": "active",
+    "status": "inactive",
     "city": "Garland",
     "state": "TX",
     "expiry": {
@@ -4313,11 +4411,11 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Instagram",
       "Administrative/Clerical Support",
-      "Administrative/Clerical SupportProgramCommunity Partners"
+      "Administrative/Clerical SupportProgramCommunity Partners",
+      "Instagram"
     ],
-    "last_scraped": "2026-11-30T22:44:53.629732+00:00",
+    "last_scraped": "2026-12-07T23:04:08.422394+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -4593,6 +4691,54 @@
     }
   },
   {
+    "id": "garland_1351993",
+    "source": "volunteergarland",
+    "source_url": "https://www.volunteergarland.org/need/detail/?need_id=1351993",
+    "org_name": "City of Garland",
+    "opportunity_title": "Plaza Theatre - Volunteer Ushers",
+    "description_long": "Volunteer Ushers – Plaza Theatre Location: Plaza Theatre, Garland, Texas Hosted by: City of Garland – Cultural Arts Department Love the arts? Enjoy working with people? Join us as a Volunteer Usher at the Plaza Theatre and help create an unforgettable experience for our patrons! Garland Cultural Arts hosts concerts, theatrical performances, cultural events, and community productions throughout the year. Volunteer Ushers play a vital role in welcoming guests and ensuring events run smoothly. Event: A Tejas Brothers Christmas presented by Garland Cultural Arts More Info: A Tejas Brothers Christmas presented by Garland Cultural Arts | Plaza Theatre — Garland, TX | Prekindle Time: 7 PM - 10:30 PM Position: 5 Ushers needed Responsibilities Volunteers will assist with: Greeting patrons with a warm, professional demeanor Scanning tickets at entry points Assisting guests with seating and directions Serving as event concierges by answering questions about the venue Helping maintain a safe, organized, and enjoyable environment Providing excellent customer service before, during, and after performances Requirements Must be 16 years of age or older Friendly, reliable, and professional Passion for the arts and community events Strong customer service mindset Comfortable standing for extended periods Willing to follow venue policies and staff direction Meet new people and engage with Garland residents Earn volunteer service hours Wear nice clothes. Black pants/blouse and White shirt/top preferred. Commitment Flexible scheduling based on event calendar Evening and weekend availability preferred",
+    "description_short": "Volunteer Ushers – Plaza Theatre Location: Plaza Theatre, Garland, Texas Hosted by: City of Garland – Cultural Arts Department Love the arts? Enjoy working with people? Join us as a Volunteer Usher at the Plaza Theatre and help create an…",
+    "address": {},
+    "schedule": {
+      "raw": "Calendar Happens On Dec 19, 2026 Time 7 PM - 10:30 PM"
+    },
+    "contact": [
+      {
+        "email": "stjones@garlandtx.gov",
+        "phone": null,
+        "raw": "Site Supervisor Clipboard 1 Shift Steve Jones Envelope 1 Shift stjones@garlandtx.gov"
+      }
+    ],
+    "requirements": "Respond",
+    "cause_tags": [
+      "Instagram",
+      "Ushering/Guest Services",
+      "Ushering/Guest ServicesProgramCity of Garland"
+    ],
+    "last_scraped": "2026-12-07T23:03:39.304498+00:00",
+    "status": "active",
+    "city": "Garland",
+    "state": "TX",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-19",
+      "model": "gpt-4o-mini",
+      "checked_at": "2026-12-07T23:40:26.026519+00:00"
+    },
+    "unified_tags": [
+      "arts",
+      "community"
+    ],
+    "geo": {
+      "city": "Garland",
+      "state": "TX",
+      "lat": 32.91262,
+      "lng": -96.63888,
+      "precision": "city",
+      "resolved_from": "org_name"
+    }
+  },
+  {
     "id": "garland_1059678",
     "source": "volunteergarland",
     "source_url": "https://www.volunteergarland.org/need/detail/?need_id=1059678",
@@ -4613,11 +4759,11 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Instagram",
       "Physical Labor",
+      "Instagram",
       "Physical LaborProgramVolunteer Litter Program"
     ],
-    "last_scraped": "2026-11-30T22:44:33.737291+00:00",
+    "last_scraped": "2026-12-07T23:03:47.675116+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -4655,13 +4801,13 @@
     "contact": [],
     "requirements": "Respond",
     "cause_tags": [
-      "SocialPhysical LaborProgramParks and Recreation",
+      "SocialPhysical Labor",
       "Instagram",
       "Social",
-      "SocialPhysical Labor",
-      "Physical Labor"
+      "Physical Labor",
+      "SocialPhysical LaborProgramParks and Recreation"
     ],
-    "last_scraped": "2026-11-30T22:44:29.194745+00:00",
+    "last_scraped": "2026-12-07T23:03:43.152442+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -4701,13 +4847,13 @@
     "contact": [],
     "requirements": "Respond",
     "cause_tags": [
-      "SocialPhysical LaborProgramParks and Recreation",
+      "SocialPhysical Labor",
       "Instagram",
       "Social",
-      "SocialPhysical Labor",
-      "Physical Labor"
+      "Physical Labor",
+      "SocialPhysical LaborProgramParks and Recreation"
     ],
-    "last_scraped": "2026-11-30T22:44:15.187142+00:00",
+    "last_scraped": "2026-12-07T23:03:30.592926+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -4756,13 +4902,13 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "SocialPhysical LaborProgramParks and Recreation",
+      "SocialPhysical Labor",
       "Instagram",
       "Social",
-      "SocialPhysical Labor",
-      "Physical Labor"
+      "Physical Labor",
+      "SocialPhysical LaborProgramParks and Recreation"
     ],
-    "last_scraped": "2026-11-30T22:44:14.109439+00:00",
+    "last_scraped": "2026-12-07T23:03:29.281980+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -4810,12 +4956,12 @@
       "Instagram",
       "Education",
       "SocialEducationTeaching/TrainingTechnologyProgramParks and Recreation",
-      "SocialEducationTeaching/TrainingTechnology",
-      "Technology",
       "Social",
-      "Teaching/Training"
+      "SocialEducationTeaching/TrainingTechnology",
+      "Teaching/Training",
+      "Technology"
     ],
-    "last_scraped": "2026-11-30T22:44:32.831903+00:00",
+    "last_scraped": "2026-12-07T23:03:46.836547+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -4864,12 +5010,12 @@
       "Instagram",
       "Education",
       "SocialEducationTeaching/TrainingTechnologyProgramParks and Recreation",
-      "SocialEducationTeaching/TrainingTechnology",
-      "Technology",
       "Social",
-      "Teaching/Training"
+      "SocialEducationTeaching/TrainingTechnology",
+      "Teaching/Training",
+      "Technology"
     ],
-    "last_scraped": "2026-11-30T22:44:50.192400+00:00",
+    "last_scraped": "2026-12-07T23:04:04.918718+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -4914,13 +5060,13 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "SocialFood ServiceProgramParks and Recreation",
       "Instagram",
-      "Food Service",
       "SocialFood Service",
-      "Social"
+      "Food Service",
+      "Social",
+      "SocialFood ServiceProgramParks and Recreation"
     ],
-    "last_scraped": "2026-11-30T22:44:50.992693+00:00",
+    "last_scraped": "2026-12-07T23:04:05.751310+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -5110,11 +5256,11 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Instagram",
       "Physical LaborProgramCommunity Partners",
-      "Physical Labor"
+      "Physical Labor",
+      "Instagram"
     ],
-    "last_scraped": "2026-11-30T22:44:22.123371+00:00",
+    "last_scraped": "2026-12-07T23:03:34.587124+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -5582,11 +5728,11 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
+      "General Physical Labor",
       "Instagram",
-      "General Physical LaborProgramGarland Cares Program",
-      "General Physical Labor"
+      "General Physical LaborProgramGarland Cares Program"
     ],
-    "last_scraped": "2026-11-30T22:44:22.979699+00:00",
+    "last_scraped": "2026-12-07T23:03:35.421036+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -5633,10 +5779,10 @@
     "requirements": "Respond",
     "cause_tags": [
       "Instagram",
-      "Nonprofit/Community Organizing",
-      "Nonprofit/Community OrganizingProgramCommunity Partners"
+      "Nonprofit/Community OrganizingProgramCommunity Partners",
+      "Nonprofit/Community Organizing"
     ],
-    "last_scraped": "2026-11-30T22:44:54.603753+00:00",
+    "last_scraped": "2026-12-07T23:04:09.409520+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -5679,25 +5825,25 @@
     ],
     "requirements": "Respond",
     "cause_tags": [
-      "Event Setup/Breakdown",
       "Landscaping/Lawn Care",
-      "Basic Hand ToolsChainsaw ExperienceConstruction/Building TradesEducationEvent Setup/BreakdownFence Repair/CarpentryFood ServiceGeneral Physical LaborLandscaping/Lawn CareMedicalPaintingTeaching/TrainingTree Care/Tree TrimmingWorkshop Instructor/TrainerProgramCity of Garland",
-      "Fence Repair/Carpentry",
-      "Tree Care/Tree Trimming",
-      "Basic Hand Tools",
-      "Workshop Instructor/Trainer",
+      "Basic Hand ToolsChainsaw ExperienceConstruction/Building TradesEducationEvent Setup/BreakdownFence Repair/CarpentryFood ServiceGeneral Physical LaborLandscaping/Lawn CareMedicalPaintingTeaching/TrainingTree Care/Tree TrimmingWorkshop Instructor/Trainer",
+      "General Physical Labor",
       "Instagram",
       "Education",
-      "Food Service",
       "Painting",
-      "General Physical Labor",
       "Chainsaw Experience",
+      "Food Service",
+      "Basic Hand Tools",
+      "Workshop Instructor/Trainer",
+      "Fence Repair/Carpentry",
+      "Basic Hand ToolsChainsaw ExperienceConstruction/Building TradesEducationEvent Setup/BreakdownFence Repair/CarpentryFood ServiceGeneral Physical LaborLandscaping/Lawn CareMedicalPaintingTeaching/TrainingTree Care/Tree TrimmingWorkshop Instructor/TrainerProgramCity of Garland",
       "Medical",
-      "Basic Hand ToolsChainsaw ExperienceConstruction/Building TradesEducationEvent Setup/BreakdownFence Repair/CarpentryFood ServiceGeneral Physical LaborLandscaping/Lawn CareMedicalPaintingTeaching/TrainingTree Care/Tree TrimmingWorkshop Instructor/Trainer",
       "Teaching/Training",
+      "Tree Care/Tree Trimming",
+      "Event Setup/Breakdown",
       "Construction/Building Trades"
     ],
-    "last_scraped": "2026-11-30T22:44:47.562199+00:00",
+    "last_scraped": "2026-12-07T23:04:01.754771+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
@@ -5739,11 +5885,11 @@
     ],
     "requirements": "Details Get Connected Icon Register by Aug 21, 2026",
     "cause_tags": [
-      "Instagram",
       "Social",
+      "Instagram",
       "SocialProgramCity of Garland"
     ],
-    "last_scraped": "2026-11-30T22:44:42.779124+00:00",
+    "last_scraped": "2026-12-07T23:03:56.565733+00:00",
     "status": "active",
     "city": "Garland",
     "state": "TX",
