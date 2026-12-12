@@ -8908,6 +8908,13 @@
       "lng": -96.61545,
       "precision": "city",
       "resolved_from": "address.city"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-11)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-12T21:59:31.963925+00:00"
     }
   },
   {
