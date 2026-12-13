@@ -3032,6 +3032,13 @@
       "lng": -96.63888,
       "precision": "city",
       "resolved_from": "source.default"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-12)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-13T21:22:55.710513+00:00"
     }
   },
   {
@@ -3372,6 +3379,13 @@
       "lng": -96.63888,
       "precision": "city",
       "resolved_from": "source.default"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-12)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-13T21:22:55.710513+00:00"
     }
   },
   {
@@ -3478,6 +3492,13 @@
       "lng": -96.63888,
       "precision": "city",
       "resolved_from": "org_name"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-12)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-13T21:22:55.710513+00:00"
     }
   },
   {
@@ -5294,6 +5315,13 @@
       "lng": -96.63888,
       "precision": "city",
       "resolved_from": "source.default"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-12)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-13T21:22:55.710513+00:00"
     }
   },
   {
@@ -5769,6 +5797,13 @@
       "lng": -96.63888,
       "precision": "city",
       "resolved_from": "org_name"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-12)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-13T21:22:55.710513+00:00"
     }
   },
   {

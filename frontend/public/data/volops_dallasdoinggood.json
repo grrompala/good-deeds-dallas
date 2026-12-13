@@ -142,6 +142,13 @@
       "lng": null,
       "precision": "unknown",
       "resolved_from": null
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-12)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-13T21:22:55.663020+00:00"
     }
   },
   {
