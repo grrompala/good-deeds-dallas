@@ -71033,6 +71033,13 @@
       "lng": -97.33275,
       "precision": "city",
       "resolved_from": "address.city"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-18)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-19T11:55:11.347953+00:00"
     }
   },
   {
