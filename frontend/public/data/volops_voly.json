@@ -5272,6 +5272,13 @@
       "lng": null,
       "precision": "unknown",
       "resolved_from": null
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-19)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-20T12:01:16.641020+00:00"
     }
   },
   {
@@ -10806,6 +10813,13 @@
       "lng": null,
       "precision": "unknown",
       "resolved_from": null
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-19)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-20T12:01:16.641020+00:00"
     }
   },
   {
@@ -17339,6 +17353,13 @@
       "lng": null,
       "precision": "unknown",
       "resolved_from": null
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-19)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-20T12:01:16.641020+00:00"
     }
   },
   {

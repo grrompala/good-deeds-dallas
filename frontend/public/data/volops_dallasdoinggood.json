@@ -405,6 +405,13 @@
       "lng": -96.79686,
       "precision": "city",
       "resolved_from": "address.city"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-19)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-20T12:01:16.359267+00:00"
     }
   },
   {
@@ -548,6 +555,13 @@
       "lng": -96.79686,
       "precision": "city",
       "resolved_from": "address.city"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-19)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-20T12:01:16.359267+00:00"
     }
   },
   {

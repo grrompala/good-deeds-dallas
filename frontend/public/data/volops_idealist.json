@@ -70944,6 +70944,13 @@
       "lng": -97.26918,
       "precision": "city",
       "resolved_from": "address.city"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-19)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-20T12:01:16.479221+00:00"
     }
   },
   {
