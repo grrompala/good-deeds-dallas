@@ -156,7 +156,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:30.404352+00:00",
+    "last_scraped": "2026-12-21T19:23:43.790604+00:00",
     "unified_tags": [
       "education",
       "community",
@@ -269,7 +269,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:20.689523+00:00",
     "unified_tags": [
       "community"
@@ -360,11 +360,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": "12:30 PM–1:00 PM",
       "duration": "0.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 12:30 PM–1:00 PM | 0.5 Hours"
+      "raw": "Dec 21, 2026 | 12:30 PM–1:00 PM | 0.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -384,7 +384,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:49.437448+00:00",
+    "last_scraped": "2026-12-21T19:23:59.677378+00:00",
     "unified_tags": [
       "children",
       "education",
@@ -536,11 +536,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Jan 04, 2027",
       "time": null,
       "duration": "1.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 1.5 Hours"
+      "raw": "Jan 04, 2027 | 1.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -560,16 +560,16 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:18.253264+00:00",
+    "last_scraped": "2026-12-21T19:24:19.973693+00:00",
+    "unified_tags": [
+      "community"
+    ],
     "expiry": {
       "kind": "ongoing",
       "ends_on": null,
       "model": "rule",
       "checked_at": "2026-12-07T23:40:33.809790+00:00"
     },
-    "unified_tags": [
-      "community"
-    ],
     "geo": {
       "city": null,
       "state": null,
@@ -726,7 +726,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:51.943409+00:00",
     "unified_tags": [
       "food_security",
@@ -946,11 +946,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "1 Hour",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 1 Hour"
+      "raw": "Dec 21, 2026 | 1 Hour"
     },
     "volunteers_needed": null,
     "address": {
@@ -970,7 +970,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:22.105988+00:00",
+    "last_scraped": "2026-12-21T19:23:37.912304+00:00",
     "unified_tags": [
       "community"
     ],
@@ -1519,7 +1519,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:15.493802+00:00",
     "unified_tags": [
       "community"
@@ -1530,6 +1530,64 @@
       "model": "rule",
       "checked_at": "2026-07-17T00:49:29.807053+00:00"
     },
+    "geo": {
+      "city": null,
+      "state": "TX",
+      "lat": null,
+      "lng": null,
+      "precision": "virtual",
+      "resolved_from": "location.virtual"
+    }
+  },
+  {
+    "id": "voly_124722",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124722",
+    "org_name": "SoupMobile, Inc.",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=4143",
+    "opportunity_title": "BE KIND!",
+    "description_short": "Disclaimer: Please understand that because this is a 'virtual' volunteer opportunity, the SoupMobile is NOT authorized to sign off on volunteer hours. If you join the SoupMobile 'Be Kind' team, it…",
+    "description_long": "Disclaimer: Please understand that because this is a 'virtual' volunteer opportunity, the SoupMobile is NOT authorized to sign off on volunteer hours. If you join the SoupMobile 'Be Kind' team, it will have to be because your heart leads you to do so, not because of the service hours. Share this volunteer opportunity!",
+    "cause_tags": [
+      "Health & Wellness"
+    ],
+    "is_virtual": true,
+    "schedule": {
+      "date": "Dec 25, 2026",
+      "time": null,
+      "duration": "1 Hour",
+      "recurring": true,
+      "raw": "Dec 25, 2026 | 1 Hour"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:22.953646+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "food_security",
+      "community"
+    ],
     "geo": {
       "city": null,
       "state": "TX",
@@ -1857,11 +1915,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": "9:00 AM–12:00 PM",
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 9:00 AM–12:00 PM | 3 Hours"
+      "raw": "Dec 21, 2026 | 9:00 AM–12:00 PM | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -1881,7 +1939,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:58.824539+00:00",
+    "last_scraped": "2026-12-21T19:24:04.829424+00:00",
     "unified_tags": [
       "community"
     ],
@@ -1974,11 +2032,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "1 Hour",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 1 Hour"
+      "raw": "Dec 21, 2026 | 1 Hour"
     },
     "volunteers_needed": null,
     "address": {
@@ -1998,7 +2056,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:57.578627+00:00",
+    "last_scraped": "2026-12-21T19:24:03.365368+00:00",
     "unified_tags": [
       "education",
       "community"
@@ -2032,11 +2090,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "7 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 7 Hours"
+      "raw": "Dec 21, 2026 | 7 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -2056,7 +2114,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:58.257241+00:00",
+    "last_scraped": "2026-12-21T19:23:16.014768+00:00",
     "unified_tags": [
       "community"
     ],
@@ -2090,11 +2148,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 08, 2026",
+      "date": "Dec 22, 2026",
       "time": null,
       "duration": "2.5 Hours",
       "recurring": true,
-      "raw": "Dec 08, 2026 | 2.5 Hours"
+      "raw": "Dec 22, 2026 | 2.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -2114,7 +2172,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:12.824732+00:00",
+    "last_scraped": "2026-12-21T19:23:31.320992+00:00",
     "unified_tags": [
       "immigration",
       "community"
@@ -2149,11 +2207,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 14, 2026",
+      "date": "Dec 28, 2026",
       "time": null,
       "duration": "5 Hours",
       "recurring": true,
-      "raw": "Dec 14, 2026 | 5 Hours"
+      "raw": "Dec 28, 2026 | 5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -2173,7 +2231,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:11.369037+00:00",
+    "last_scraped": "2026-12-21T19:23:29.860714+00:00",
     "unified_tags": [
       "education",
       "community"
@@ -2184,6 +2242,65 @@
       "model": "rule",
       "checked_at": "2026-07-17T00:49:29.807053+00:00"
     },
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
+    }
+  },
+  {
+    "id": "voly_124870",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124870",
+    "org_name": "Bishop Arts Theatre Center",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=388",
+    "opportunity_title": "Black Nativity Shows",
+    "description_short": "Volunteers are asked to wear all-black attire Once again, your task could include - Cleaning and restocking restroom supplies - Vacuuming - Cleaning the facility - Scanning tickets - Security Check -…",
+    "description_long": "Volunteers are asked to wear all-black attire Once again, your task could include - Cleaning and restocking restroom supplies - Vacuuming - Cleaning the facility - Scanning tickets - Security Check - Teardown of the event Share this volunteer opportunity!",
+    "cause_tags": [
+      "Arts & Culture",
+      "Performing Arts"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 19, 2026",
+      "time": null,
+      "duration": "4 Hours",
+      "recurring": true,
+      "raw": "Dec 19, 2026 | 4 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": "(214) 948-0716",
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:33.135221+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community",
+      "arts"
+    ],
     "geo": {
       "city": null,
       "state": null,
@@ -2232,7 +2349,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:05.590762+00:00",
+    "last_scraped": "2026-12-21T19:23:23.978841+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -2291,7 +2408,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:06.403858+00:00",
+    "last_scraped": "2026-12-21T19:23:24.705523+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -2326,16 +2443,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 09, 2026",
+      "date": "Jan 13, 2027",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 09, 2026 | 2 Hours"
+      "raw": "Jan 13, 2027 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "09, 2026 2 Hours 10 Needed Click Here For Dates Brought To You By Feed the Streetz Outreach Location Royce West Leadership Academy 6605 Sebring Drive Dallas, TX 75241",
-      "city": "2026 2 Hours 10 Needed Click Here For Dates Brought To You By Feed the Streetz Outreach Location Royce West Leadership Academy 6605 Sebring Drive Dallas",
+      "full": "13, 2027 2 Hours 5 Needed Click Here For Dates Brought To You By Feed the Streetz Outreach Location Royce West Leadership Academy 6605 Sebring Drive Dallas, TX 75241",
+      "city": "2027 2 Hours 5 Needed Click Here For Dates Brought To You By Feed the Streetz Outreach Location Royce West Leadership Academy 6605 Sebring Drive Dallas",
       "state": "TX",
       "postal": "75241"
     },
@@ -2350,7 +2467,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:07.211584+00:00",
+    "last_scraped": "2026-12-21T19:23:25.412686+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -2409,7 +2526,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:08.067201+00:00",
+    "last_scraped": "2026-12-21T19:23:26.179942+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -2609,16 +2726,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 5 Hours"
+      "raw": "Dec 21, 2026 | 5 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "07, 2026 5 Hours 16 Needed Click Here For Dates Brought To You By Amazing Grace Food Pantry Location 1711 Parker Road Wylie, TX 75098",
-      "city": "2026 5 Hours 16 Needed Click Here For Dates Brought To You By Amazing Grace Food Pantry Location 1711 Parker Road Wylie",
+      "full": "21, 2026 5 Hours 8 Needed Click Here For Dates Brought To You By Amazing Grace Food Pantry Location 1711 Parker Road Wylie, TX 75098",
+      "city": "2026 5 Hours 8 Needed Click Here For Dates Brought To You By Amazing Grace Food Pantry Location 1711 Parker Road Wylie",
       "state": "TX",
       "postal": "75098"
     },
@@ -2633,7 +2750,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:22.914845+00:00",
+    "last_scraped": "2026-12-21T19:23:38.630118+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -2667,11 +2784,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "2.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 2.5 Hours"
+      "raw": "Dec 21, 2026 | 2.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -2691,7 +2808,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:03.337286+00:00",
+    "last_scraped": "2026-12-21T19:24:07.033144+00:00",
     "unified_tags": [
       "children",
       "education",
@@ -2750,7 +2867,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:10:40.032020+00:00",
     "unified_tags": [
       "food_security",
@@ -2808,7 +2925,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:10:45.053270+00:00",
     "unified_tags": [
       "community"
@@ -2866,7 +2983,7 @@
     "training": null,
     "what_to_bring": "Join For Love & Art as an Art Angel and bring the therapeutic power of art to seniors in Collin County. You’ll lead one‑hour, group‑based art experiences in senior communities, using beautiful artwork to spark conversations, memories, and joy.",
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:10:46.946886+00:00",
     "unified_tags": [
       "seniors",
@@ -2926,7 +3043,7 @@
     "training": null,
     "what_to_bring": "Join For Love & Art as an Art Angel and bring the therapeutic power of art to seniors in Dallas County. You’ll lead one‑hour, group‑based art experiences in senior communities, using beautiful artwork to spark conversations, memories, and joy.",
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:10:47.567043+00:00",
     "unified_tags": [
       "seniors",
@@ -2986,7 +3103,7 @@
     "training": null,
     "what_to_bring": "Join For Love & Art as an Art Angel and bring the therapeutic power of art to seniors in Tarrant County. You’ll lead one‑hour, group‑based art experiences in senior communities, using beautiful artwork to spark conversations, memories, and joy.",
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:10:46.316641+00:00",
     "unified_tags": [
       "seniors",
@@ -3022,11 +3139,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "8 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 8 Hours"
+      "raw": "Dec 21, 2026 | 8 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -3046,7 +3163,7 @@
     "what_to_bring": "Help us transform our new San Antonio office into a welcoming community mental health hub! Volunteer to paint, assemble furniture, decorate, organize, and prepare a space where healing can begin. Flexible shifts available",
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:32.293216+00:00",
+    "last_scraped": "2026-12-21T19:23:45.912657+00:00",
     "unified_tags": [
       "community"
     ],
@@ -3191,16 +3308,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 11, 2026",
+      "date": "Dec 25, 2026",
       "time": null,
       "duration": "1 Hour",
       "recurring": true,
-      "raw": "Dec 11, 2026 | 1 Hour"
+      "raw": "Dec 25, 2026 | 1 Hour"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "11, 2026 1 Hour 149 Needed Click Here For Dates Brought To You By The Museum School of East Dallas Location The Dallas Arboretum and Botanical Garden 8525 Garland Rd Dallas, TX 75218",
-      "city": "2026 1 Hour 149 Needed Click Here For Dates Brought To You By The Museum School of East Dallas Location The Dallas Arboretum and Botanical Garden 8525 Garland Rd Dallas",
+      "full": "25, 2026 1 Hour 137 Needed Click Here For Dates Brought To You By The Museum School of East Dallas Location The Dallas Arboretum and Botanical Garden 8525 Garland Rd Dallas, TX 75218",
+      "city": "2026 1 Hour 137 Needed Click Here For Dates Brought To You By The Museum School of East Dallas Location The Dallas Arboretum and Botanical Garden 8525 Garland Rd Dallas",
       "state": "TX",
       "postal": "75218"
     },
@@ -3215,7 +3332,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:50.688922+00:00",
+    "last_scraped": "2026-12-21T19:24:01.156334+00:00",
     "unified_tags": [
       "community"
     ],
@@ -3352,11 +3469,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 - 4 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 - 4 Hours"
+      "raw": "Dec 21, 2026 | 3 - 4 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -3376,7 +3493,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:17.389232+00:00",
+    "last_scraped": "2026-12-21T19:23:34.260327+00:00",
     "unified_tags": [
       "community"
     ],
@@ -3410,11 +3527,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 2 Hours"
+      "raw": "Dec 21, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -3434,7 +3551,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:32.098798+00:00",
+    "last_scraped": "2026-12-21T19:22:54.191793+00:00",
     "unified_tags": [
       "animals"
     ],
@@ -3657,7 +3774,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:10:43.784586+00:00",
     "unified_tags": [
       "children",
@@ -3694,11 +3811,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 08, 2026",
+      "date": "Dec 22, 2026",
       "time": null,
       "duration": "2.5 Hours",
       "recurring": true,
-      "raw": "Dec 08, 2026 | 2.5 Hours"
+      "raw": "Dec 22, 2026 | 2.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -3718,7 +3835,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:12.012803+00:00",
+    "last_scraped": "2026-12-21T19:23:30.596601+00:00",
     "unified_tags": [
       "children",
       "education",
@@ -3753,16 +3870,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "4 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 4 Hours"
+      "raw": "Dec 21, 2026 | 4 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "07, 2026 4 Hours 60 Needed Click Here For Dates Brought To You By Catholic Charities of Dallas Location Christian Benevolent Mobile Pantry 1804 P Avenue\n                Willow Creek Fellowship Church Plano, TX 75704",
-      "city": "2026 4 Hours 60 Needed Click Here For Dates Brought To You By Catholic Charities of Dallas Location Christian Benevolent Mobile Pantry 1804 P Avenue\n                Willow Creek Fellowship Church Plano",
+      "full": "21, 2026 4 Hours 20 Needed Click Here For Dates Brought To You By Catholic Charities of Dallas Location Christian Benevolent Mobile Pantry 1804 P Avenue\n                Willow Creek Fellowship Church Plano, TX 75704",
+      "city": "2026 4 Hours 20 Needed Click Here For Dates Brought To You By Catholic Charities of Dallas Location Christian Benevolent Mobile Pantry 1804 P Avenue\n                Willow Creek Fellowship Church Plano",
       "state": "TX",
       "postal": "75704"
     },
@@ -3777,7 +3894,7 @@
     "what_to_bring": null,
     "dress_code": "Closed‑toe shoes required (no sandals or flip‑flops). Dress in comfortable, casual, weather‑appropriate clothing: Summer: Hat and sunscreen recommended Winter: Hat, coat, and gloves recommended",
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:31.035208+00:00",
+    "last_scraped": "2026-12-21T19:23:44.507393+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -3853,6 +3970,238 @@
       "lng": -96.79686,
       "precision": "city",
       "resolved_from": "address.city"
+    }
+  },
+  {
+    "id": "voly_124746",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124746",
+    "org_name": "We Are One Heart Foundation",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=1469",
+    "opportunity_title": "Christmas Gift Delivery on December 22",
+    "description_short": null,
+    "description_long": null,
+    "cause_tags": [
+      "Holidays",
+      "Social Services: Seniors"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 22, 2026",
+      "time": "10:00 AM - 5:30 PM",
+      "duration": "10:00 AM - 5:30 PM",
+      "recurring": false,
+      "raw": "Dec 22, 2026 | 10:00 AM - 5:30 PM | 10:00 AM - 5:30 PM"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:25.152899+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-22",
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
+    }
+  },
+  {
+    "id": "voly_124748",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124748",
+    "org_name": "We Are One Heart Foundation",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=1469",
+    "opportunity_title": "Christmas Gift Delivery on December 23",
+    "description_short": null,
+    "description_long": null,
+    "cause_tags": [
+      "Holidays",
+      "Social Services: Seniors"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 23, 2026",
+      "time": "10:00 AM - 5:30 PM",
+      "duration": "10:00 AM - 5:30 PM",
+      "recurring": false,
+      "raw": "Dec 23, 2026 | 10:00 AM - 5:30 PM | 10:00 AM - 5:30 PM"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:25.859500+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-23",
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
+    }
+  },
+  {
+    "id": "voly_124749",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124749",
+    "org_name": "We Are One Heart Foundation",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=1469",
+    "opportunity_title": "Christmas Gift Delivery on December 24",
+    "description_short": null,
+    "description_long": null,
+    "cause_tags": [
+      "Holidays",
+      "Social Services: Seniors"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 24, 2026",
+      "time": "10:00 AM - 5:30 PM",
+      "duration": "10:00 AM - 5:30 PM",
+      "recurring": false,
+      "raw": "Dec 24, 2026 | 10:00 AM - 5:30 PM | 10:00 AM - 5:30 PM"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:26.550888+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-24",
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
+    }
+  },
+  {
+    "id": "voly_124751",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124751",
+    "org_name": "We Are One Heart Foundation",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=1469",
+    "opportunity_title": "Christmas Gift Delivery on December 25",
+    "description_short": null,
+    "description_long": null,
+    "cause_tags": [
+      "Holidays",
+      "Social Services: Seniors"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 25, 2026",
+      "time": "10:00 AM - 5:30 PM",
+      "duration": "10:00 AM - 5:30 PM",
+      "recurring": false,
+      "raw": "Dec 25, 2026 | 10:00 AM - 5:30 PM | 10:00 AM - 5:30 PM"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:27.282774+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2026-12-25",
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
     }
   },
   {
@@ -3991,11 +4340,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "7.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 7.5 Hours"
+      "raw": "Dec 21, 2026 | 7.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -4015,7 +4364,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:45.639107+00:00",
+    "last_scraped": "2026-12-21T19:23:56.050781+00:00",
     "unified_tags": [
       "education",
       "community"
@@ -4073,7 +4422,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:04.586999+00:00",
+    "last_scraped": "2026-12-21T19:24:08.483264+00:00",
     "unified_tags": [
       "community"
     ],
@@ -4283,11 +4632,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 08, 2026",
+      "date": "Dec 22, 2026",
       "time": null,
       "duration": "2.25 Hours",
       "recurring": true,
-      "raw": "Dec 08, 2026 | 2.25 Hours"
+      "raw": "Dec 22, 2026 | 2.25 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -4307,7 +4656,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:04.252974+00:00",
+    "last_scraped": "2026-12-21T19:23:22.558444+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -4423,7 +4772,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:55.062385+00:00",
     "unified_tags": [
       "community",
@@ -4574,11 +4923,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 09, 2026",
+      "date": "Dec 23, 2026",
       "time": null,
       "duration": "1.5 Hours",
       "recurring": true,
-      "raw": "Dec 09, 2026 | 1.5 Hours"
+      "raw": "Dec 23, 2026 | 1.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -4598,7 +4947,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:20.063451+00:00",
+    "last_scraped": "2026-12-21T19:23:37.170233+00:00",
     "unified_tags": [
       "animals",
       "community"
@@ -4632,11 +4981,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "8.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 8.5 Hours"
+      "raw": "Dec 21, 2026 | 8.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -4656,7 +5005,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:33.585868+00:00",
+    "last_scraped": "2026-12-21T19:23:47.367818+00:00",
     "unified_tags": [
       "community"
     ],
@@ -4713,7 +5062,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:10:50.429896+00:00",
     "unified_tags": [
       "food_security",
@@ -4772,7 +5121,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:21.304066+00:00",
     "unified_tags": [
       "community"
@@ -4898,7 +5247,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:16.408452+00:00",
+    "last_scraped": "2026-12-21T19:24:18.541341+00:00",
     "unified_tags": [
       "food_security",
       "community",
@@ -4934,11 +5283,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 11, 2026",
+      "date": "Dec 25, 2026",
       "time": null,
       "duration": "7.5 Hours",
       "recurring": true,
-      "raw": "Dec 11, 2026 | 7.5 Hours"
+      "raw": "Dec 25, 2026 | 7.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -4958,7 +5307,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:26.393456+00:00",
+    "last_scraped": "2026-12-21T19:22:49.659526+00:00",
     "unified_tags": [
       "civic"
     ],
@@ -5031,6 +5380,66 @@
     }
   },
   {
+    "id": "voly_124928",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124928",
+    "org_name": "Violas House Dallas",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=6907",
+    "opportunity_title": "Conrad High School",
+    "description_short": "What Volunteers Will Do: Set up table and signage (pink and/or purple tent, purple tablecloth, no items left in original packaging) Distribute diapers and wipes to eligible students Support intake…",
+    "description_long": "What Volunteers Will Do: Set up table and signage (pink and/or purple tent, purple tablecloth, no items left in original packaging) Distribute diapers and wipes to eligible students Support intake conversations and hand out program information Keep table area organized throughout the event Share this volunteer opportunity!",
+    "cause_tags": [
+      "Social Services: Children & Youth",
+      "Social Services: Family"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 13, 2027",
+      "time": null,
+      "duration": "2 Hours",
+      "recurring": true,
+      "raw": "Jan 13, 2027 | 2 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:36.053143+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "children",
+      "education",
+      "community"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "org_name"
+    }
+  },
+  {
     "id": "voly_124703",
     "source": "voly_dallas",
     "source_url": "https://dallas.voly.org/opportunity/view.html?id=124703",
@@ -5067,7 +5476,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:23.252843+00:00",
     "expiry": {
       "kind": "one_time",
@@ -5110,11 +5519,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 2 Hours"
+      "raw": "Dec 21, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -5134,7 +5543,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:35.051278+00:00",
+    "last_scraped": "2026-12-21T19:22:57.332584+00:00",
     "unified_tags": [
       "community",
       "animals"
@@ -5253,7 +5662,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:18.865200+00:00",
     "expiry": {
       "kind": "one_time",
@@ -5473,6 +5882,360 @@
     }
   },
   {
+    "id": "voly_124935",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124935",
+    "org_name": "Dallas Area Habitat for Humanity",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=1751",
+    "opportunity_title": "Dallas Habitat Wall Shop Open Build",
+    "description_short": "Wall Shop : Every Dallas Habitat home begins here! The Wall Shop is an indoor workshop where volunteers construct wall panels and prepare materials that will be used in future Dallas Habitat builds.…",
+    "description_long": "Wall Shop : Every Dallas Habitat home begins here! The Wall Shop is an indoor workshop where volunteers construct wall panels and prepare materials that will be used in future Dallas Habitat builds. Tasks include measuring and cutting lumber, forming and nailing wall components, and assembling wall s. No construction experience is required. Our team will provide all the tools required and guidance. Closed-toe, closed-heel shoes are required! All volunteers must register ahead at: https://dallashabitat.volunteerhub.com/ Address: 2800 N Hampton Rd, Dallas, TX 75212 Time: 7:45 am - 3:00 pm Parking: Pulling in from Hampton Road, turn right into the parking lot. From there, you will see a gated parking lot around the building on the left. Come in through the open gate. Enter the Wall Shop through the large garage door (visible from the parking lot). Share this volunteer opportunity!",
+    "cause_tags": [
+      "Housing",
+      "Affordable Housing"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 06, 2027",
+      "time": "7:45 AM - 3:00 PM",
+      "duration": "7:45 AM - 3:00 PM",
+      "recurring": false,
+      "raw": "Jan 06, 2027 | 7:45 AM - 3:00 PM | 7:45 AM - 3:00 PM"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": "2800 N Hampton Rd, Dallas, TX 75212",
+      "city": "Dallas",
+      "state": "TX",
+      "postal": "75212"
+    },
+    "contact": {
+      "email": null,
+      "phone": "(214) 678-2360",
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:36.811818+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2027-01-06",
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "housing",
+      "community"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
+    "id": "voly_124936",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124936",
+    "org_name": "Dallas Area Habitat for Humanity",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=1751",
+    "opportunity_title": "Dallas Habitat Wall Shop Open Build",
+    "description_short": "Wall Shop : Every Dallas Habitat home begins here! The Wall Shop is an indoor workshop where volunteers construct wall panels and prepare materials that will be used in future Dallas Habitat builds.…",
+    "description_long": "Wall Shop : Every Dallas Habitat home begins here! The Wall Shop is an indoor workshop where volunteers construct wall panels and prepare materials that will be used in future Dallas Habitat builds. Tasks include measuring and cutting lumber, forming and nailing wall components, and assembling wall s. No construction experience is required. Our team will provide all the tools required and guidance. Closed-toe, closed-heel shoes are required! All volunteers must register ahead at: https://dallashabitat.volunteerhub.com/ Address: 2800 N Hampton Rd, Dallas, TX 75212 Time: 7:45 am - 3:00 pm Parking: Pulling in from Hampton Road, turn right into the parking lot. From there, you will see a gated parking lot around the building on the left. Come in through the open gate. Enter the Wall Shop through the large garage door (visible from the parking lot). Share this volunteer opportunity!",
+    "cause_tags": [
+      "Housing",
+      "Affordable Housing"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 07, 2027",
+      "time": "7:45 AM - 3:00 PM",
+      "duration": "7:45 AM - 3:00 PM",
+      "recurring": false,
+      "raw": "Jan 07, 2027 | 7:45 AM - 3:00 PM | 7:45 AM - 3:00 PM"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": "2800 N Hampton Rd, Dallas, TX 75212",
+      "city": "Dallas",
+      "state": "TX",
+      "postal": "75212"
+    },
+    "contact": {
+      "email": null,
+      "phone": "(214) 678-2360",
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:37.538838+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2027-01-07",
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "housing",
+      "community"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
+    "id": "voly_124938",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124938",
+    "org_name": "Dallas Area Habitat for Humanity",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=1751",
+    "opportunity_title": "Dallas Habitat Wall Shop Open Build",
+    "description_short": "Wall Shop : Every Dallas Habitat home begins here! The Wall Shop is an indoor workshop where volunteers construct wall panels and prepare materials that will be used in future Dallas Habitat builds.…",
+    "description_long": "Wall Shop : Every Dallas Habitat home begins here! The Wall Shop is an indoor workshop where volunteers construct wall panels and prepare materials that will be used in future Dallas Habitat builds. Tasks include measuring and cutting lumber, forming and nailing wall components, and assembling wall s. No construction experience is required. Our team will provide all the tools required and guidance. Closed-toe, closed-heel shoes are required! All volunteers must register ahead at: https://dallashabitat.volunteerhub.com/ Address: 2800 N Hampton Rd, Dallas, TX 75212 Time: 7:45 am - 3:00 pm Parking: Pulling in from Hampton Road, turn right into the parking lot. From there, you will see a gated parking lot around the building on the left. Come in through the open gate. Enter the Wall Shop through the large garage door (visible from the parking lot). Share this volunteer opportunity!",
+    "cause_tags": [
+      "Housing",
+      "Affordable Housing"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 09, 2027",
+      "time": "7:45 AM - 3:00 PM",
+      "duration": "7:45 AM - 3:00 PM",
+      "recurring": false,
+      "raw": "Jan 09, 2027 | 7:45 AM - 3:00 PM | 7:45 AM - 3:00 PM"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": "2800 N Hampton Rd, Dallas, TX 75212",
+      "city": "Dallas",
+      "state": "TX",
+      "postal": "75212"
+    },
+    "contact": {
+      "email": null,
+      "phone": "(214) 678-2360",
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:38.966460+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2027-01-09",
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "housing",
+      "community"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
+    "id": "voly_124940",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124940",
+    "org_name": "Dallas Area Habitat for Humanity",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=1751",
+    "opportunity_title": "Dallas Habitat Wall Shop Open Build",
+    "description_short": "Wall Shop : Every Dallas Habitat home begins here! The Wall Shop is an indoor workshop where volunteers construct wall panels and prepare materials that will be used in future Dallas Habitat builds.…",
+    "description_long": "Wall Shop : Every Dallas Habitat home begins here! The Wall Shop is an indoor workshop where volunteers construct wall panels and prepare materials that will be used in future Dallas Habitat builds. Tasks include measuring and cutting lumber, forming and nailing wall components, and assembling wall s. No construction experience is required. Our team will provide all the tools required and guidance. Closed-toe, closed-heel shoes are required! All volunteers must register ahead at: https://dallashabitat.volunteerhub.com/ Address: 2800 N Hampton Rd, Dallas, TX 75212 Time: 7:45 am - 3:00 pm Parking: Pulling in from Hampton Road, turn right into the parking lot. From there, you will see a gated parking lot around the building on the left. Come in through the open gate. Enter the Wall Shop through the large garage door (visible from the parking lot). Share this volunteer opportunity!",
+    "cause_tags": [
+      "Housing",
+      "Affordable Housing"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 13, 2027",
+      "time": "7:45 AM - 3:00 PM",
+      "duration": "7:45 AM - 3:00 PM",
+      "recurring": false,
+      "raw": "Jan 13, 2027 | 7:45 AM - 3:00 PM | 7:45 AM - 3:00 PM"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": "2800 N Hampton Rd, Dallas, TX 75212",
+      "city": "Dallas",
+      "state": "TX",
+      "postal": "75212"
+    },
+    "contact": {
+      "email": null,
+      "phone": "(214) 678-2360",
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:39.743742+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2027-01-13",
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "housing",
+      "community"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
+    "id": "voly_124941",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124941",
+    "org_name": "Dallas Area Habitat for Humanity",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=1751",
+    "opportunity_title": "Dallas Habitat Wall Shop Open Build",
+    "description_short": "Wall Shop : Every Dallas Habitat home begins here! The Wall Shop is an indoor workshop where volunteers construct wall panels and prepare materials that will be used in future Dallas Habitat builds.…",
+    "description_long": "Wall Shop : Every Dallas Habitat home begins here! The Wall Shop is an indoor workshop where volunteers construct wall panels and prepare materials that will be used in future Dallas Habitat builds. Tasks include measuring and cutting lumber, forming and nailing wall components, and assembling wall s. No construction experience is required. Our team will provide all the tools required and guidance. Closed-toe, closed-heel shoes are required! All volunteers must register ahead at: https://dallashabitat.volunteerhub.com/ Address: 2800 N Hampton Rd, Dallas, TX 75212 Time: 7:45 am - 3:00 pm Parking: Pulling in from Hampton Road, turn right into the parking lot. From there, you will see a gated parking lot around the building on the left. Come in through the open gate. Enter the Wall Shop through the large garage door (visible from the parking lot). Share this volunteer opportunity!",
+    "cause_tags": [
+      "Housing",
+      "Affordable Housing"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 14, 2027",
+      "time": "7:45 AM - 3:00 PM",
+      "duration": "7:45 AM - 3:00 PM",
+      "recurring": false,
+      "raw": "Jan 14, 2027 | 7:45 AM - 3:00 PM | 7:45 AM - 3:00 PM"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": "2800 N Hampton Rd, Dallas, TX 75212",
+      "city": "Dallas",
+      "state": "TX",
+      "postal": "75212"
+    },
+    "contact": {
+      "email": null,
+      "phone": "(214) 678-2360",
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:40.461230+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2027-01-14",
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "housing",
+      "community"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
+    "id": "voly_124942",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124942",
+    "org_name": "Dallas Area Habitat for Humanity",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=1751",
+    "opportunity_title": "Dallas Habitat Wall Shop Open Build",
+    "description_short": "Wall Shop : Every Dallas Habitat home begins here! The Wall Shop is an indoor workshop where volunteers construct wall panels and prepare materials that will be used in future Dallas Habitat builds.…",
+    "description_long": "Wall Shop : Every Dallas Habitat home begins here! The Wall Shop is an indoor workshop where volunteers construct wall panels and prepare materials that will be used in future Dallas Habitat builds. Tasks include measuring and cutting lumber, forming and nailing wall components, and assembling wall s. No construction experience is required. Our team will provide all the tools required and guidance. Closed-toe, closed-heel shoes are required! All volunteers must register ahead at: https://dallashabitat.volunteerhub.com/ Address: 2800 N Hampton Rd, Dallas, TX 75212 Time: 7:45 am - 3:00 pm Parking: Pulling in from Hampton Road, turn right into the parking lot. From there, you will see a gated parking lot around the building on the left. Come in through the open gate. Enter the Wall Shop through the large garage door (visible from the parking lot). Share this volunteer opportunity!",
+    "cause_tags": [
+      "Housing",
+      "Affordable Housing"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 16, 2027",
+      "time": "7:45 AM - 3:00 PM",
+      "duration": "7:45 AM - 3:00 PM",
+      "recurring": false,
+      "raw": "Jan 16, 2027 | 7:45 AM - 3:00 PM | 7:45 AM - 3:00 PM"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": "2800 N Hampton Rd, Dallas, TX 75212",
+      "city": "Dallas",
+      "state": "TX",
+      "postal": "75212"
+    },
+    "contact": {
+      "email": null,
+      "phone": "(214) 678-2360",
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:41.174029+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2027-01-16",
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "housing",
+      "community"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
     "id": "voly_123031",
     "source": "voly_dallas",
     "source_url": "https://dallas.voly.org/opportunity/view.html?id=123031",
@@ -5545,16 +6308,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "7 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 7 Hours"
+      "raw": "Dec 21, 2026 | 7 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "07, 2026 7 Hours 19 Needed Click Here For Dates Brought To You By Bridges Can Help Location BRIDGES Family Resource Center 800 W Belt Line Rd Cedar Hill, TX 75104",
-      "city": "2026 7 Hours 19 Needed Click Here For Dates Brought To You By Bridges Can Help Location BRIDGES Family Resource Center 800 W Belt Line Rd Cedar Hill",
+      "full": "21, 2026 7 Hours 9 Needed Click Here For Dates Brought To You By Bridges Can Help Location BRIDGES Family Resource Center 800 W Belt Line Rd Cedar Hill, TX 75104",
+      "city": "2026 7 Hours 9 Needed Click Here For Dates Brought To You By Bridges Can Help Location BRIDGES Family Resource Center 800 W Belt Line Rd Cedar Hill",
       "state": "TX",
       "postal": "75104"
     },
@@ -5569,7 +6332,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:09.305121+00:00",
+    "last_scraped": "2026-12-21T19:23:27.656325+00:00",
     "unified_tags": [
       "community"
     ],
@@ -5626,7 +6389,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:44.200955+00:00",
+    "last_scraped": "2026-12-21T19:23:54.597154+00:00",
     "unified_tags": [
       "community",
       "animals"
@@ -5685,7 +6448,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:15.159449+00:00",
+    "last_scraped": "2026-12-21T19:24:17.125587+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -5777,11 +6540,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 2 Hours"
+      "raw": "Dec 21, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -5801,7 +6564,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:05.815812+00:00",
+    "last_scraped": "2026-12-21T19:24:09.920999+00:00",
     "unified_tags": [
       "community",
       "food_security"
@@ -5896,11 +6659,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 2 Hours"
+      "raw": "Dec 21, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -5920,7 +6683,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:32.726576+00:00",
+    "last_scraped": "2026-12-21T19:22:54.990810+00:00",
     "unified_tags": [
       "animals",
       "community"
@@ -5955,16 +6718,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "6 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 6 Hours"
+      "raw": "Dec 21, 2026 | 6 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "07, 2026 6 Hours 135 Needed Click Here For Dates Brought To You By White Rock Center of Hope Location 10021A Garland Rd Dallas, TX 75218",
-      "city": "2026 6 Hours 135 Needed Click Here For Dates Brought To You By White Rock Center of Hope Location 10021A Garland Rd Dallas",
+      "full": "21, 2026 6 Hours 85 Needed Click Here For Dates Brought To You By White Rock Center of Hope Location 10021A Garland Rd Dallas, TX 75218",
+      "city": "2026 6 Hours 85 Needed Click Here For Dates Brought To You By White Rock Center of Hope Location 10021A Garland Rd Dallas",
       "state": "TX",
       "postal": "75218"
     },
@@ -5979,7 +6742,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:39.412461+00:00",
+    "last_scraped": "2026-12-21T19:23:02.546871+00:00",
     "unified_tags": [
       "community"
     ],
@@ -6012,11 +6775,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 Hours"
+      "raw": "Dec 21, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -6036,7 +6799,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:14.698063+00:00",
+    "last_scraped": "2026-12-21T19:23:33.512920+00:00",
     "unified_tags": [
       "community"
     ],
@@ -6196,7 +6959,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:02.042489+00:00",
     "unified_tags": [
       "health",
@@ -6377,7 +7140,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:53.188686+00:00",
     "unified_tags": [
       "food_security",
@@ -6537,11 +7300,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 - 5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 - 5 Hours"
+      "raw": "Dec 21, 2026 | 3 - 5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -6561,7 +7324,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:19.437871+00:00",
+    "last_scraped": "2026-12-21T19:23:36.458579+00:00",
     "unified_tags": [
       "foster_care",
       "education",
@@ -6698,64 +7461,6 @@
       "lng": null,
       "precision": "unknown",
       "resolved_from": null
-    }
-  },
-  {
-    "id": "voly_118509",
-    "source": "voly_dallas",
-    "source_url": "https://dallas.voly.org/opportunity/view.html?id=118509",
-    "org_name": "Pushed Into My Purpose Ministries",
-    "org_url": "https://dallas.voly.org/agencies/profile.html?id=7596",
-    "opportunity_title": "FEEDING AND FOOTWASHING",
-    "description_short": "Pushed Into My Purpose Ministries is a Dallas-based nonprofit organization dedicated to delivering solutions by empowering families and individuals through acts of service, mentorship, and community…",
-    "description_long": "Pushed Into My Purpose Ministries is a Dallas-based nonprofit organization dedicated to delivering solutions by empowering families and individuals through acts of service, mentorship, and community outreach. EIN: 93-199205912 Contact Phone: 972-399-616412 Contact Email: PIMPMINISTRIES@GMAIL.COM Donation and Contribution Needs The ministry welcomes support to provide warm meals, dignity, and warmth to those in need. Key items sought for the event include: Hygiene & Personal Care Items: Personal-care and winter comfort kits Men’s and women’s hygiene products, such as razors, deodorant, toothpaste, soap, and feminine care items (sanitary napkins) Wet towelettes and toothbrushes2 Clothing & Comfort: New shoes and socks (all sizes)1 Blankets and throws1 Food & Beverages: Grocery items, prepared meals, and drinks2 Non-perishable food items and beverages1 Event Supplies: Plasticware, napkins, serving trays, and other essentials https://square.link/u/0xTj7Ijb?src=sheet Share this volunteer opportunity!",
-    "cause_tags": [
-      "Food/Hunger"
-    ],
-    "is_virtual": false,
-    "schedule": {
-      "date": "Dec 27, 2026",
-      "time": null,
-      "duration": "3 Hours",
-      "recurring": true,
-      "raw": "Dec 27, 2026 | 3 Hours"
-    },
-    "volunteers_needed": null,
-    "address": {
-      "full": "2026 3 Hours 4 Needed Click Here For Dates Brought To You By Pushed Into My Purpose Ministries Location THE PACKING HOUSE 3117 S Malcolm X Blvd, Dallas, TX 75215",
-      "city": "Dallas",
-      "state": "TX",
-      "postal": "75215"
-    },
-    "contact": {
-      "email": "PIMPMINISTRIES@GMAIL.COM",
-      "phone": "972-399-6164",
-      "info": null
-    },
-    "requirements": null,
-    "skills": null,
-    "training": null,
-    "what_to_bring": null,
-    "dress_code": null,
-    "status": "active",
-    "last_scraped": "2026-12-07T23:11:14.084023+00:00",
-    "unified_tags": [
-      "food_security",
-      "community"
-    ],
-    "expiry": {
-      "kind": "ongoing",
-      "ends_on": null,
-      "model": "rule",
-      "checked_at": "2026-07-17T00:49:29.807053+00:00"
-    },
-    "geo": {
-      "city": "Dallas",
-      "state": "TX",
-      "lat": 32.77627,
-      "lng": -96.79686,
-      "precision": "city",
-      "resolved_from": "address.city"
     }
   },
   {
@@ -6900,7 +7605,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:04.980003+00:00",
+    "last_scraped": "2026-12-21T19:23:23.271210+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -6934,11 +7639,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 Hours"
+      "raw": "Dec 21, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -6958,7 +7663,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:48.203784+00:00",
+    "last_scraped": "2026-12-21T19:23:06.381938+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -7109,16 +7814,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 12, 2026",
+      "date": "Jan 09, 2027",
       "time": "8:30 AM – 9:00 AM",
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 12, 2026 | 8:30 AM – 9:00 AM | 2 Hours"
+      "raw": "Jan 09, 2027 | 8:30 AM – 9:00 AM | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "12, 2026 2 Hours 400 Needed Click Here For Dates Brought To You By Tango Charities Location Dallas 17304 Preston Rd \n                Suite 800 Dallas, TX 75252",
-      "city": "2026 2 Hours 400 Needed Click Here For Dates Brought To You By Tango Charities Location Dallas 17304 Preston Rd \n                Suite 800 Dallas",
+      "full": "09, 2027 2 Hours 300 Needed Click Here For Dates Brought To You By Tango Charities Location Dallas 17304 Preston Rd \n                Suite 800 Dallas, TX 75252",
+      "city": "2027 2 Hours 300 Needed Click Here For Dates Brought To You By Tango Charities Location Dallas 17304 Preston Rd \n                Suite 800 Dallas",
       "state": "TX",
       "postal": "75252"
     },
@@ -7133,7 +7838,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:48.891240+00:00",
+    "last_scraped": "2026-12-21T19:23:07.133873+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -7344,11 +8049,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 16, 2026",
+      "date": "Jan 20, 2027",
       "time": null,
       "duration": "1.5 - 2.5 Hours",
       "recurring": true,
-      "raw": "Dec 16, 2026 | 1.5 - 2.5 Hours"
+      "raw": "Jan 20, 2027 | 1.5 - 2.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -7368,7 +8073,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:07.681991+00:00",
+    "last_scraped": "2026-12-21T19:24:11.356429+00:00",
     "unified_tags": [
       "food_security",
       "children",
@@ -7477,7 +8182,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:16.122474+00:00",
     "unified_tags": [
       "food_security",
@@ -7490,6 +8195,64 @@
       "model": "rule",
       "checked_at": "2026-07-17T00:49:29.807053+00:00"
     },
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
+    }
+  },
+  {
+    "id": "voly_124723",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124723",
+    "org_name": "SoupMobile, Inc.",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=4143",
+    "opportunity_title": "Feed the Homeless",
+    "description_short": "Share this volunteer opportunity!",
+    "description_long": "Share this volunteer opportunity!",
+    "cause_tags": [
+      "Food/Hunger"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 27, 2026",
+      "time": null,
+      "duration": "2.5 Hours",
+      "recurring": true,
+      "raw": "Dec 27, 2026 | 2.5 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:23.666820+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "food_security",
+      "community"
+    ],
     "geo": {
       "city": null,
       "state": null,
@@ -7574,11 +8337,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 08, 2026",
+      "date": "Dec 22, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 08, 2026 | 3 Hours"
+      "raw": "Dec 22, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -7598,7 +8361,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:27.887885+00:00",
+    "last_scraped": "2026-12-21T19:23:40.890826+00:00",
     "unified_tags": [
       "education",
       "disabilities",
@@ -7802,11 +8565,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "2 - 3.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 2 - 3.5 Hours"
+      "raw": "Dec 21, 2026 | 2 - 3.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -7826,7 +8589,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:28.482888+00:00",
+    "last_scraped": "2026-12-21T19:22:50.389867+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -7861,11 +8624,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 09, 2026",
+      "date": "Dec 23, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 09, 2026 | 2 Hours"
+      "raw": "Dec 23, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -7885,7 +8648,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:56.953103+00:00",
+    "last_scraped": "2026-12-21T19:24:02.637985+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -7920,16 +8683,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "4 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 4 Hours"
+      "raw": "Dec 21, 2026 | 4 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "1 pm Dec 07, 2026 4 Hours 135 Needed Click Here For Dates Brought To You By White Rock Center of Hope Location 10021A Garland Rd Dallas, TX 75218",
-      "city": "2026 4 Hours 135 Needed Click Here For Dates Brought To You By White Rock Center of Hope Location 10021A Garland Rd Dallas",
+      "full": "1 pm Dec 21, 2026 4 Hours 85 Needed Click Here For Dates Brought To You By White Rock Center of Hope Location 10021A Garland Rd Dallas, TX 75218",
+      "city": "2026 4 Hours 85 Needed Click Here For Dates Brought To You By White Rock Center of Hope Location 10021A Garland Rd Dallas",
       "state": "TX",
       "postal": "75218"
     },
@@ -7944,7 +8707,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:38.792720+00:00",
+    "last_scraped": "2026-12-21T19:23:01.813680+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -8001,7 +8764,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:11.429563+00:00",
     "unified_tags": [
       "food_security",
@@ -8095,16 +8858,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 2 Hours"
+      "raw": "Dec 21, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "07, 2026 2 Hours 60 Needed Click Here For Dates Brought To You By Catholic Charities of Dallas Location Our Lady San Juan de Los Lagos 2601 Singleton Blvd Dallas, TX 75212",
-      "city": "2026 2 Hours 60 Needed Click Here For Dates Brought To You By Catholic Charities of Dallas Location Our Lady San Juan de Los Lagos 2601 Singleton Blvd Dallas",
+      "full": "21, 2026 2 Hours 30 Needed Click Here For Dates Brought To You By Catholic Charities of Dallas Location Our Lady San Juan de Los Lagos 2601 Singleton Blvd Dallas, TX 75212",
+      "city": "2026 2 Hours 30 Needed Click Here For Dates Brought To You By Catholic Charities of Dallas Location Our Lady San Juan de Los Lagos 2601 Singleton Blvd Dallas",
       "state": "TX",
       "postal": "75212"
     },
@@ -8119,7 +8882,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:24.805321+00:00",
+    "last_scraped": "2026-12-21T19:22:48.001679+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -8281,11 +9044,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "9 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 9 Hours"
+      "raw": "Dec 21, 2026 | 9 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -8305,7 +9068,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:29.811721+00:00",
+    "last_scraped": "2026-12-21T19:22:52.002753+00:00",
     "unified_tags": [
       "animals",
       "foster_care",
@@ -8446,11 +9209,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 12, 2026",
+      "date": "Jan 09, 2027",
       "time": "9:00am- 3:00pm",
       "duration": "3 - 5.5 Hours",
       "recurring": true,
-      "raw": "Dec 12, 2026 | 9:00am- 3:00pm | 3 - 5.5 Hours"
+      "raw": "Jan 09, 2027 | 9:00am- 3:00pm | 3 - 5.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -8470,7 +9233,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:51.322634+00:00",
+    "last_scraped": "2026-12-21T19:24:01.901304+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -8579,7 +9342,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:10:43.172033+00:00",
     "unified_tags": [
       "community"
@@ -8694,7 +9457,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:55.692674+00:00",
     "unified_tags": [
       "food_security",
@@ -8752,7 +9515,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:10:27.663034+00:00",
     "unified_tags": [
       "community"
@@ -8844,11 +9607,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "12 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 12 Hours"
+      "raw": "Dec 21, 2026 | 12 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -8868,7 +9631,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:06.433296+00:00",
+    "last_scraped": "2026-12-21T19:24:10.642099+00:00",
     "unified_tags": [
       "community"
     ],
@@ -8958,11 +9721,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 11, 2026",
+      "date": "Dec 25, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 11, 2026 | 3 Hours"
+      "raw": "Dec 25, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -8982,7 +9745,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:31.654876+00:00",
+    "last_scraped": "2026-12-21T19:23:45.200819+00:00",
     "unified_tags": [
       "community"
     ],
@@ -9096,7 +9859,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:13.295891+00:00",
+    "last_scraped": "2026-12-21T19:24:15.656713+00:00",
     "unified_tags": [
       "community"
     ],
@@ -9130,11 +9893,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 14, 2026",
+      "date": "Dec 28, 2026",
       "time": null,
       "duration": "1.5 Hours",
       "recurring": true,
-      "raw": "Dec 14, 2026 | 1.5 Hours"
+      "raw": "Dec 28, 2026 | 1.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -9154,7 +9917,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:42.958110+00:00",
+    "last_scraped": "2026-12-21T19:23:53.168418+00:00",
     "unified_tags": [
       "children",
       "community",
@@ -9190,11 +9953,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 14, 2026",
+      "date": "Dec 28, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 14, 2026 | 2 Hours"
+      "raw": "Dec 28, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -9214,7 +9977,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:43.581180+00:00",
+    "last_scraped": "2026-12-21T19:23:53.883468+00:00",
     "unified_tags": [
       "children",
       "community",
@@ -9250,11 +10013,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 14, 2026",
+      "date": "Dec 28, 2026",
       "time": null,
       "duration": "1.5 Hours",
       "recurring": true,
-      "raw": "Dec 14, 2026 | 1.5 Hours"
+      "raw": "Dec 28, 2026 | 1.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -9274,7 +10037,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:42.336546+00:00",
+    "last_scraped": "2026-12-21T19:23:52.446422+00:00",
     "unified_tags": [
       "children",
       "community",
@@ -9332,7 +10095,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:07.064997+00:00",
     "unified_tags": [
       "children",
@@ -9367,11 +10130,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "4.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 4.5 Hours"
+      "raw": "Dec 21, 2026 | 4.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -9391,7 +10154,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:09.921776+00:00",
+    "last_scraped": "2026-12-21T19:23:28.421766+00:00",
     "unified_tags": [
       "children",
       "community"
@@ -9426,11 +10189,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "13 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 13 Hours"
+      "raw": "Dec 21, 2026 | 13 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -9450,7 +10213,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:10.565858+00:00",
+    "last_scraped": "2026-12-21T19:23:29.114804+00:00",
     "unified_tags": [
       "mental_health",
       "community"
@@ -9508,7 +10271,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:15.789779+00:00",
+    "last_scraped": "2026-12-21T19:24:17.818479+00:00",
     "unified_tags": [
       "community"
     ],
@@ -9633,7 +10396,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:08.309788+00:00",
+    "last_scraped": "2026-12-21T19:24:12.064836+00:00",
     "unified_tags": [
       "community"
     ],
@@ -9691,7 +10454,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:08.938166+00:00",
+    "last_scraped": "2026-12-21T19:24:12.789719+00:00",
     "unified_tags": [
       "community"
     ],
@@ -9749,7 +10512,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:09.558188+00:00",
+    "last_scraped": "2026-12-21T19:24:13.503973+00:00",
     "unified_tags": [
       "community"
     ],
@@ -10379,16 +11142,16 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:22.624871+00:00",
+    "last_scraped": "2026-12-21T19:24:22.207065+00:00",
+    "unified_tags": [
+      "community"
+    ],
     "expiry": {
       "kind": "ongoing",
       "ends_on": null,
       "model": "rule",
       "checked_at": "2026-12-07T23:40:33.809790+00:00"
     },
-    "unified_tags": [
-      "community"
-    ],
     "geo": {
       "city": null,
       "state": null,
@@ -10412,11 +11175,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 10, 2026",
+      "date": "Dec 24, 2026",
       "time": null,
       "duration": "1.5 Hours",
       "recurring": true,
-      "raw": "Dec 10, 2026 | 1.5 Hours"
+      "raw": "Dec 24, 2026 | 1.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -10436,7 +11199,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:29.770491+00:00",
+    "last_scraped": "2026-12-21T19:23:43.051864+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -10534,11 +11297,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 12, 2026",
+      "date": "Dec 26, 2026",
       "time": null,
       "duration": "2.5 Hours",
       "recurring": true,
-      "raw": "Dec 12, 2026 | 2.5 Hours"
+      "raw": "Dec 26, 2026 | 2.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -10558,7 +11321,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:17.641221+00:00",
+    "last_scraped": "2026-12-21T19:24:19.244177+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -10794,7 +11557,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:14.543823+00:00",
     "unified_tags": [
       "food_security",
@@ -10918,7 +11681,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:37.956869+00:00",
     "unified_tags": [
       "children",
@@ -10976,7 +11739,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:39.214206+00:00",
     "unified_tags": [
       "community"
@@ -11033,7 +11796,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:39.837028+00:00",
     "unified_tags": [
       "community"
@@ -11090,7 +11853,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:36.722095+00:00",
     "unified_tags": [
       "community"
@@ -11154,7 +11917,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:38.584741+00:00",
     "unified_tags": [
       "children",
@@ -11213,7 +11976,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:37.343756+00:00",
     "unified_tags": [
       "children",
@@ -11272,7 +12035,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:36.102207+00:00",
     "unified_tags": [
       "children",
@@ -11367,11 +12130,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "12 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 12 Hours"
+      "raw": "Dec 21, 2026 | 12 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -11391,7 +12154,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:00.768958+00:00",
+    "last_scraped": "2026-12-21T19:24:05.581869+00:00",
     "unified_tags": [
       "health",
       "community",
@@ -11450,7 +12213,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:46.892441+00:00",
     "unified_tags": [
       "community",
@@ -11885,7 +12648,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:24.769245+00:00",
     "unified_tags": [
       "education",
@@ -11950,7 +12713,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:25.398120+00:00",
     "unified_tags": [
       "education",
@@ -12015,7 +12778,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:26.019626+00:00",
     "unified_tags": [
       "education",
@@ -12080,7 +12843,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:26.632441+00:00",
     "unified_tags": [
       "education",
@@ -12145,7 +12908,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:27.263805+00:00",
     "unified_tags": [
       "education",
@@ -12267,7 +13030,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:53.822889+00:00",
     "unified_tags": [
       "community"
@@ -12438,7 +13201,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:52.567730+00:00",
     "unified_tags": [
       "community"
@@ -12459,24 +13222,25 @@
     }
   },
   {
-    "id": "voly_118751",
+    "id": "voly_124925",
     "source": "voly_dallas",
-    "source_url": "https://dallas.voly.org/opportunity/view.html?id=118751",
-    "org_name": "Catholic Charities of Dallas",
-    "org_url": "https://dallas.voly.org/agencies/profile.html?id=1822",
-    "opportunity_title": "Jan Pruitt Community Pantry",
-    "description_short": "Come join us in serving the community! To sign up, please follow this link to register: https://volunteer.ccdallas.org/need/detail/?need_id=685284 Duties/Responsibilities: Checking in and scheduling…",
-    "description_long": "Come join us in serving the community! To sign up, please follow this link to register: https://volunteer.ccdallas.org/need/detail/?need_id=685284 Duties/Responsibilities: Checking in and scheduling clients for appointments Restocking food items on shelves Helping clients shop Bagging produce and other food items What makes a successful volunteer: Able to adhere to safety regulations set in place by the agency Able to use hands to handle food items and lift medium-sized boxes (between 16 – 20 pounds) Ability to stand for hours at a time Helpful & courteous Dependable & reliable Dress code : Closed-toe shoes are required (no sandals or flip flops). We recommend dressing in comfortable and casual clothes suitable for the season. Gloves are useful for those restocking cold food. Age Requirements: 14 is the minimum age. Volunteers 14-17 must be accompanied by a parent or guardian at all times & must submit their Minor Volunteer Waiver before the shift. Commitment: Our hungry neighbors are counting on you to arrive on time and to stay for the entire shift. If you are unable to complete the full shift, then please log into your account and cancel your registration. We hope you can join us another time. Share this volunteer opportunity!",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124925",
+    "org_name": "Violas House Dallas",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=6907",
+    "opportunity_title": "Irving ISD",
+    "description_short": "What Volunteers Will Do: Set up table and signage (pink and/or purple tent, purple tablecloth, no items left in original packaging) Distribute diapers and wipes to eligible students Support intake…",
+    "description_long": "What Volunteers Will Do: Set up table and signage (pink and/or purple tent, purple tablecloth, no items left in original packaging) Distribute diapers and wipes to eligible students Support intake conversations and hand out program information Keep table area organized throughout the event Share this volunteer opportunity!",
     "cause_tags": [
-      "Food/Hunger"
+      "Social Services: Children & Youth",
+      "Social Services: Family"
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 08, 2026",
+      "date": "Jan 12, 2027",
       "time": null,
-      "duration": "6 Hours",
+      "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 08, 2026 | 6 Hours"
+      "raw": "Jan 12, 2027 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -12496,7 +13260,65 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:29.142027+00:00",
+    "last_scraped": "2026-12-21T19:24:34.617262+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community",
+      "children"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "org_name"
+    }
+  },
+  {
+    "id": "voly_118751",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=118751",
+    "org_name": "Catholic Charities of Dallas",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=1822",
+    "opportunity_title": "Jan Pruitt Community Pantry",
+    "description_short": "Come join us in serving the community! To sign up, please follow this link to register: https://volunteer.ccdallas.org/need/detail/?need_id=685284 Duties/Responsibilities: Checking in and scheduling…",
+    "description_long": "Come join us in serving the community! To sign up, please follow this link to register: https://volunteer.ccdallas.org/need/detail/?need_id=685284 Duties/Responsibilities: Checking in and scheduling clients for appointments Restocking food items on shelves Helping clients shop Bagging produce and other food items What makes a successful volunteer: Able to adhere to safety regulations set in place by the agency Able to use hands to handle food items and lift medium-sized boxes (between 16 – 20 pounds) Ability to stand for hours at a time Helpful & courteous Dependable & reliable Dress code : Closed-toe shoes are required (no sandals or flip flops). We recommend dressing in comfortable and casual clothes suitable for the season. Gloves are useful for those restocking cold food. Age Requirements: 14 is the minimum age. Volunteers 14-17 must be accompanied by a parent or guardian at all times & must submit their Minor Volunteer Waiver before the shift. Commitment: Our hungry neighbors are counting on you to arrive on time and to stay for the entire shift. If you are unable to complete the full shift, then please log into your account and cancel your registration. We hope you can join us another time. Share this volunteer opportunity!",
+    "cause_tags": [
+      "Food/Hunger"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 22, 2026",
+      "time": null,
+      "duration": "6 Hours",
+      "recurring": true,
+      "raw": "Dec 22, 2026 | 6 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:23:42.345063+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -12531,11 +13353,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 08, 2026",
+      "date": "Dec 22, 2026",
       "time": null,
       "duration": "6 - 9 Hours",
       "recurring": true,
-      "raw": "Dec 08, 2026 | 6 - 9 Hours"
+      "raw": "Dec 22, 2026 | 6 - 9 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -12555,7 +13377,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:44.825261+00:00",
+    "last_scraped": "2026-12-21T19:23:55.348027+00:00",
     "unified_tags": [
       "housing",
       "community"
@@ -12589,11 +13411,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 08, 2026",
+      "date": "Dec 22, 2026",
       "time": null,
       "duration": "7 Hours",
       "recurring": true,
-      "raw": "Dec 08, 2026 | 7 Hours"
+      "raw": "Dec 22, 2026 | 7 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -12613,7 +13435,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:28.516344+00:00",
+    "last_scraped": "2026-12-21T19:23:41.606914+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -12928,11 +13750,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 2 Hours"
+      "raw": "Dec 21, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -12952,7 +13774,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:33.595901+00:00",
+    "last_scraped": "2026-12-21T19:22:55.807810+00:00",
     "unified_tags": [
       "animals",
       "community"
@@ -12987,16 +13809,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 2 Hours"
+      "raw": "Dec 21, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "07, 2026 2 Hours 545 Needed Click Here For Dates Brought To You By Choice Hospice Location Norman 2760 WASHINGTON AVE DR\n                Suite 100 Norman, OK 73069",
-      "city": "2026 2 Hours 545 Needed Click Here For Dates Brought To You By Choice Hospice Location Norman 2760 WASHINGTON AVE DR\n                Suite 100 Norman",
+      "full": "21, 2026 2 Hours 475 Needed Click Here For Dates Brought To You By Choice Hospice Location Norman 2760 WASHINGTON AVE DR\n                Suite 100 Norman, OK 73069",
+      "city": "2026 2 Hours 475 Needed Click Here For Dates Brought To You By Choice Hospice Location Norman 2760 WASHINGTON AVE DR\n                Suite 100 Norman",
       "state": "OK",
       "postal": "73069"
     },
@@ -13011,7 +13833,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:49.734058+00:00",
+    "last_scraped": "2026-12-21T19:23:07.865548+00:00",
     "unified_tags": [
       "health",
       "community"
@@ -13046,11 +13868,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "10 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 10 Hours"
+      "raw": "Dec 21, 2026 | 10 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -13070,7 +13892,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:35.476680+00:00",
+    "last_scraped": "2026-12-21T19:23:49.547723+00:00",
     "unified_tags": [
       "animals",
       "community"
@@ -14278,6 +15100,64 @@
     }
   },
   {
+    "id": "voly_124837",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124837",
+    "org_name": "ConqHer, Inc",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=7490",
+    "opportunity_title": "MLK Day of Service- Mini Home Makeover",
+    "description_short": "MLK Day of Service: Giving a Mom's Home a Fresh Start Monday, January 18 | 10 AM – 2 PM | [Location shared with registered volunteers] Dr. King challenged us to ask what we are doing for others. This…",
+    "description_long": "MLK Day of Service: Giving a Mom's Home a Fresh Start Monday, January 18 | 10 AM – 2 PM | [Location shared with registered volunteers] Dr. King challenged us to ask what we are doing for others. This MLK Day, ConqHer Inc. invites you to answer with your hands, your heart and your creativity. Do you love cleaning, organizing and turning a cluttered space into a calm one? On January 18, volunteers will come together to give a local mother and her family a home that feels lighter, tidier and more peaceful. Sometimes the most meaningful gift is a clean, organized space where a family can breathe, rest and reconnect. What we'll do Deep cleaning and decluttering Organizing closets, cabinets, pantries and play areas Sorting, folding and putting away laundry and household items Setting up simple storage and creating calm, welcoming corners Who should join No experience needed. We need cleaners, organizers, sorters, planners and encouragers. Individuals, families, friends, student groups, faith communities and corporate teams are all welcome. Please wear clothes you can work in. Why it matters ConqHer Inc. supports the holistic development of girls and young women, and strong families make strong communities. This project reminds a mother that she is seen, supported and not alone. Share this volunteer opportunity!",
+    "cause_tags": [
+      "Home Improvement"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 18, 2027",
+      "time": "10:00 AM - 1:00 PM",
+      "duration": "10:00 AM - 1:00 PM",
+      "recurring": false,
+      "raw": "Jan 18, 2027 | 10:00 AM - 1:00 PM | 10:00 AM - 1:00 PM"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:32.364279+00:00",
+    "expiry": {
+      "kind": "one_time",
+      "ends_on": "2027-01-18",
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "housing",
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
+    }
+  },
+  {
     "id": "voly_113415",
     "source": "voly_dallas",
     "source_url": "https://dallas.voly.org/opportunity/view.html?id=113415",
@@ -14530,11 +15410,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": "8:30 am – 2:30 pm",
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 8:30 am – 2:30 pm | 3 Hours"
+      "raw": "Dec 21, 2026 | 8:30 am – 2:30 pm | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -14554,7 +15434,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:12.677452+00:00",
+    "last_scraped": "2026-12-21T19:24:14.958362+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -14613,17 +15493,17 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:20.141757+00:00",
+    "last_scraped": "2026-12-21T19:24:21.468983+00:00",
+    "unified_tags": [
+      "education",
+      "community"
+    ],
     "expiry": {
       "kind": "ongoing",
       "ends_on": null,
       "model": "rule",
       "checked_at": "2026-12-07T23:40:33.809790+00:00"
     },
-    "unified_tags": [
-      "education",
-      "community"
-    ],
     "geo": {
       "city": null,
       "state": "TX",
@@ -14768,16 +15648,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 5 Hours"
+      "raw": "Dec 21, 2026 | 5 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "07, 2026 5 Hours 338 Needed Click Here For Dates Brought To You By Resource Center Location Resource Center 5750 Cedar Springs Dallas, TX 75235",
-      "city": "2026 5 Hours 338 Needed Click Here For Dates Brought To You By Resource Center Location Resource Center 5750 Cedar Springs Dallas",
+      "full": "21, 2026 5 Hours 318 Needed Click Here For Dates Brought To You By Resource Center Location Resource Center 5750 Cedar Springs Dallas, TX 75235",
+      "city": "2026 5 Hours 318 Needed Click Here For Dates Brought To You By Resource Center Location Resource Center 5750 Cedar Springs Dallas",
       "state": "TX",
       "postal": "75235"
     },
@@ -14792,7 +15672,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:13.917170+00:00",
+    "last_scraped": "2026-12-21T19:24:16.396444+00:00",
     "unified_tags": [
       "community"
     ],
@@ -14961,7 +15841,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:40.472523+00:00",
+    "last_scraped": "2026-12-21T19:23:50.258053+00:00",
     "unified_tags": [
       "education",
       "community"
@@ -14996,11 +15876,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 08, 2026",
+      "date": "Dec 22, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 08, 2026 | 2 Hours"
+      "raw": "Dec 22, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -15020,7 +15900,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:29.196397+00:00",
+    "last_scraped": "2026-12-21T19:22:51.198216+00:00",
     "unified_tags": [
       "foster_care",
       "children",
@@ -15174,11 +16054,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 10, 2026",
+      "date": "Dec 24, 2026",
       "time": null,
       "duration": "2.5 Hours",
       "recurring": true,
-      "raw": "Dec 10, 2026 | 2.5 Hours"
+      "raw": "Dec 24, 2026 | 2.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -15198,7 +16078,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:25.451645+00:00",
+    "last_scraped": "2026-12-21T19:22:48.812379+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -15219,6 +16099,65 @@
     }
   },
   {
+    "id": "voly_124927",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124927",
+    "org_name": "Violas House Dallas",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=6907",
+    "opportunity_title": "Molina High School",
+    "description_short": "What Volunteers Will Do: Set up table and signage (pink and/or purple tent, purple tablecloth, no items left in original packaging) Distribute diapers and wipes to eligible students Support intake…",
+    "description_long": "What Volunteers Will Do: Set up table and signage (pink and/or purple tent, purple tablecloth, no items left in original packaging) Distribute diapers and wipes to eligible students Support intake conversations and hand out program information Keep table area organized throughout the event Share this volunteer opportunity!",
+    "cause_tags": [
+      "Social Services: Children & Youth",
+      "Social Services: Family"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 14, 2027",
+      "time": null,
+      "duration": "2 Hours",
+      "recurring": true,
+      "raw": "Jan 14, 2027 | 2 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": "14, 2027 2 Hours 55 Needed Click Here For Dates Brought To You By Violas House Dallas Location Molina High School 2355 Duncanville Rd Dallas, TX 75211",
+      "city": "2027 2 Hours 55 Needed Click Here For Dates Brought To You By Violas House Dallas Location Molina High School 2355 Duncanville Rd Dallas",
+      "state": "TX",
+      "postal": "75211"
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:35.339234+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community",
+      "children"
+    ],
+    "geo": {
+      "city": "Duncanville",
+      "state": "TX",
+      "lat": 32.6518,
+      "lng": -96.90834,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
     "id": "voly_118637",
     "source": "voly_dallas",
     "source_url": "https://dallas.voly.org/opportunity/view.html?id=118637",
@@ -15232,11 +16171,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 - 4 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 - 4 Hours"
+      "raw": "Dec 21, 2026 | 3 - 4 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -15256,7 +16195,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:18.652734+00:00",
+    "last_scraped": "2026-12-21T19:23:35.698683+00:00",
     "unified_tags": [
       "education",
       "foster_care",
@@ -15372,7 +16311,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:54.441653+00:00",
     "unified_tags": [
       "food_security",
@@ -15408,16 +16347,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "14 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 14 Hours"
+      "raw": "Dec 21, 2026 | 14 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "07, 2026 14 Hours 12 Needed Click Here For Dates Brought To You By Hearts for Homes Location 826 East McKinney Street Denton, TX 76209",
-      "city": "2026 14 Hours 12 Needed Click Here For Dates Brought To You By Hearts for Homes Location 826 East McKinney Street Denton",
+      "full": "21, 2026 14 Hours 5 Needed Click Here For Dates Brought To You By Hearts for Homes Location 826 East McKinney Street Denton, TX 76209",
+      "city": "2026 14 Hours 5 Needed Click Here For Dates Brought To You By Hearts for Homes Location 826 East McKinney Street Denton",
       "state": "TX",
       "postal": "76209"
     },
@@ -15432,7 +16371,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:51.058669+00:00",
+    "last_scraped": "2026-12-21T19:23:08.579796+00:00",
     "unified_tags": [
       "seniors",
       "community"
@@ -15467,11 +16406,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "14 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 14 Hours"
+      "raw": "Dec 21, 2026 | 14 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -15491,7 +16430,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:51.764762+00:00",
+    "last_scraped": "2026-12-21T19:23:09.333713+00:00",
     "unified_tags": [
       "seniors",
       "community"
@@ -15501,7 +16440,7 @@
       "category": "duplicate",
       "reason": "duplicate of voly_117107 — same org/title/description, no distinguishing schedule",
       "model": "dedup-rule",
-      "checked_at": "2026-12-07T23:40:33.373430+00:00"
+      "checked_at": "2026-12-21T19:52:24.258413+00:00"
     },
     "geo": {
       "city": null,
@@ -15527,11 +16466,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "14 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 14 Hours"
+      "raw": "Dec 21, 2026 | 14 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -15551,7 +16490,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:53.355004+00:00",
+    "last_scraped": "2026-12-21T19:23:10.852607+00:00",
     "unified_tags": [
       "seniors",
       "community"
@@ -15586,11 +16525,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "14 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 14 Hours"
+      "raw": "Dec 21, 2026 | 14 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -15610,7 +16549,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:53.991535+00:00",
+    "last_scraped": "2026-12-21T19:23:11.566244+00:00",
     "unified_tags": [
       "seniors",
       "community"
@@ -15620,7 +16559,7 @@
       "category": "duplicate",
       "reason": "duplicate of voly_117113 — same org/title/description, no distinguishing schedule",
       "model": "dedup-rule",
-      "checked_at": "2026-12-07T23:40:33.373430+00:00"
+      "checked_at": "2026-12-21T19:52:24.258413+00:00"
     },
     "geo": {
       "city": null,
@@ -15646,11 +16585,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "14 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 14 Hours"
+      "raw": "Dec 21, 2026 | 14 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -15670,7 +16609,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:54.874788+00:00",
+    "last_scraped": "2026-12-21T19:23:12.316925+00:00",
     "unified_tags": [
       "seniors",
       "community"
@@ -15680,7 +16619,7 @@
       "category": "duplicate",
       "reason": "duplicate of voly_117113 — same org/title/description, no distinguishing schedule",
       "model": "dedup-rule",
-      "checked_at": "2026-12-07T23:40:33.373430+00:00"
+      "checked_at": "2026-12-21T19:52:24.258413+00:00"
     },
     "geo": {
       "city": null,
@@ -15706,11 +16645,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "14 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 14 Hours"
+      "raw": "Dec 21, 2026 | 14 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -15730,7 +16669,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:55.506044+00:00",
+    "last_scraped": "2026-12-21T19:23:13.063965+00:00",
     "unified_tags": [
       "seniors",
       "community"
@@ -15740,7 +16679,7 @@
       "category": "duplicate",
       "reason": "duplicate of voly_117113 — same org/title/description, no distinguishing schedule",
       "model": "dedup-rule",
-      "checked_at": "2026-12-07T23:40:33.373430+00:00"
+      "checked_at": "2026-12-21T19:52:24.258413+00:00"
     },
     "geo": {
       "city": null,
@@ -15766,11 +16705,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "14 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 14 Hours"
+      "raw": "Dec 21, 2026 | 14 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -15790,7 +16729,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:56.133114+00:00",
+    "last_scraped": "2026-12-21T19:23:13.774875+00:00",
     "unified_tags": [
       "seniors",
       "community"
@@ -15800,7 +16739,7 @@
       "category": "duplicate",
       "reason": "duplicate of voly_117113 — same org/title/description, no distinguishing schedule",
       "model": "dedup-rule",
-      "checked_at": "2026-12-07T23:40:33.373430+00:00"
+      "checked_at": "2026-12-21T19:52:24.258413+00:00"
     },
     "geo": {
       "city": null,
@@ -15826,11 +16765,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "12 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 12 Hours"
+      "raw": "Dec 21, 2026 | 12 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -15850,7 +16789,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:52.558962+00:00",
+    "last_scraped": "2026-12-21T19:23:10.109077+00:00",
     "unified_tags": [
       "seniors",
       "community"
@@ -15860,7 +16799,7 @@
       "category": "duplicate",
       "reason": "duplicate of voly_117107 — same org/title/description, no distinguishing schedule",
       "model": "dedup-rule",
-      "checked_at": "2026-12-07T23:40:33.373430+00:00"
+      "checked_at": "2026-12-21T19:52:24.258413+00:00"
     },
     "geo": {
       "city": null,
@@ -16490,11 +17429,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "7.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 7.5 Hours"
+      "raw": "Dec 21, 2026 | 7.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -16514,7 +17453,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:02.682494+00:00",
+    "last_scraped": "2026-12-21T19:24:06.308008+00:00",
     "unified_tags": [
       "community"
     ],
@@ -16612,11 +17551,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 5 Hours"
+      "raw": "Dec 21, 2026 | 5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -16636,7 +17575,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:23.540453+00:00",
+    "last_scraped": "2026-12-21T19:23:39.418045+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -16782,11 +17721,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 2 Hours"
+      "raw": "Dec 21, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -16806,7 +17745,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:31.299767+00:00",
+    "last_scraped": "2026-12-21T19:22:53.461537+00:00",
     "unified_tags": [
       "animals"
     ],
@@ -16840,11 +17779,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 2 Hours"
+      "raw": "Dec 21, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -16864,7 +17803,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:30.605907+00:00",
+    "last_scraped": "2026-12-21T19:22:52.719190+00:00",
     "unified_tags": [
       "animals",
       "community"
@@ -16899,11 +17838,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 Hours"
+      "raw": "Dec 21, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -16923,7 +17862,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:36.915270+00:00",
+    "last_scraped": "2026-12-21T19:22:59.556023+00:00",
     "unified_tags": [
       "animals",
       "community"
@@ -16958,11 +17897,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 Hours"
+      "raw": "Dec 21, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -16982,7 +17921,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:35.670906+00:00",
+    "last_scraped": "2026-12-21T19:22:58.041440+00:00",
     "unified_tags": [
       "animals"
     ],
@@ -17016,11 +17955,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 Hours"
+      "raw": "Dec 21, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -17040,7 +17979,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:36.291829+00:00",
+    "last_scraped": "2026-12-21T19:22:58.799605+00:00",
     "unified_tags": [
       "animals"
     ],
@@ -17074,11 +18013,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 Hours"
+      "raw": "Dec 21, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -17098,7 +18037,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:37.543530+00:00",
+    "last_scraped": "2026-12-21T19:23:00.334150+00:00",
     "unified_tags": [
       "animals",
       "community"
@@ -17234,6 +18173,65 @@
     }
   },
   {
+    "id": "voly_124923",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124923",
+    "org_name": "Violas House Dallas",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=6907",
+    "opportunity_title": "Pinkston High School",
+    "description_short": "What Volunteers Will Do: Set up table and signage (pink and/or purple tent, purple tablecloth, no items left in original packaging) Distribute diapers and wipes to eligible students Support intake…",
+    "description_long": "What Volunteers Will Do: Set up table and signage (pink and/or purple tent, purple tablecloth, no items left in original packaging) Distribute diapers and wipes to eligible students Support intake conversations and hand out program information Keep table area organized throughout the event Share this volunteer opportunity!",
+    "cause_tags": [
+      "Social Services: Children & Youth",
+      "Social Services: Family"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 06, 2027",
+      "time": null,
+      "duration": "2 Hours",
+      "recurring": true,
+      "raw": "Jan 06, 2027 | 2 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": "06, 2027 2 Hours 54 Needed Click Here For Dates Brought To You By Violas House Dallas Location Pinkston High School 2815 Bickers St Dallas, TX 75212",
+      "city": "2027 2 Hours 54 Needed Click Here For Dates Brought To You By Violas House Dallas Location Pinkston High School 2815 Bickers St Dallas",
+      "state": "TX",
+      "postal": "75212"
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:33.879503+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "education",
+      "community"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
     "id": "voly_119860",
     "source": "voly_dallas",
     "source_url": "https://dallas.voly.org/opportunity/view.html?id=119860",
@@ -17335,7 +18333,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:10.801451+00:00",
     "unified_tags": [
       "community"
@@ -17451,7 +18449,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:16.741863+00:00",
     "unified_tags": [
       "health",
@@ -17464,6 +18462,64 @@
       "model": "rule",
       "checked_at": "2026-07-17T00:49:29.807053+00:00"
     },
+    "geo": {
+      "city": null,
+      "state": "TX",
+      "lat": null,
+      "lng": null,
+      "precision": "virtual",
+      "resolved_from": "location.virtual"
+    }
+  },
+  {
+    "id": "voly_124730",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124730",
+    "org_name": "SoupMobile, Inc.",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=4143",
+    "opportunity_title": "Prayer Warrior",
+    "description_short": "CALLING ALL PRAYER WARRIORS: Join the world wide SoupMobile Prayer Team as a Prayer Warrior and help us pray for the sick, the homeless, the hurting & others in need. We currently have more than…",
+    "description_long": "CALLING ALL PRAYER WARRIORS: Join the world wide SoupMobile Prayer Team as a Prayer Warrior and help us pray for the sick, the homeless, the hurting & others in need. We currently have more than 10,000+ SoupMobile Prayer Warriors world wide including all 50 States and a host of countries including Europe, Australia, Africa, Ukraine, Mexico, Dubai, Canada, South America and many more. Every week we will email you the prayer requests we have received from all over the world, and you pray over them in the privacy of your own home. If you believe in the power of prayer and seek to help your fellowman, then this volunteer opportunity is just for you! This is a wonderful 'VIRTUAL' volunteer opportunity whereby from the privacy of your own home and thru prayer, you can make a real difference in the lives of the less fortunate! Because this is a 'virtual' volunteer opportunity, it doesn't matter if you live in Dallas, New York, San Francisco, Japan, Zimbabwe, Germany, Mexico, Canada, Australia or anywhere else in the world. As long as you have a valid email address, you are good to go! May the Lord bless & keep you. Pastor David Timothy-SoupMobile Church 2423 S. Good Latimer Expy. Dallas, Texas 75215. Disclaimer: Please understand that because this is a 'virtual' volunteer opportunity, the SoupMobile is NOT authorized to sign off on volunteer hours. If you join the SoupMobile Prayer Team, it will have to be because your heart leads you to do so, not because of the service hours. Share this volunteer opportunity!",
+    "cause_tags": [
+      "Health & Wellness"
+    ],
+    "is_virtual": true,
+    "schedule": {
+      "date": "Dec 21, 2026",
+      "time": null,
+      "duration": "1 Hour",
+      "recurring": true,
+      "raw": "Dec 21, 2026 | 1 Hour"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:24.416754+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community",
+      "health"
+    ],
     "geo": {
       "city": null,
       "state": "TX",
@@ -17487,11 +18543,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 09, 2026",
+      "date": "Dec 23, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 09, 2026 | 3 Hours"
+      "raw": "Dec 23, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -17511,7 +18567,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:59.520782+00:00",
+    "last_scraped": "2026-12-21T19:23:17.469293+00:00",
     "unified_tags": [
       "community"
     ],
@@ -17544,11 +18600,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "1 Hour",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 1 Hour"
+      "raw": "Dec 21, 2026 | 1 Hour"
     },
     "volunteers_needed": null,
     "address": {
@@ -17568,7 +18624,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:00.230869+00:00",
+    "last_scraped": "2026-12-21T19:23:18.191564+00:00",
     "unified_tags": [
       "community"
     ],
@@ -17601,11 +18657,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 Hours"
+      "raw": "Dec 21, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -17625,7 +18681,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:03.007819+00:00",
+    "last_scraped": "2026-12-21T19:23:21.094776+00:00",
     "unified_tags": [
       "community"
     ],
@@ -17658,11 +18714,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 Hours"
+      "raw": "Dec 21, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -17682,7 +18738,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:02.197722+00:00",
+    "last_scraped": "2026-12-21T19:23:20.371767+00:00",
     "unified_tags": [
       "community",
       "civic"
@@ -17716,11 +18772,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 Hours"
+      "raw": "Dec 21, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -17740,7 +18796,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:03.635875+00:00",
+    "last_scraped": "2026-12-21T19:23:21.827451+00:00",
     "unified_tags": [
       "civic",
       "community"
@@ -17774,11 +18830,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 Hours"
+      "raw": "Dec 21, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -17798,7 +18854,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:00.880800+00:00",
+    "last_scraped": "2026-12-21T19:23:18.940583+00:00",
     "unified_tags": [
       "civic",
       "community"
@@ -17832,11 +18888,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 Hours"
+      "raw": "Dec 21, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -17856,7 +18912,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:01.528587+00:00",
+    "last_scraped": "2026-12-21T19:23:19.645749+00:00",
     "unified_tags": [
       "civic",
       "community"
@@ -17955,11 +19011,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 2 Hours"
+      "raw": "Dec 21, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -17979,7 +19035,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:34.424840+00:00",
+    "last_scraped": "2026-12-21T19:22:56.528793+00:00",
     "unified_tags": [
       "animals"
     ],
@@ -18226,7 +19282,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:01.401906+00:00",
     "unified_tags": [
       "community"
@@ -18372,11 +19428,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 - 4 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 - 4 Hours"
+      "raw": "Dec 21, 2026 | 3 - 4 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -18396,7 +19452,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:18.026384+00:00",
+    "last_scraped": "2026-12-21T19:23:34.972931+00:00",
     "unified_tags": [
       "education",
       "foster_care",
@@ -18579,7 +19635,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:41.719854+00:00",
+    "last_scraped": "2026-12-21T19:23:51.710986+00:00",
     "unified_tags": [
       "education",
       "community"
@@ -18613,11 +19669,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 08, 2026",
+      "date": "Dec 22, 2026",
       "time": null,
       "duration": "4.5 Hours",
       "recurring": true,
-      "raw": "Dec 08, 2026 | 4.5 Hours"
+      "raw": "Dec 22, 2026 | 4.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -18637,7 +19693,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:12.045439+00:00",
+    "last_scraped": "2026-12-21T19:24:14.235478+00:00",
     "unified_tags": [
       "community"
     ],
@@ -18951,7 +20007,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:20.764817+00:00",
     "expiry": {
       "kind": "ongoing",
@@ -19009,7 +20065,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:21.383518+00:00",
     "expiry": {
       "kind": "ongoing",
@@ -19067,7 +20123,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:21.997664+00:00",
     "expiry": {
       "kind": "one_time",
@@ -19189,7 +20245,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:56.326622+00:00",
     "unified_tags": [
       "food_security",
@@ -19308,17 +20364,17 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:19.498480+00:00",
+    "last_scraped": "2026-12-21T19:24:20.719453+00:00",
+    "unified_tags": [
+      "education",
+      "community"
+    ],
     "expiry": {
       "kind": "one_time",
       "ends_on": "2027-01-07",
       "model": "rule",
       "checked_at": "2026-12-07T23:40:33.809790+00:00"
     },
-    "unified_tags": [
-      "education",
-      "community"
-    ],
     "geo": {
       "city": "Dallas",
       "state": "TX",
@@ -19326,6 +20382,66 @@
       "lng": -96.79686,
       "precision": "city",
       "resolved_from": "org_name"
+    }
+  },
+  {
+    "id": "voly_124949",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124949",
+    "org_name": "Violas House Dallas",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=6907",
+    "opportunity_title": "Seagoville High School",
+    "description_short": "What Volunteers Will Do: Set up table and signage (pink and/or purple tent, purple tablecloth, no items left in original packaging) Distribute diapers and wipes to eligible students Support intake…",
+    "description_long": "What Volunteers Will Do: Set up table and signage (pink and/or purple tent, purple tablecloth, no items left in original packaging) Distribute diapers and wipes to eligible students Support intake conversations and hand out program information Keep table area organized throughout the event Share this volunteer opportunity!",
+    "cause_tags": [
+      "Social Services: Children & Youth",
+      "Social Services: Family"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Feb 02, 2027",
+      "time": null,
+      "duration": "2 Hours",
+      "recurring": true,
+      "raw": "Feb 02, 2027 | 2 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": "02, 2027 2 Hours 55 Needed Click Here For Dates Brought To You By Violas House Dallas Location Seagoville High School 15920 Seagoville Rd Dallas, TX 75253",
+      "city": "2027 2 Hours 55 Needed Click Here For Dates Brought To You By Violas House Dallas Location Seagoville High School 15920 Seagoville Rd Dallas",
+      "state": "TX",
+      "postal": "75253"
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:41.929455+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "children",
+      "education",
+      "community"
+    ],
+    "geo": {
+      "city": "Seagoville",
+      "state": "TX",
+      "lat": 32.64479,
+      "lng": -96.54186,
+      "precision": "city",
+      "resolved_from": "address.city"
     }
   },
   {
@@ -19365,7 +20481,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:10:42.542424+00:00",
     "unified_tags": [
       "community"
@@ -19400,16 +20516,16 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 09, 2026",
+      "date": "Dec 23, 2026",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 09, 2026 | 3 Hours"
+      "raw": "Dec 23, 2026 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "09, 2026 3 Hours 160 Needed Click Here For Dates Brought To You By Feed the Streetz Outreach Location Feed The Streetz Garden 7407 University Hills Blvd Dallas, TX 75241",
-      "city": "2026 3 Hours 160 Needed Click Here For Dates Brought To You By Feed the Streetz Outreach Location Feed The Streetz Garden 7407 University Hills Blvd Dallas",
+      "full": "23, 2026 3 Hours 80 Needed Click Here For Dates Brought To You By Feed the Streetz Outreach Location Feed The Streetz Garden 7407 University Hills Blvd Dallas, TX 75241",
+      "city": "2026 3 Hours 80 Needed Click Here For Dates Brought To You By Feed the Streetz Outreach Location Feed The Streetz Garden 7407 University Hills Blvd Dallas",
       "state": "TX",
       "postal": "75241"
     },
@@ -19424,7 +20540,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:41.096572+00:00",
+    "last_scraped": "2026-12-21T19:23:50.989534+00:00",
     "unified_tags": [
       "community"
     ],
@@ -19457,11 +20573,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "13.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 13.5 Hours"
+      "raw": "Dec 21, 2026 | 13.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -19481,7 +20597,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:32.934091+00:00",
+    "last_scraped": "2026-12-21T19:23:46.627915+00:00",
     "unified_tags": [
       "community"
     ],
@@ -19514,11 +20630,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "14 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 14 Hours"
+      "raw": "Dec 21, 2026 | 14 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -19538,7 +20654,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:08.682466+00:00",
+    "last_scraped": "2026-12-21T19:23:26.903058+00:00",
     "unified_tags": [
       "mental_health",
       "community"
@@ -19573,11 +20689,11 @@
     ],
     "is_virtual": true,
     "schedule": {
-      "date": "Dec 19, 2026",
+      "date": "Jan 19, 2027",
       "time": null,
       "duration": "23.5 Hours",
       "recurring": true,
-      "raw": "Dec 19, 2026 | 23.5 Hours"
+      "raw": "Jan 19, 2027 | 23.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -19597,7 +20713,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:44.430411+00:00",
+    "last_scraped": "2026-12-21T19:23:05.661293+00:00",
     "unified_tags": [
       "animals",
       "community"
@@ -19871,11 +20987,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "1.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 1.5 Hours"
+      "raw": "Dec 21, 2026 | 1.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -19895,7 +21011,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:58.879353+00:00",
+    "last_scraped": "2026-12-21T19:23:16.729917+00:00",
     "unified_tags": [
       "education",
       "food_security"
@@ -19930,11 +21046,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "1.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 1.5 Hours"
+      "raw": "Dec 21, 2026 | 1.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -19954,7 +21070,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:56.811702+00:00",
+    "last_scraped": "2026-12-21T19:23:14.524966+00:00",
     "unified_tags": [
       "civic",
       "community"
@@ -19988,11 +21104,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "1.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 1.5 Hours"
+      "raw": "Dec 21, 2026 | 1.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -20012,7 +21128,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:57.622529+00:00",
+    "last_scraped": "2026-12-21T19:23:15.267396+00:00",
     "unified_tags": [
       "community",
       "education"
@@ -20047,15 +21163,15 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 11, 2026",
+      "date": "Dec 25, 2026",
       "time": null,
       "duration": "8 Hours",
       "recurring": true,
-      "raw": "Dec 11, 2026 | 8 Hours"
+      "raw": "Dec 25, 2026 | 8 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "2026 8 Hours 20 Needed Click Here For Dates Brought To You By Heart to Heart Hospice, Fort Worth Location Fort Worth 6100 Southwest Blvd\n                200 Fort Worth, TX 76109",
+      "full": "2026 8 Hours 10 Needed Click Here For Dates Brought To You By Heart to Heart Hospice, Fort Worth Location Fort Worth 6100 Southwest Blvd\n                200 Fort Worth, TX 76109",
       "city": "Fort Worth Location Fort Worth 6100 Southwest Blvd\n                200 Fort Worth",
       "state": "TX",
       "postal": "76109"
@@ -20071,7 +21187,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:41.911417+00:00",
+    "last_scraped": "2026-12-21T19:23:04.849114+00:00",
     "unified_tags": [
       "seniors",
       "health",
@@ -20247,7 +21363,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:17.018940+00:00",
     "unified_tags": [
       "children",
@@ -20383,6 +21499,64 @@
       "lng": null,
       "precision": "unknown",
       "resolved_from": null
+    }
+  },
+  {
+    "id": "voly_124797",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124797",
+    "org_name": "Ronnia Langston Foundation, Inc.",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=4329",
+    "opportunity_title": "Stem Program  starts June 4, 2027",
+    "description_short": "Your application materials have been successfully submitted to RONNIA LANGSTON FOUNDATION INCORPORATED for the listing below. Best Regards, RONNIA LANGSTON FOUNDATION INCORPORATED Share this…",
+    "description_long": "Your application materials have been successfully submitted to RONNIA LANGSTON FOUNDATION INCORPORATED for the listing below. Best Regards, RONNIA LANGSTON FOUNDATION INCORPORATED Share this volunteer opportunity!",
+    "cause_tags": [
+      "Community Development"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jun 05, 2027",
+      "time": null,
+      "duration": "2 Hours",
+      "recurring": true,
+      "raw": "Jun 05, 2027 | 2 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": "3800 West Park Blvd. in Plano, TX Plano, TX 75075",
+      "city": "TX Plano",
+      "state": "TX",
+      "postal": "75075"
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:31.634780+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "education",
+      "community"
+    ],
+    "geo": {
+      "city": "Plano",
+      "state": "TX",
+      "lat": 33.01368,
+      "lng": -96.69251,
+      "precision": "city",
+      "resolved_from": "address.city"
     }
   },
   {
@@ -20752,11 +21926,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 08, 2026",
+      "date": "Dec 22, 2026",
       "time": null,
       "duration": "2 Hours",
       "recurring": true,
-      "raw": "Dec 08, 2026 | 2 Hours"
+      "raw": "Dec 22, 2026 | 2 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -20776,7 +21950,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:13.454902+00:00",
+    "last_scraped": "2026-12-21T19:23:32.044374+00:00",
     "unified_tags": [
       "community"
     ],
@@ -20869,11 +22043,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "0.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 0.5 Hours"
+      "raw": "Dec 21, 2026 | 0.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -20893,7 +22067,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:48.173075+00:00",
+    "last_scraped": "2026-12-21T19:23:58.222413+00:00",
     "unified_tags": [
       "children",
       "education",
@@ -20928,11 +22102,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": "12:00pm-12:30pm",
       "duration": "0.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 12:00pm-12:30pm | 0.5 Hours"
+      "raw": "Dec 21, 2026 | 12:00pm-12:30pm | 0.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -20952,7 +22126,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:48.808357+00:00",
+    "last_scraped": "2026-12-21T19:23:58.919697+00:00",
     "unified_tags": [
       "children",
       "education",
@@ -20987,11 +22161,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "0.25 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 0.25 Hours"
+      "raw": "Dec 21, 2026 | 0.25 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -21011,7 +22185,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:50.065964+00:00",
+    "last_scraped": "2026-12-21T19:24:00.394934+00:00",
     "unified_tags": [
       "community"
     ],
@@ -21187,7 +22361,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:10:45.684734+00:00",
     "unified_tags": [
       "education",
@@ -21857,6 +23031,65 @@
     }
   },
   {
+    "id": "voly_124796",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124796",
+    "org_name": "The Caring Shelf",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=7655",
+    "opportunity_title": "The Caring Crew",
+    "description_short": "Through our nonprofit resale store, community assistance initiatives and Anchor Program, we transform donated goods into meaningful resources and opportunities for vulnerable youth. Our mission is to…",
+    "description_long": "Through our nonprofit resale store, community assistance initiatives and Anchor Program, we transform donated goods into meaningful resources and opportunities for vulnerable youth. Our mission is to ensure that no teen walks alone. Share this volunteer opportunity!",
+    "cause_tags": [
+      "Counseling",
+      "Crisis Intervention"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 23, 2026",
+      "time": null,
+      "duration": "7.5 Hours",
+      "recurring": true,
+      "raw": "Dec 23, 2026 | 7.5 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:30.906539+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "children",
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
+    }
+  },
+  {
     "id": "voly_114346",
     "source": "voly_dallas",
     "source_url": "https://dallas.voly.org/opportunity/view.html?id=114346",
@@ -21931,11 +23164,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "3 - 3.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 3 - 3.5 Hours"
+      "raw": "Dec 21, 2026 | 3 - 3.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -21955,7 +23188,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:58.210256+00:00",
+    "last_scraped": "2026-12-21T19:24:04.076873+00:00",
     "unified_tags": [
       "community"
     ],
@@ -22989,6 +24222,65 @@
     }
   },
   {
+    "id": "voly_124937",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124937",
+    "org_name": "Violas House Dallas",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=6907",
+    "opportunity_title": "Viola's House Skyline High School Event",
+    "description_short": "What Volunteers Will Do: Set up table and signage (pink and/or purple tent, purple tablecloth, no items left in original packaging) Distribute diapers and wipes to eligible students Support intake…",
+    "description_long": "What Volunteers Will Do: Set up table and signage (pink and/or purple tent, purple tablecloth, no items left in original packaging) Distribute diapers and wipes to eligible students Support intake conversations and hand out program information Keep table area organized throughout the event Share this volunteer opportunity!",
+    "cause_tags": [
+      "Social Services: Children & Youth",
+      "Social Services: Family"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 20, 2027",
+      "time": null,
+      "duration": "2 Hours",
+      "recurring": true,
+      "raw": "Jan 20, 2027 | 2 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": "20, 2027 2 Hours 0 Needed Click Here For Dates Brought To You By Violas House Dallas Location Skyline High School 7777 W Forney Rd Dallas, TX 75227",
+      "city": "2027 2 Hours 0 Needed Click Here For Dates Brought To You By Violas House Dallas Location Skyline High School 7777 W Forney Rd Dallas",
+      "state": "TX",
+      "postal": "75227"
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:38.269140+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community",
+      "children"
+    ],
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
     "id": "voly_122065",
     "source": "voly_dallas",
     "source_url": "https://dallas.voly.org/opportunity/view.html?id=122065",
@@ -23092,7 +24384,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:11:59.458632+00:00",
     "unified_tags": [
       "community"
@@ -23150,7 +24442,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:00.142900+00:00",
     "unified_tags": [
       "community"
@@ -23529,6 +24821,350 @@
     }
   },
   {
+    "id": "voly_124758",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124758",
+    "org_name": "Stand For Diversity Rights Foundation Association",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=7713",
+    "opportunity_title": "Volunteer Board Community Outreach Lead — Stand For Diversity Rights Foundation Association",
+    "description_short": "Owns partnerships and visibility in the community. Build relationships with LGBTQ centers, chambers, and local groups. Promote the retreat, volunteer roles, and Foundation events. Recruit volunteers…",
+    "description_long": "Owns partnerships and visibility in the community. Build relationships with LGBTQ centers, chambers, and local groups. Promote the retreat, volunteer roles, and Foundation events. Recruit volunteers and welcome new supporters. Required: community outreach, partnerships, marketing, communications, or LGBTQ advocacy. Connected in Dallas, Killeen, or both. This is a volunteer, unpaid board seat with a 501(c)(3) nonprofit based in Killeen, Texas. Location: Central Texas area, in person. Meeting location: Starbucks, 2108 S Clear Creek Rd, Killeen. Time commitment: a few hours per month plus quarterly board meetings. Ongoing/recurring role. Contact: standfordiversityrights@gmail.com Share this volunteer opportunity!",
+    "cause_tags": [
+      "Civil Rights"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 09, 2027",
+      "time": null,
+      "duration": "2 Hours",
+      "recurring": true,
+      "raw": "Jan 09, 2027 | 2 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": "standfordiversityrights@gmail.com",
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:30.154120+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
+    }
+  },
+  {
+    "id": "voly_124757",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124757",
+    "org_name": "Stand For Diversity Rights Foundation Association",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=7713",
+    "opportunity_title": "Volunteer Board Fundraising Chair — Stand For Diversity Rights Foundation Association",
+    "description_short": "Owns the funding that makes the work possible. Lead campaigns like our GoFundMe and Walmart Spark Good efforts. Build sponsor and donor relationships; track the grant calendar. Plan one clear…",
+    "description_long": "Owns the funding that makes the work possible. Lead campaigns like our GoFundMe and Walmart Spark Good efforts. Build sponsor and donor relationships; track the grant calendar. Plan one clear fundraising push per quarter. Required: fundraising, development, grant writing, donor relations, or sales. Comfortable asking and following up. This is a volunteer, unpaid board seat with a 501(c)(3) nonprofit based in Killeen, Texas. Location: Central Texas area, in person. Meeting location: Starbucks, 2108 S Clear Creek Rd, Killeen. Time commitment: a few hours per month plus quarterly board meetings. Ongoing/recurring role. Contact: standfordiversityrights@gmail.com Share this volunteer opportunity!",
+    "cause_tags": [
+      "Civil Rights"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 09, 2027",
+      "time": null,
+      "duration": "2 Hours",
+      "recurring": true,
+      "raw": "Jan 09, 2027 | 2 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": "standfordiversityrights@gmail.com",
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:29.445135+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
+    }
+  },
+  {
+    "id": "voly_124755",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124755",
+    "org_name": "Stand For Diversity Rights Foundation Association",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=7713",
+    "opportunity_title": "Volunteer Board Treasurer — Stand For Diversity Rights Foundation Association",
+    "description_short": "Owns the money, so every program can be trusted and funded. Track income, expenses, and the monthly bank fee; keep clean records. Build the annual budget with Marco and report it at each board…",
+    "description_long": "Owns the money, so every program can be trusted and funded. Track income, expenses, and the monthly bank fee; keep clean records. Build the annual budget with Marco and report it at each board meeting. Support tax filings, grant budgets, and donor reporting. Required: finance degree or certification — accounting, bookkeeping, budgeting, or nonprofit finance. LGBTQ or LGBTQ-friendly. This is a volunteer, unpaid board seat with a 501(c)(3) nonprofit based in Killeen, Texas. Location: Central Texas area, in person. Meeting location: Starbucks, 2108 S Clear Creek Rd, Killeen. Time commitment: a few hours per month plus quarterly board meetings. Ongoing/recurring role. Contact: standfordiversityrights@gmail.com Share this volunteer opportunity!",
+    "cause_tags": [
+      "Civil Rights"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 09, 2027",
+      "time": null,
+      "duration": "2 Hours",
+      "recurring": true,
+      "raw": "Jan 09, 2027 | 2 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": "standfordiversityrights@gmail.com",
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:27.986447+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
+    }
+  },
+  {
+    "id": "voly_124756",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124756",
+    "org_name": "Stand For Diversity Rights Foundation Association",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=7713",
+    "opportunity_title": "Volunteer Board Vice President, Programs — Stand For Diversity Rights Foundation Association",
+    "description_short": "Owns the retreat, from idea to the weekend itself. Lead planning for the LGBTQ Recoil Retreat (June 11–14, 2027, Broken Bow, OK) and future programs. Coordinate facilitators, venue, schedule, and…",
+    "description_long": "Owns the retreat, from idea to the weekend itself. Lead planning for the LGBTQ Recoil Retreat (June 11–14, 2027, Broken Bow, OK) and future programs. Coordinate facilitators, venue, schedule, and participant experience. Capture photos, stories, and feedback that prove impact. Required: event planning, program management, retreats, workshops, or community programming. Organized and reliable. This is a volunteer, unpaid board seat with a 501(c)(3) nonprofit based in Killeen, Texas. Location: Central Texas area, in person. Meeting location: Starbucks, 2108 S Clear Creek Rd, Killeen. Time commitment: a few hours per month plus quarterly board meetings. Ongoing/recurring role. Contact: standfordiversityrights@gmail.com Share this volunteer opportunity!",
+    "cause_tags": [
+      "Civil Rights"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Jan 09, 2027",
+      "time": null,
+      "duration": "2 Hours",
+      "recurring": true,
+      "raw": "Jan 09, 2027 | 2 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": "standfordiversityrights@gmail.com",
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:28.733714+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": null,
+      "lat": null,
+      "lng": null,
+      "precision": "unknown",
+      "resolved_from": null
+    }
+  },
+  {
+    "id": "voly_124967",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124967",
+    "org_name": "CareerSpring",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=7720",
+    "opportunity_title": "Volunteer Career Advisor",
+    "description_short": "Become An Advisor Your career experience and professional path can guide and inspire our Advisees. As a volunteer Advisor on our Career Platform, you will be able to network with and provide advice…",
+    "description_long": "Become An Advisor Your career experience and professional path can guide and inspire our Advisees. As a volunteer Advisor on our Career Platform, you will be able to network with and provide advice for our Advisees who are just starting their careers. After a short registration process, the Platform allows volunteers to set their availability so that they can connect as little or as much as they want. When you become an Advisor, Advisees can reach out to you for live advisory video conferences via the Platform’s online meeting software. Use this link to submit your Volunteer Request ! Advisor Recruitment Flyer Share this volunteer opportunity!",
+    "cause_tags": [
+      "Education"
+    ],
+    "is_virtual": true,
+    "schedule": {
+      "date": "Jan 01, 2027",
+      "time": null,
+      "duration": "15 Hours",
+      "recurring": true,
+      "raw": "Jan 01, 2027 | 15 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:42.632977+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "education",
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": "TX",
+      "lat": null,
+      "lng": null,
+      "precision": "virtual",
+      "resolved_from": "location.virtual"
+    }
+  },
+  {
+    "id": "voly_124968",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=124968",
+    "org_name": "CareerSpring",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=7720",
+    "opportunity_title": "Volunteer Career Video Contributor",
+    "description_short": "Create a Career Video Share your professional story with our students in a short career video. Answer several key questions about how you got into your career, what your work is like, and what advice…",
+    "description_long": "Create a Career Video Share your professional story with our students in a short career video. Answer several key questions about how you got into your career, what your work is like, and what advice you have for our Advisees considering a similar path. Career videos are uploaded to our Video Library for Advisees to watch and get an idea of what industry/career they may be interested in. For the recording, we can set up a meeting to film virtually, or we can send instructions on how to record on your own! Use this link to submit your Volunteer Request ! CareerSpring Video Contributor Flyer Share this volunteer opportunity!",
+    "cause_tags": [
+      "Education"
+    ],
+    "is_virtual": true,
+    "schedule": {
+      "date": "Dec 21, 2026",
+      "time": null,
+      "duration": "8 Hours",
+      "recurring": true,
+      "raw": "Dec 21, 2026 | 8 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": null,
+      "city": null,
+      "state": "TX",
+      "postal": null
+    },
+    "contact": {
+      "email": null,
+      "phone": null,
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:24:43.390297+00:00",
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-12-21T19:52:24.565217+00:00"
+    },
+    "unified_tags": [
+      "education",
+      "community"
+    ],
+    "geo": {
+      "city": null,
+      "state": "TX",
+      "lat": null,
+      "lng": null,
+      "precision": "virtual",
+      "resolved_from": "location.virtual"
+    }
+  },
+  {
     "id": "voly_115683",
     "source": "voly_dallas",
     "source_url": "https://dallas.voly.org/opportunity/view.html?id=115683",
@@ -23670,11 +25306,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "9 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 9 Hours"
+      "raw": "Dec 21, 2026 | 9 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -23694,7 +25330,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:41.286954+00:00",
+    "last_scraped": "2026-12-21T19:23:04.060625+00:00",
     "unified_tags": [
       "housing",
       "crisis_support",
@@ -23753,7 +25389,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:10:27.037226+00:00",
     "unified_tags": [
       "education",
@@ -23788,11 +25424,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "1 Hour",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 1 Hour"
+      "raw": "Dec 21, 2026 | 1 Hour"
     },
     "volunteers_needed": null,
     "address": {
@@ -23812,7 +25448,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:46.270824+00:00",
+    "last_scraped": "2026-12-21T19:23:56.770932+00:00",
     "unified_tags": [
       "education",
       "children",
@@ -24152,16 +25788,16 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "8 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 8 Hours"
+      "raw": "Dec 21, 2026 | 8 Hours"
     },
     "volunteers_needed": null,
     "address": {
-      "full": "1990. Dec 07, 2026 8 Hours 520 Needed Click Here For Dates Brought To You By Housing Works Location Housing Works 594 Broadway\n                703 New York, NY 10012",
-      "city": "2026 8 Hours 520 Needed Click Here For Dates Brought To You By Housing Works Location Housing Works 594 Broadway\n                703 New York",
+      "full": "1990. Dec 21, 2026 8 Hours 240 Needed Click Here For Dates Brought To You By Housing Works Location Housing Works 594 Broadway\n                703 New York, NY 10012",
+      "city": "2026 8 Hours 240 Needed Click Here For Dates Brought To You By Housing Works Location Housing Works 594 Broadway\n                703 New York",
       "state": "NY",
       "postal": "10012"
     },
@@ -24176,7 +25812,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:38.166721+00:00",
+    "last_scraped": "2026-12-21T19:23:01.060406+00:00",
     "unified_tags": [
       "housing",
       "health",
@@ -24352,7 +25988,7 @@
     "training": null,
     "what_to_bring": null,
     "dress_code": null,
-    "status": "active",
+    "status": "inactive",
     "last_scraped": "2026-12-07T23:12:10.182930+00:00",
     "unified_tags": [
       "health",
@@ -24556,6 +26192,64 @@
     }
   },
   {
+    "id": "voly_118509",
+    "source": "voly_dallas",
+    "source_url": "https://dallas.voly.org/opportunity/view.html?id=118509",
+    "org_name": "Pushed Into My Purpose Ministries",
+    "org_url": "https://dallas.voly.org/agencies/profile.html?id=7596",
+    "opportunity_title": "Volunteers Needed for Final 2026 Outreach to' At Risk Families' Distribution Event",
+    "description_short": "Pushed Into My Purpose Ministries is a Dallas-based nonprofit organization dedicated to delivering solutions by empowering families and individuals through acts of service, mentorship, and community…",
+    "description_long": "Pushed Into My Purpose Ministries is a Dallas-based nonprofit organization dedicated to delivering solutions by empowering families and individuals through acts of service, mentorship, and community outreach. EIN: 93-199205912 Contact Phone: 972-399-616412 Contact Email: PIMPMINISTRIES@GMAIL.COM Donation and Contribution Needs The ministry welcomes support to provide warm meals, dignity, and warmth to those in need. Key items sought for the event include: Hygiene & Personal Care Items: Personal-care and winter comfort kits Men’s and women’s hygiene products, such as razors, deodorant, toothpaste, soap, and feminine care items (sanitary napkins) Wet towelettes and toothbrushes2 Clothing & Comfort: New shoes and socks (all sizes)1 Blankets and throws1 Food & Beverages: Grocery items, prepared meals, and drinks2 Non-perishable food items and beverages1 Event Supplies: Plasticware, napkins, serving trays, and other essentials https://square.link/u/0xTj7Ijb?src=sheet Share this volunteer opportunity!",
+    "cause_tags": [
+      "Food/Hunger"
+    ],
+    "is_virtual": false,
+    "schedule": {
+      "date": "Dec 27, 2026",
+      "time": null,
+      "duration": "3 Hours",
+      "recurring": true,
+      "raw": "Dec 27, 2026 | 3 Hours"
+    },
+    "volunteers_needed": null,
+    "address": {
+      "full": "2026 3 Hours 4 Needed Click Here For Dates Brought To You By Pushed Into My Purpose Ministries Location THE PACKING HOUSE 3117 S Malcolm X Blvd, Dallas, TX 75215",
+      "city": "Dallas",
+      "state": "TX",
+      "postal": "75215"
+    },
+    "contact": {
+      "email": "PIMPMINISTRIES@GMAIL.COM",
+      "phone": "972-399-6164",
+      "info": null
+    },
+    "requirements": null,
+    "skills": null,
+    "training": null,
+    "what_to_bring": null,
+    "dress_code": null,
+    "status": "active",
+    "last_scraped": "2026-12-21T19:23:32.792218+00:00",
+    "unified_tags": [
+      "food_security",
+      "community"
+    ],
+    "expiry": {
+      "kind": "ongoing",
+      "ends_on": null,
+      "model": "rule",
+      "checked_at": "2026-07-17T00:49:29.807053+00:00"
+    },
+    "geo": {
+      "city": "Dallas",
+      "state": "TX",
+      "lat": 32.77627,
+      "lng": -96.79686,
+      "precision": "city",
+      "resolved_from": "address.city"
+    }
+  },
+  {
     "id": "voly_120180",
     "source": "voly_dallas",
     "source_url": "https://dallas.voly.org/opportunity/view.html?id=120180",
@@ -24569,11 +26263,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 5 Hours"
+      "raw": "Dec 21, 2026 | 5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -24593,7 +26287,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:47.534652+00:00",
+    "last_scraped": "2026-12-21T19:23:57.502514+00:00",
     "unified_tags": [
       "seniors"
     ],
@@ -24985,11 +26679,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 5 Hours"
+      "raw": "Dec 21, 2026 | 5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -25009,7 +26703,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:24.146882+00:00",
+    "last_scraped": "2026-12-21T19:23:40.160049+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -25107,11 +26801,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 09, 2026",
+      "date": "Jan 13, 2027",
       "time": null,
       "duration": "5.5 Hours",
       "recurring": true,
-      "raw": "Dec 09, 2026 | 5.5 Hours"
+      "raw": "Jan 13, 2027 | 5.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -25131,7 +26825,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:03.971659+00:00",
+    "last_scraped": "2026-12-21T19:24:07.739034+00:00",
     "unified_tags": [
       "community"
     ],
@@ -25189,7 +26883,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:34.223267+00:00",
+    "last_scraped": "2026-12-21T19:23:48.075562+00:00",
     "unified_tags": [
       "education",
       "community"
@@ -25285,11 +26979,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 12, 2026",
+      "date": "Jan 09, 2027",
       "time": null,
       "duration": "3 Hours",
       "recurring": true,
-      "raw": "Dec 12, 2026 | 3 Hours"
+      "raw": "Jan 09, 2027 | 3 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -25309,7 +27003,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:11:34.846123+00:00",
+    "last_scraped": "2026-12-21T19:23:48.834184+00:00",
     "unified_tags": [
       "children",
       "education",
@@ -25465,11 +27159,11 @@
     ],
     "is_virtual": false,
     "schedule": {
-      "date": "Dec 07, 2026",
+      "date": "Dec 21, 2026",
       "time": null,
       "duration": "10.5 Hours",
       "recurring": true,
-      "raw": "Dec 07, 2026 | 10.5 Hours"
+      "raw": "Dec 21, 2026 | 10.5 Hours"
     },
     "volunteers_needed": null,
     "address": {
@@ -25489,7 +27183,7 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:12:05.199686+00:00",
+    "last_scraped": "2026-12-21T19:24:09.199880+00:00",
     "unified_tags": [
       "food_security",
       "community"
@@ -25923,11 +27617,18 @@
     "what_to_bring": null,
     "dress_code": null,
     "status": "active",
-    "last_scraped": "2026-12-07T23:10:40.657575+00:00",
+    "last_scraped": "2026-12-21T19:23:03.276304+00:00",
     "unified_tags": [
       "food_security",
       "community"
     ],
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-20)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-21T14:59:37.241043+00:00"
+    },
     "expiry": {
       "kind": "one_time",
       "ends_on": "2026-12-20",
@@ -25941,13 +27642,6 @@
       "lng": null,
       "precision": "unknown",
       "resolved_from": null
-    },
-    "qc": {
-      "status": "rejected",
-      "category": "expired",
-      "reason": "event date passed (2026-12-20)",
-      "model": "expiry-rule",
-      "checked_at": "2026-12-21T14:59:37.241043+00:00"
     }
   }
 ]
