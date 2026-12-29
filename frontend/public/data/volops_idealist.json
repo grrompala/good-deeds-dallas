@@ -45629,6 +45629,13 @@
       "lng": null,
       "precision": "virtual",
       "resolved_from": "location.virtual"
+    },
+    "qc": {
+      "status": "rejected",
+      "category": "expired",
+      "reason": "event date passed (2026-12-28)",
+      "model": "expiry-rule",
+      "checked_at": "2026-12-29T14:54:55.968884+00:00"
     }
   },
   {
